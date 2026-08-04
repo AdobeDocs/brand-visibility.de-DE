@@ -20,10 +20,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 1921
-ht-degree: 91%
+source-wordcount: 1706
+ht-degree: 75%
 
 ---
 
@@ -70,46 +70,27 @@ Bei Anfragen an das Backend von Edge Optimize müssen die folgenden Header festg
 
 ## Einrichtungsoptionen
 
-Es gibt zwei Möglichkeiten, Cloudflare Worker für Edge Optimize einzurichten:
+Es gibt zwei Möglichkeiten, Cloudflare für „Optimieren“ bei Edge zu konfigurieren:
 
-* [**Option 1: Bereitstellen für Cloudflare (empfohlen)**](#option-1-deploy-to-cloudflare) – Es wird automatisch ein neuer Worker erstellt und Sie werden zur Eingabe der erforderlichen Umgebungsvariablen und Geheimnisse aufgefordert. Verwenden Sie diese Option, wenn kein Cloudflare Worker für diese Domain vorhanden ist.
-* [**Option 2: Manuelle Einrichtung**](#option-2-manual-setup) – Detaillierte Anleitungen zum manuellen Erstellen und Konfigurieren des Workers. Verwenden Sie diese Option, wenn Sie bereits einen Cloudflare Worker in Ihrer Domain konfiguriert haben – Sie müssen den Edge Optimize-Code mit Ihrem bestehenden Worker zusammenführen (siehe [Schritt 2: Hinzufügen des Worker-Codes](#option-2-manual-setup)) – oder wenn Sie die vollständige Kontrolle über die Bereitstellung bevorzugen.
+* [**Option 1: Geführte Einrichtung in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility) - Verwendet Adobe Brand Visibility zum Bereitstellen des Sekundärs, Hinzufügen der Route und Überprüfen der Konfiguration.
+* [**Option 2: Manuelles Setup**](#option-2-manual-setup) - Bietet schrittweise Anweisungen zum Erstellen und Konfigurieren des Sekundärs selbst. Verwenden Sie diese Option, wenn Sie bereits über einen Cloudflare-Worker für die Domain verfügen und den Edge Optimize-Code zusammenführen müssen oder wenn Sie die vollständige Kontrolle über die Bereitstellung bevorzugen.
 
-Unabhängig davon, welche Option Sie auswählen, müssen Sie den Worker manuell mit Ihrer Domain verknüpfen. Weitere Informationen dazu finden Sie unter [Schritt: Hinzufügen einer Route zu Ihrer Domain](#add-a-route-to-your-domain).
+Für die manuelle Einrichtung müssen Sie den Worker manuell mit Ihrer Domain verknüpfen. Siehe [Hinzufügen einer Route zu Ihrer Domain](#add-a-route-to-your-domain).
 
-## Option 1: Bereitstellen in Cloudflare
+## Option 1: Geführte Einrichtung in Adobe Brand Visibility
 
-Bei dieser Option wird die Schaltfläche **In Cloudflare bereitstellen** verwendet, um den Worker automatisch zu erstellen und die erforderlichen Umgebungsvariablen und Geheimnisse in Ihrem Cloudflare-Konto zu konfigurieren. Dies ist der schnellste Methode zum Einrichten eines neuen Workers.
+1. Öffnen Sie **CDN-**) für die URL, die Sie konfigurieren möchten.
+2. Wählen **unter „Optimierungen für KI** Agenten bereitstellen bei **die Option** Aktivieren“ aus.
+3. Wählen Sie **Routing in Cloudflare bereitstellen** aus.
+4. Wählen Sie **Verbindung mit Cloudflare OAuth herstellen** aus. Melden Sie sich mit einem Cloudflare-Benutzer an, der Worker- und Worker-Routen verwalten und dann den Zugriff auf das richtige Konto und die richtige Zone genehmigen kann. Sie müssen in Adobe Brand Visibility kein API-Token eingeben.
+5. Wählen Sie die Cloudflare-Zone für die Site aus. Stellen Sie sicher, dass der Ziel-Host-Name über einen Proxy-DNS-Eintrag verfügt und nicht von einem vorhandenen benutzerdefinierten Worker oder sich überschneidenden Worker-Routen verarbeitet wird.
+6. Befolgen Sie die Anweisungen zum Bereitstellen des dedizierten Sekundärs, Hinzufügen der Route und Überprüfen der Konfiguration.
 
->[!IMPORTANT]
+![Routing in Cloudflare von Adobe Brand Visibility bereitstellen](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
 >
->Verwenden Sie diese Option nur, wenn Sie über **keinen** bestehenden Cloudflare-Worker in Ihrer Domain verfügen. Wenn Sie bereits über einen Worker verfügen, verwenden Sie [Option 2: Manuelle Einrichtung](#option-2-manual-setup), um die Edge Optimize-Routing-Logik zu Ihrem bestehenden Worker hinzuzufügen.
-
-### Schritt 1: Bereitstellen des Sekundärs
-
-Klicken Sie auf die Schaltfläche unten, um den Edge Optimize-Worker in Ihrem Cloudflare-Konto bereitzustellen:
-
-[![Bereitstellen in Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/cloudflare/automation)
-
-### Schritt 2: Ausfüllen des Bereitstellungsformulars
-
-Durch Klicken auf die Schaltfläche wird die Seite zur Einrichtung des Workers geöffnet. Füllen Sie das Formular wie folgt aus:
-
-![Seite zur Einrichtung von Cloudflare Workern](/help/assets/optimize-at-edge/cloudflare-deploy-form.png)
-
-1. **Git-Konto**: Wählen Sie Ihr GitHub- oder GitLab-Konto aus dem Dropdown-Menü aus. Cloudflare schickt den Worker-Code in ein Repository in Ihrem Konto. Wenn kein Konto aufgeführt ist, können Sie eine neue Verbindung direkt aus dem Dropdown-Menü hinzufügen, indem Sie **+ Neue GitHub-Verbindung** oder **+ Neue GitLab-Verbindung** auswählen. Weitere Informationen finden Sie im [Handbuch zur Cloudflare-Git-Integration](https://developers.cloudflare.com/workers/ci-cd/builds/git-integration/github-integration/).
-
-   ![Dropdown-Menü für Git-Konto mit den Optionen „Neue GitHub-Verbindung“ und „Neue GitLab-Verbindung“](/help/assets/optimize-at-edge/cloudflare-git-connection.png)
-2. **Privates Git-Repository erstellen**: Lassen Sie diese Option aktiviert (Standardeinstellung).
-3. **Projektname**: Belassen Sie diesen als `edge-optimize-router` oder geben Sie einen Namen Ihrer Wahl ein.
-4. **EDGE_OPTIMIZE_API_KEY**: Fügen Sie Ihren von Adobe bereitgestellten Edge Optimize-API-Schlüssel ein. Dieser Wert wird als verschlüsseltes Geheimnis gespeichert.
-5. **EDGE_OPTIMIZE_TARGET_HOST**: Geben Sie die Domain Ihrer Site ohne das Protokoll ein (z. B. `www.example.com`).
-6. **Befehl erstellen**: Lassen Sie dieses Feld leer.
-7. **Befehl bereitstellen**: Behalten Sie für dieses Feld `npm run deploy` bei (vorausgefüllt).
-8. **Builds für produktionsfremde Verzweigungen**: Lassen Sie diese Option deaktiviert. Dies ist eine Workflow-Funktion für Entwickelnde und wird für diese Bereitstellung nicht benötigt.
-9. Klicken Sie auf **Speichern und bereitstellen**.
-
-Nachdem der Worker bereitgestellt wurde, fahren Sie mit [Hinzufügen einer Route zu Ihrer Domain](#add-a-route-to-your-domain) fort, um den Worker mit Ihrer Domain zu verknüpfen. Das Routing wird nicht automatisch konfiguriert und muss manuell abgeschlossen werden.
+>Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
 
 ## Option 2: Manuelle Einrichtung
 
@@ -151,7 +132,7 @@ Umgebungsvariablen speichern vertrauliche Konfigurationen wie Ihren API-Schlüss
 
 ## Hinzufügen einer Route zu Ihrer Domain {#add-a-route-to-your-domain}
 
-Unabhängig davon, welche Einrichtungsoption Sie verwendet haben, müssen Sie den Worker manuell mit Ihrer Domain verknüpfen. Dieser Schritt aktiviert den Worker in Ihrem Traffic.
+Wenn Sie die manuelle Einrichtung verwendet haben, verknüpfen Sie den Worker manuell mit Ihrer Domain. Dieser Schritt aktiviert den Worker in Ihrem Traffic.
 
 1. Navigieren Sie zu **Settings** (Einstellungen) > **Triggers** (Auslöser) für Ihren Worker.
 2. Klicken Sie unter **Routes** (Routen) auf **Add route** (Route hinzufügen).

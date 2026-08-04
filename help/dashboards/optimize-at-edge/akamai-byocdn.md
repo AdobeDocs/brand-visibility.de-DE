@@ -18,10 +18,10 @@ role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: a078d71b94db7f81b4aa702c11be587f95fefc51
 workflow-type: tm+mt
-source-wordcount: 797
-ht-degree: 67%
+source-wordcount: 1170
+ht-degree: 46%
 
 ---
 
@@ -38,11 +38,57 @@ Bevor Sie die Regeln für den Akamai Property Manager einrichten, stellen Sie si
 * Einen Edge Optimize-API-Schlüssel, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) Weitere Informationen zum Staging-Routing finden Sie unter [Staging-API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
+## Einrichtungsoptionen
+
+Es gibt zwei Möglichkeiten, Akamai für „Optimieren“ bei Edge zu konfigurieren:
+
+* [**Option 1: Geführte Einrichtung in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility) - Verwenden Sie Adobe Brand Visibility, um die Routing-Konfiguration bereitzustellen.
+* [**Option 2: Manuelles Setup**](#option-2-manual-setup) - Konfigurieren des Routings in Akamai Property Manager.
+
+## Option 1: Geführte Einrichtung in Adobe Brand Visibility
+
+Für die geführte Einrichtung ist ein Akamai EdgeGrid-API-Client in Ihrem eigenen Akamai-Konto erforderlich, mit **Property Manager (PAPI) — LESE-/SCHREIB**-Zugriff auf die Gruppe und den Vertrag der Zieleigenschaft sowie die Berechtigung zum Aktivieren von Eigenschaftsversionen in Akamai-Staging und -Produktion. Adobe Brand Visibility verwendet diese Anmeldeinformationen nur für das Setup und speichert sie nicht.
+
+### Vorbereiten des Akamai EdgeGrid-API-Clients
+
+Wenn Sie noch keinen geeigneten API-Client haben, erstellen Sie einen im Akamai Control Center:
+
+1. Öffnen Sie **Administration > Identität und Zugriff**.
+2. Wählen Sie unter **Benutzer und API** die Option **API-Client erstellen** aus.
+3. Wählen Sie **Ich** und dann **Erweitert**. Beschränken Sie den Client auf **Property Manager (PAPI) - LESEN-SCHREIBEN**, behalten Sie nur die Zielgruppe und den Vertrag bei und bestätigen Sie die Berechtigung zur Aktivierung in Staging und Produktion.
+4. Erstellen Sie den Client und laden Sie dann sofort die Datei mit den Anmeldeinformationen herunter oder kopieren Sie sie. Sie benötigen das Client-Geheimnis, den API-Host, das Zugriffstoken und das Client-Token. Das Client-Geheimnis wird nur einmal angezeigt.
+
+![Erstellen eines API-Clients in der Akamai-Identitäts- und Zugriffsverwaltung](/help/assets/optimize-at-edge/akamai-iam-create-api-client.png)
+
+![Beschränken Sie den API-Client auf LESE-/SCHREIBZUGRIFF für den Property Manager (PAPI)](/help/assets/optimize-at-edge/akamai-iam-advanced-papi.png)
+
+>[!NOTE]
+>
+>Speichern Sie die Datei mit den Anmeldeinformationen in Ihrem vom Unternehmen genehmigten Geheimnis-Manager. Adobe Brand Visibility speichert diese Anmeldeinformationen nicht. Sie verbleiben in Ihrer Browsersitzung und werden gelöscht, wenn Sie das Bereitstellungs-Dashboard schließen.
+
+### Bereitstellen der Routing-Konfiguration
+
+1. Öffnen Sie **CDN-**) für die URL, die Sie konfigurieren möchten.
+2. Wählen **unter „Optimierungen für KI** Agenten bereitstellen bei **die Option** Aktivieren“ aus.
+3. Wählen Sie **Routing bereitstellen in Akamai (Beta)**.
+4. Fügen Sie die EdgeGrid-Berechtigungsdatei ein oder geben Sie das Client-Geheimnis, den API-Host, das Zugriffstoken und das Client-Token einzeln ein und stellen Sie dann eine Verbindung her.
+5. Wählen Sie die Akamai-Eigenschaft aus, überprüfen Sie die vorgeschlagenen Änderungen und befolgen Sie die geführten Schritte zur Bereitstellung. Einholen der Genehmigung vor der Aktivierung der neuen Eigenschaftsversion.
+
+![Bereitstellen von Routing in Akamai aus Adobe Brand Visibility](/help/assets/optimize-at-edge/akamai-llmo-ui-deploy-via-automation.png)
+
+>[!NOTE]
+>
+>Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+
+## Option 2: Manuelle Einrichtung
+
+Führen Sie die folgenden Schritte aus, um die Akamai Property Manager-Regeln manuell zu konfigurieren.
+
 **Konfiguration**
 
 Die folgende Regel von Akamai Property Manager leitet Agent-basierten HTML-Seiten-Traffic an Edge Optimize weiter. Die Konfiguration umfasst die folgenden Schritte:
 
-## &#x200B;1. Routing-Kriterien festlegen (Traffic-Übereinstimmung zwischen Benutzeragent und HTML)
+### &#x200B;1. Routing-Kriterien festlegen (Traffic-Übereinstimmung zwischen Benutzeragent und HTML)
 
 Festlegen von Routing für die folgenden Benutzer-Agents:
 
@@ -64,7 +110,7 @@ Festlegen von Routing für die folgenden Benutzer-Agents:
 
 ![Festlegen von Routing-Kriterien](/help/assets/optimize-at-edge/akamai-step1-routing.png)
 
-## &#x200B;2. Festlegen des Ursprungs- und SSL-Verhaltens
+### &#x200B;2. Festlegen des Ursprungs- und SSL-Verhaltens
 
 Festlegen der Herkunft als `live.edgeoptimize.net` und von „SAN zuordnen“ auf `*.edgeoptimize.net`
 
@@ -74,17 +120,17 @@ Festlegen der Herkunft als `live.edgeoptimize.net` und von „SAN zuordnen“ au
 
 ![Festlegen der Herkunft und des SSL-Verhaltens](/help/assets/optimize-at-edge/akamai-step2-origin.png)
 
-## &#x200B;3. Cache-Schlüsselvariable festlegen
+### &#x200B;3. Cache-Schlüsselvariable festlegen
 
 Festlegen der Cache-Schlüsselvariablen `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` auf `LLMCLIENT=TRUE;X_FORWARDED_HOST={{builtin.AK_HOST}}`
 
 ![Festlegen der Cache-Schlüsselvariablen](/help/assets/optimize-at-edge/akamai-step3-cachekey.png)
 
-## &#x200B;4. Zwischenspeicherungsregeln
+### &#x200B;4. Zwischenspeicherungsregeln
 
 ![Caching-Regeln](/help/assets/optimize-at-edge/akamai-step4-rules.png)
 
-## &#x200B;5. Header eingehender Anfragen ändern
+### &#x200B;5. Header eingehender Anfragen ändern
 
 Legen Sie folgende eingehende Anfrage-Header fest:
 `x-edgeoptimize-api-key` auf den von LLMO abgerufenen API-Schlüssel
@@ -93,7 +139,7 @@ Legen Sie folgende eingehende Anfrage-Header fest:
 
 ![Ändern der eingehenden Anfrage-Header](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-## Zulassen, dass bei Edge durch Firewall-Regeln optimiert wird (optional)
+### Zulassen, dass bei Edge durch Firewall-Regeln optimiert wird (optional)
 
 {{waf-allowlist-setup}}
 
@@ -103,25 +149,25 @@ Legen Sie folgende eingehende Anfrage-Header fest:
 >
 >Setzen Sie außerdem denBenutzer-Agent `*AdobeEdgeOptimize/1.0*` und den Header `x-edgeoptimize-fetcher-key` im Akamai Bot Manager auf die Zulassungsliste.
 
-## &#x200B;6. Eingehende Antwortkopfzeilen ändern
+### &#x200B;6. Eingehende Antwortkopfzeilen ändern
 
 ![Ändern der eingehenden Antwort-Header](/help/assets/optimize-at-edge/akamai-step6-response.png)
 
-## &#x200B;7. Cache-ID-Änderung
+### &#x200B;7. Cache-ID-Änderung
 
 ![Cache-ID-Änderung](/help/assets/optimize-at-edge/akamai-step7-cacheid.png)
 
-## &#x200B;8. Ausgehende Anfragekopfzeilen ändern
+### &#x200B;8. Ausgehende Anfragekopfzeilen ändern
 
 Festlegen des `x-forwarded-host`-Headers auf `{{builtin.AK_HOST}}`
 
 ![Ändern der ausgehenden Anfrage-Header](/help/assets/optimize-at-edge/akamai-step8-outgoing-request.png)
 
-## &#x200B;9. Standort-Failover
+### &#x200B;9. Standort-Failover
 
 Die Site-Failover-Konfiguration besteht aus zwei Teilen: einem Failover-Verhalten innerhalb der Haupt-Routing-Regel von Optimize at Edge und einer gleichrangigen Regel, die eine Antwort-Kopfzeile hinzufügt, wenn ein Fallback erfolgt.
 
-### 9a. Konfigurieren des Site-Failover-Verhaltens
+#### 9a. Konfigurieren des Site-Failover-Verhaltens
 
 Erstellen Sie innerhalb der Routingregel „Optimieren bei Edge&quot; eine untergeordnete Regel mit dem Namen **Site-Failover-Verhalten**. Setzen Sie ihn auf **Übereinstimmung mit &quot;**&quot; und fügen Sie die folgenden Kriterien hinzu:
 
@@ -132,7 +178,7 @@ Erstellen Sie innerhalb der Routingregel „Optimieren bei Edge&quot; eine unter
 
 ![Konfigurieren des Site-Failover-Verhaltens](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
 
-### 9b. Konfigurieren der Header-Regel für die Failover-Antwort
+#### 9b. Konfigurieren der Header-Regel für die Failover-Antwort
 
 >[!IMPORTANT]
 >
