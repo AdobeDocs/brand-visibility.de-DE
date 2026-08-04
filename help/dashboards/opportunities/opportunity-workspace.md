@@ -59,7 +59,7 @@ Im Zuge der Optimierung aktualisiert Opportunity Workspace automatisch die Strat
 * Messung der Auswirkungen
 * Experiment abgeschlossen
 
-Sobald ausreichende Daten nach der Bereitstellung erfasst wurden, misst die Impact Measurement-Engine die Optimierungsergebnisse und zeigt die wichtigsten Ergebnisse direkt innerhalb der Strategie auf, einschließlich Verbesserungen an Metriken wie Content-Sichtbarkeit und Zitationsrate. Einzelheiten [ Funktionsweise dieser Messung finden Sie ](/help/dashboards/opportunities/impact-measurement-engine.md) „Impact Measurement Engine.
+Sobald ausreichende Daten nach der Bereitstellung erfasst wurden, misst die Impact Measurement-Engine die Optimierungsergebnisse und zeigt die wichtigsten Ergebnisse direkt innerhalb der Strategie auf, einschließlich Verbesserungen an Metriken wie Content-Sichtbarkeit und Zitationsrate. Einzelheiten [&#x200B; Funktionsweise dieser Messung finden Sie &#x200B;](/help/dashboards/opportunities/impact-measurement-engine.md) „Impact Measurement Engine.
 
 ### Manuelles Erstellen und Verwalten von Strategien
 

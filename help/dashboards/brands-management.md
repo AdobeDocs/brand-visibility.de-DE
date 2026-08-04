@@ -126,7 +126,7 @@ Auf der Registerkarte CDN-Konfiguration haben Sie folgende Möglichkeiten:
 
 * Stellen Sie sicher, dass Adobe Brand Visibility auf Ihre öffentlichen Seiten zugreifen kann.
 * Konfigurieren Sie die CDN-Protokollweiterleitung, um Agent Traffic und Referral Traffic-Einblicke zu aktivieren.
-* Konfigurieren Sie das Routing, um Edge-basierte Optimierungsbereitstellungen zu unterstützen. Weitere [ finden Sie unter &quot;](/help/dashboards/optimize-at-edge/overview.md) bei Edge&quot;.
+* Konfigurieren Sie das Routing, um Edge-basierte Optimierungsbereitstellungen zu unterstützen. Weitere [&#x200B; finden Sie unter &quot;](/help/dashboards/optimize-at-edge/overview.md) bei Edge&quot;.
 
 Verbindungsstatus und Setup-Fortschritt werden für jede Funktion angezeigt. Weitere Informationen finden Sie unter [BYOCDN-Protokollweiterleitung](/help/overview/log-forwarding/log-forwarding-overview.md).
 
