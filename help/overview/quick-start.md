@@ -18,10 +18,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: ecc41f157b55964e9983288085c17098b17507e4
+source-git-commit: 21ddb260da7eaf4374a3a8b39e0cf591e573e5dd
 workflow-type: tm+mt
 source-wordcount: 1234
-ht-degree: 52%
+ht-degree: 49%
 
 ---
 
@@ -87,7 +87,7 @@ Sobald die Testversion aktiv ist, fahren Sie mit dem Onboarding Ihres Markenname
 >[!NOTE]
 >
 > * **Kostenlose Testversion:** Kunden von AEM Cloud und Adobe Analytics/Customer Journey Analytics können die kostenlose Testversion von Adobe Brand Visibility verwenden.
-> * **Kundschaften, die die Testversion am oder nach dem 1. April 2026 aktivieren**, können bis zu 100 Prompts und eine Domain verwenden und Optimierungen für bis zu 10 URLs für einen einzelnen Möglichkeitstyp bereitstellen.
+> * **Kunden, die die Testversion am oder nach dem 1. April 2026 aktivieren** können bis zu 100 Eingabeaufforderungen und eine Domain verwenden und Optimierungen für bis zu 50 URLs für einen einzelnen Opportunity-Typ bereitstellen.
 > * **Kundschaften, die die Testversion vor dem 1. April 2026 aktivierten**, haben gemäß der bestehenden Bedingungen weiterhin Zugriff auf bis zu 200 Prompts.
 >
 >Die Verwendung über die enthaltenen Limits hinaus erfordert eine separate Lizenzvereinbarung. Der Zugriff wird „wie besehen“ und „wie verfügbar“ bereitgestellt und kann von Adobe jederzeit geändert, eingeschränkt oder entfernt werden. Weitere Informationen erhalten Sie von Ihrem Konto-Support.

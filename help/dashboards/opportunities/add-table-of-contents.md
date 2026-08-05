@@ -16,19 +16,15 @@ role_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # Inhaltsverzeichnis hinzufügen
-
->[!NOTE]
->
-> **EARLY ACCESS** - Diese Funktion ist im EARLY ACCESS-Modus verfügbar. Verfügbarkeit, Eignung und Teile des Workflows können sich mit zunehmender Reife der Funktion ändern. Wenden Sie sich an Ihr Adobe-Accountteam, wenn Sie Fragen zum Zugriff haben.
 
 Die Gelegenheit zum Hinzufügen des Inhaltsverzeichnisses kennzeichnet Seiten mit hohem Traffic, denen ein klarer **Inhaltsverzeichnis** und ein Strukturleitfaden fehlen, was es KI-Agenten erschwert, die Seite zu analysieren und Benutzerabfragen den richtigen Abschnitten zuzuordnen. Es führt ein strukturiertes Inhaltsverzeichnis mit (**verknüpften Überschriften** ein, die die Hauptabschnitte der Seite widerspiegeln. Diese Struktur hilft Agenten dabei, relevante Passagen zuverlässiger zu extrahieren, zu kartieren und zu zitieren.
 
