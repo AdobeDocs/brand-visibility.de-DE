@@ -4,31 +4,20 @@ description: Erfahren Sie, wie Adobe Brand Visibility Seiten mit hohem Traffic i
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:42.882Z'
 TQID: 'https://experienceleague.adobe.com/x-7FiZKCLMmEfm1x2lQNtfOd4su1MyGLrcAtLnjpaqw'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: cd6e1b8e3b3c77933ec79da49fb81f459ad528f1
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 9b80e909c713f8103988743ed3e0bb2181e44d6b
 workflow-type: tm+mt
-source-wordcount: 659
+source-wordcount: 626
 ht-degree: 9%
 
 ---
 
 
 # Inhaltsverzeichnis hinzufügen
-
->[!NOTE]
->
-> **EARLY ACCESS** - Diese Funktion ist im EARLY ACCESS-Modus verfügbar. Verfügbarkeit, Eignung und Teile des Workflows können sich mit zunehmender Reife der Funktion ändern. Wenden Sie sich an Ihr Adobe-Accountteam, wenn Sie Fragen zum Zugriff haben.
 
 Die Gelegenheit zum Hinzufügen des Inhaltsverzeichnisses kennzeichnet Seiten mit hohem Traffic, denen ein klarer **Inhaltsverzeichnis** und ein Strukturleitfaden fehlen, was es KI-Agenten erschwert, die Seite zu analysieren und Benutzerabfragen den richtigen Abschnitten zuzuordnen. Es führt ein strukturiertes Inhaltsverzeichnis mit (**verknüpften Überschriften** ein, die die Hauptabschnitte der Seite widerspiegeln. Diese Struktur hilft Agenten dabei, relevante Passagen zuverlässiger zu extrahieren, zu kartieren und zu zitieren.
 
