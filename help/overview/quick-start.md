@@ -4,11 +4,20 @@ description: Erfahren Sie, wie Sie Ihre Marke und Domain integrieren, Ihre Testv
 feature: Quickstart, Onboarding
 autotag-review: '2026-07-15T18:07:16.514Z'
 TQID: 'https://experienceleague.adobe.com/Hp5j1st4fkfiBVKTTL-eHQX6Ovmw61-2hX2g1T8Ui8Y'
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9aid: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: d00e9f03-e50b-4162-b143-0c0817c937c2id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+  - id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2:
+  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2:
+  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+  - id: d00e9f03-e50b-4162-b143-0c0817c937c2
+  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1234
@@ -57,7 +66,7 @@ Der Aktivierungsfluss unterscheidet sich je nach Adobe-Produkt.
 
 Um Ihre Testversion zu aktivieren, haben Sie als AEM Cloud-Kundschaft folgende Möglichkeiten:
 
-* Navigieren Sie zu [Experience Hub](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) und aktivieren Sie Adobe Brand Visibility mithilfe der Karte „Produktankündigung“. Nachdem Sie &quot;**Adobe Brand Visibility ausprobieren** ausgewählt haben, werden Sie zu [https://abv.adobe.com} ](https://abv.adobe.com). Melden Sie sich über IMS an und geben Sie dann eine Domain und einen Markennamen ein, um den Onboarding-Prozess zu starten.
+* Navigieren Sie zu [Experience Hub](https://experienceleague.adobe.com/de/docs/experience-manager-cloud-service/content/experience-hub/experience-hub) und aktivieren Sie Adobe Brand Visibility mithilfe der Karte „Produktankündigung“. Nachdem Sie &quot;**Adobe Brand Visibility ausprobieren** ausgewählt haben, werden Sie zu [https://abv.adobe.com&rbrace; &#x200B;](https://abv.adobe.com). Melden Sie sich über IMS an und geben Sie dann eine Domain und einen Markennamen ein, um den Onboarding-Prozess zu starten.
 * Oder gehen Sie direkt zu [https://abv.adobe.com](https://abv.adobe.com) und melden Sie sich an.
 
 ![Adobe Brand Visibility-Testversion](/help/overview/assets/llm-trial.png)
@@ -96,7 +105,7 @@ Integrieren Sie Ihren Markennamen und Ihre Domain, um mit der Verwendung von Ado
    * Nach der Übermittlung beginnt Adobe Brand Visibility mit der Analyse Ihrer Domain und der Erstellung von Einblicken.
 
 >[!NOTE]
->Neu hinzugefügte Eingabeaufforderungen werden erst dann in der Ansicht [Markensichtbarkeit angezeigt, ](/help/dashboards/brand-visibility-overview.md) die Verarbeitung abgeschlossen ist.
+>Neu hinzugefügte Eingabeaufforderungen werden erst dann in der Ansicht [Markensichtbarkeit angezeigt, &#x200B;](/help/dashboards/brand-visibility-overview.md) die Verarbeitung abgeschlossen ist.
 
 >[!NOTE]
 >Die von Ihnen angegebene Domain wird von allen Mitarbeitenden Ihres Unternehmens verwendet und kann nicht geändert werden.
@@ -161,5 +170,5 @@ Nachdem Sie Informationen für die CDN-Protokollweiterleitung angegeben haben, k
 * [Möglichkeiten](/help/dashboards/opportunities-overview.md) nutzen, um Verbesserungen für Inhalte und technische Aspekte zu identifizieren.
 * Daten exportieren und mit Ihrem Team zusammenarbeiten oder Ihre Kolleginnen und Kollegen zur Verwendung des Produkts einladen.
 
-Um die Funktionen von Adobe Brand Visibility vollständig zu verstehen, sollten Sie schließlich alle verfügbaren [Dashboards“ ](/help/dashboards/dashboards-overview.md).
+Um die Funktionen von Adobe Brand Visibility vollständig zu verstehen, sollten Sie schließlich alle verfügbaren [Dashboards“ &#x200B;](/help/dashboards/dashboards-overview.md).
 
