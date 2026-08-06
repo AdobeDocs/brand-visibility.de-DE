@@ -4,20 +4,12 @@ description: Erfahren Sie, wie Adobe Brand Visibility Produktseiten identifizier
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: a6256a78-8814-462c-9627-86699b39cee1
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dcid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
 source-wordcount: 1216
 ht-degree: 7%
@@ -38,7 +30,7 @@ Sie zeigt die folgenden Schlüsselmetriken auf einen Blick:
 
 ![Dashboard „Produktdetailseiten anreichern“](/help/dashboards/opportunities/assets/enrich-product-detail-pages-overview.png)
 
-Diese Möglichkeit kann mithilfe von [Optimize at Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) optimiert werden. Optimierungen werden ausschließlich an KI-Agenten bereitgestellt, haben keine Auswirkungen auf Besucherinnen und Besucher (Bot-only-Bereitstellung), werden auf der CDN-Ebene ohne erforderliche CMS- oder Katalogänderungen angewendet und können innerhalb von Minuten ohne Entwicklerinteraktion wirksam werden. Dies macht sie zu einem schnellen Bereitstellungspfad mit geringem Risiko für große Produktkataloge.
+Diese Möglichkeit kann mithilfe von [Optimize at Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) optimiert werden. Optimierungen werden ausschließlich an KI-Agenten bereitgestellt, haben keine Auswirkungen auf Besucherinnen und Besucher (Bot-only-Bereitstellung), werden auf der CDN-Ebene ohne erforderliche CMS- oder Katalogänderungen angewendet und können innerhalb von Minuten ohne Entwicklerinteraktion wirksam werden. Dies macht sie zu einem schnellen Bereitstellungspfad mit geringem Risiko für große Produktkataloge.
 
 ## Funktionsweise
 
@@ -48,7 +40,7 @@ Für jede betroffene Produktseite bietet Adobe Brand Visibility Folgendes:
 
 - **KI-Analysevorschau** - Eine vollständige Liste der Kataloginformationen, die in der KI-Agentenansicht fehlen und warum sie für die LLM-gesteuerte Produkterkennung wichtig sind, einschließlich einer Liste wiederherstellbarer Datenpunkte wie Produktvarianten, Größenoptionen, Materialspezifikationen und Kompatibilitätsdetails.
 
-Die Fehlerbehebung erfolgt mit [Optimieren bei Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) - der Edge-basierten Bereitstellungsfunktion von Adobe, die eine vollständig vorgerenderte, KI-freundliche HTML-Momentaufnahme für LLM-Benutzeragenten auf CDN-Ebene bereitstellt. Dadurch werden alle zuvor ausgeblendeten Katalogdaten (einschließlich Produktvarianten, technischen Spezifikationen und Funktionsdetails) wiederhergestellt, ohne den Commerce-Katalog oder die für Menschen sichtbare Storefront-Benutzeroberfläche zu berühren.
+Die Fehlerbehebung erfolgt mit [Optimieren bei Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) - der Edge-basierten Bereitstellungsfunktion von Adobe, die eine vollständig vorgerenderte, KI-freundliche HTML-Momentaufnahme für LLM-Benutzeragenten auf CDN-Ebene bereitstellt. Dadurch werden alle zuvor ausgeblendeten Katalogdaten (einschließlich Produktvarianten, technischen Spezifikationen und Funktionsdetails) wiederhergestellt, ohne den Commerce-Katalog oder die für Menschen sichtbare Storefront-Benutzeroberfläche zu berühren.
 
 ![URLs mit Vorschlagstabelle](/help/dashboards/opportunities/assets/enrich-product-detail-pages-suggestions.png)
 
@@ -74,7 +66,7 @@ Die Optimierung wird ausschließlich KI-Benutzeragenten über die CDN-Edge-Ebene
 
 Wenn Ihre Commerce-Instanz noch nicht mit Adobe Brand Visibility verbunden ist, werden Sie zur Verbindungseinrichtung weitergeleitet, bevor Anreicherungen angewendet werden können.
 
-Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klicken auf **Optimierungen bereitstellen** zum Onboarding-Prozess. Ausführliche Informationen zur Funktionsweise von „Optimize at Edge“, zu den unterstützten CDN-Anbietern und zum Onboarding-Prozess finden Sie auf der Seite [Optimize at Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
+Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klicken auf **Optimierungen bereitstellen** zum Onboarding-Prozess. Ausführliche Informationen zur Funktionsweise von „Optimize at Edge“, zu den unterstützten CDN-Anbietern und zum Onboarding-Prozess finden Sie auf der Seite [Optimize at Edge](https://experienceleague.adobe.com/en/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 
 ![Dialogfeld „In Edge bereitstellen“](/help/dashboards/opportunities/assets/enrich-product-detail-pages-deploy.png)
 
