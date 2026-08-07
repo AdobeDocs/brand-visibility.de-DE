@@ -14,10 +14,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 9baeae67c68ee6b5d0d9374ad70f59f5b823ad55
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 540
-ht-degree: 47%
+source-wordcount: 671
+ht-degree: 59%
 
 ---
 
@@ -76,11 +76,11 @@ Generative Engine Optimization ist von Natur aus funktionsübergreifend. Adobe B
 
 Mit Adobe Brand Visibility können Sie:
 
-**Markensichtbarkeit messen** - Verfolgen Sie, wann, wo und wie oft Ihre Marke in KI-gestützten Suchergebnissen erwähnt wird. Mit einer klaren Sichtbarkeitsbewertung, die Sie im Laufe der Zeit bewerten können, können Sie über Rätselraten hinausgehen. Siehe [Markensichtbarkeit-Ansicht](/help/dashboards/brand-visibility-overview.md).
-**Benchmark Others** - Erfahren Sie, wie Ihre Marke im Vergleich zu anderen, einschließlich Wettbewerbern in Generative Engines, abschneidet. Share of Voice-Lücken identifizieren und Wettbewerbsvorteile entdecken. Siehe [Markensichtbarkeit-Ansicht](/help/dashboards/brand-visibility-overview.md).
-**Discover Actionable Opportunities** - Identifizieren Sie Chancen auf Inhalte (z. B. FAQs, Abstracts, Schemata) und technische Möglichkeiten (Crawlability, Indizierungsprobleme), die die Erwähnungen und Zitate direkt steigern. Siehe [Opportunities-Dashboard](/help/dashboards/opportunities-overview.md).
-**Traffic-Auswirkungen von KI verfolgen** - Überwachen von Agentenverkehr (von KI-Assistenten) und Referral Traffic (Benutzerklicks aus Zitaten) zu Ihren eigenen Eigenschaften. Verbinden Sie GEO-Sichtbarkeit mit echter Interaktion. Siehe [Dashboard für Agentenverkehr](/help/dashboards/agentic-traffic.md) und [Referral Traffic-Dashboard](/help/dashboards/referral-traffic.md).
-**Team Collaboration aktivieren** - Dashboards freigeben, Verantwortliche für Eingabeaufforderungen oder Kategorien zuweisen und sicherstellen, dass Sichtbarkeitsziele in Marketing-, Suchmaschinenoptimierung (SEO)- und Kommunikationsfunktionen verfolgt werden. Siehe [Collaboration-Dashboard](/help/dashboards/collaboration.md).
+**Markensichtbarkeit messen** – Verfolgen Sie nach, wann, wo und wie oft Ihre Marke in Ergebnissen von KI-gestützten Suchvorgängen erwähnt wird. Mit einer klaren Sichtbarkeitsbewertung und deren Benchmark im Zeitverlauf müssen Sie nicht mehr spekulieren. Siehe [Markensichtbarkeit-Ansicht](/help/dashboards/brand-visibility-overview.md).
+**Mit anderen vergleichen** – Erfahren Sie, wie Ihre Marke im Gegensatz zu anderen, einschließlich der Konkurrenz, in generativen Engines abschneidet. Identifizieren Sie Lücken beim Share of Voice und entdecken Sie Wettbewerbsvorteile. Siehe [Markensichtbarkeit-Ansicht](/help/dashboards/brand-visibility-overview.md).
+**Umsetzbare Möglichkeiten entdecken** – Ermitteln Sie Möglichkeiten zur Verbesserung von Inhalten (z. B. häufig gestellte Fragen, Kurzfassungen, Schemata) und technischen Aspekten (Crawlability, Indizierungsprobleme), mit denen Sie Erwähnungen und Zitierungen direkt erhöhen. Siehe [Dashboard „Möglichkeiten“](/help/dashboards/opportunities-overview.md).
+**Traffic-Auswirkungen von KI nachverfolgen** – Überwachen Sie Agent-basierten Traffic (von KI-Assistenten) und Referral Traffic (Benutzerklicks aus Zitierungen) auf Ihren eigenen Anwendungen. Verbinden Sie GEO-Sichtbarkeit mit echter Interaktion. Siehe [Dashboard „Agent-basierter Traffic“](/help/dashboards/agentic-traffic.md) und [Dashboard „Referral Traffic“](/help/dashboards/referral-traffic.md).
+**Zusammenarbeit im Team ermöglichen** – Geben Sie Dashboards frei, weisen Sie Prompts oder Kategorien Verantwortliche zu und stellen Sie sicher, dass die Sichtbarkeitsziele von Teams für Marketing, Suchmaschinenoptimierung (SEO) und Kommunikation nachverfolgt werden. Siehe [Dashboard „Zusammenarbeit“](/help/dashboards/collaboration.md).
 
 ## Weitere Informationen
 

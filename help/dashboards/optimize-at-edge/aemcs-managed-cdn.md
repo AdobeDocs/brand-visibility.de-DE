@@ -21,10 +21,10 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: c23d1a55ec58a9285d12d39d362610c2a13e72d3
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 822
-ht-degree: 80%
+source-wordcount: 843
+ht-degree: 84%
 
 ---
 
@@ -37,9 +37,9 @@ Diese Konfiguration leitet den Agent-basierten Traffic (Anfragen von KI-Bots und
 
 Zugreifen auf diese Funktion:
 
-- Bezahlte Kundinnen und Kunden müssen Zugriff auf das **IMS**&#x200B;Produktprofil von Adobe LLM Optimizer-Benutzenden haben. Wenden Sie sich an den Administrator Ihres Unternehmens, um Zugriff anzufordern.
+- Zahlende Kundschaften müssen Zugriff auf das IMS-Produktprofil **Adobe LLM Optimizer-Benutzende** haben. Wenden Sie sich an die bzw. den Admin Ihrer Organisation, um Zugriff anzufordern.
   ![Hinzufügen von Benutzenden zu einem Produktprofil](/help/assets/optimize-at-edge/cs-fastly-user-product-profiles.png)
-- Testkunden müssen zur IMS-Gruppe **LLMO**) gehören. Wenn die Gruppe nicht vorhanden ist, kann der Administrator Ihres Unternehmens sie erstellen und Sie hinzufügen.
+- Kundschaften mit der Testversion müssen Teil der IMS-Gruppe **LLMO-Admin** sein. Wenn die Gruppe nicht vorhanden ist, kann die bzw. der Admin Ihres Unternehmens sie erstellen und Sie hinzufügen.
   ![Erstellen der IMS-Gruppe „LLMO-Admin“](/help/assets/optimize-at-edge/cs-fastly-create-ims-group.png)
 
 >[!NOTE]

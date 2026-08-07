@@ -20,10 +20,10 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 55d7496358dc4a51cd65480ba22b893fdfd99635
+source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: tm+mt
-source-wordcount: 3954
-ht-degree: 49%
+source-wordcount: 3966
+ht-degree: 50%
 
 ---
 
@@ -235,7 +235,7 @@ Nachdem Sie das Google Search Console-Konto in LLM Optimizer integriert haben, k
 1. Überprüfen Sie auf der Registerkarte „Google Search Console“ die Liste der Themen und Prompts aus der Suchkonsole.
    ![Prompts-Liste](/help/dashboards/assets/prompts-list.png)
 1. Klicken Sie auf das gewünschte Thema/die gewünschte Prompt-Kategorie, um die Liste zu erweitern.
-1. Verwenden Sie die **Hinzufügen**, um Eingabeaufforderungen aus der Liste hinzuzufügen. Sie können Aufforderungen und Kategorien auch stapelweise hinzufügen, indem Sie **Alle hinzufügen** verwenden.
+1. Verwenden Sie die Schaltfläche **Hinzufügen**, um Prompts von der Liste hinzuzufügen. Sie können Prompts und Kategorien auch gesammelt hinzufügen, indem Sie **Alle hinzufügen** verwenden.
    ![Hinzufügen von Prompts](/help/dashboards/assets/add-prompts.png)
 1. Wenn Sie mit der Auswahl zufrieden sind, klicken Sie in der Benachrichtigung auf **Speichern**.
 
