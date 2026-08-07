@@ -4,23 +4,12 @@ description: Entdecken Sie Best Practices für die LLM-Optimierung zur Steigerun
 feature: Best Practices, Agentic Traffic, Brand Presence
 autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: c898dfb2-0885-42fb-b2af-b2d756752646
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
 workflow-type: tm+mt
 source-wordcount: 1725
 ht-degree: 87%
@@ -104,7 +93,7 @@ Die Onsite-Optimierung verbessert Ihre eigenen Inhalte für bessere LLM-Sichtbar
 
 >[!TIP]
 >
->Die Adobe Brand Visibility schlägt Optimierungsmöglichkeiten vor Ort und außerhalb des [&#x200B; im Dashboard &#x200B;](/help/dashboards/opportunities-overview.md)Opportunities“ vor. Diese Möglichkeiten sind spezifisch für Ihre Site. Viele dieser Vorschläge können mithilfe von Adobe Brand Visibility direkt auf Ihrer Site bereitgestellt werden.
+>Die Adobe Brand Visibility schlägt Optimierungsmöglichkeiten vor Ort und außerhalb des [ im Dashboard ](/help/dashboards/opportunities-overview.md)Opportunities“ vor. Diese Möglichkeiten sind spezifisch für Ihre Site. Viele dieser Vorschläge können mithilfe von Adobe Brand Visibility direkt auf Ihrer Site bereitgestellt werden.
 
 Hier sind einige Best Practices zur Optimierung:
 
@@ -136,7 +125,7 @@ Die Offsite-Optimierung konzentriert sich auf die Verbesserung der Sichtbarkeit 
 
 >[!TIP]
 >
->Die Adobe Brand Visibility schlägt Optimierungsmöglichkeiten vor Ort und außerhalb des [&#x200B; im Dashboard &#x200B;](/help/dashboards/opportunities-overview.md)Opportunities“ vor. Diese Möglichkeiten sind spezifisch für Ihre Site. Viele dieser Vorschläge können mithilfe von Adobe Brand Visibility direkt auf Ihrer Site bereitgestellt werden.
+>Die Adobe Brand Visibility schlägt Optimierungsmöglichkeiten vor Ort und außerhalb des [ im Dashboard ](/help/dashboards/opportunities-overview.md)Opportunities“ vor. Diese Möglichkeiten sind spezifisch für Ihre Site. Viele dieser Vorschläge können mithilfe von Adobe Brand Visibility direkt auf Ihrer Site bereitgestellt werden.
 
 
 Wichtige Offsite-Kanäle:
@@ -179,7 +168,7 @@ Mit folgenden Schritten können Sie den Fortschritt überwachen:
    * Analysieren Sie, in welchen Prompts Ihre Marke erscheint und in welchen nicht.
    * Vergleichen Sie Ihre Sichtbarkeit mit der von anderen, einschließlich Wettbewerbern (unter **Tracking von anderen** im [Dashboard „Kundenkonfiguration“](/help/dashboards/customer-configuration.md)).
    * Prüfen Sie die Sichtbarkeit auf benutzergenerierten Plattformen wie Reddit, Quora und Wikipedia. Segmentieren Sie nach Plattform (ChatGPT, Google AI Mode usw.)
-   * Überwachen Sie den Agent-basierten Traffic, um zu verstehen, welche Seiten von LLMs besucht werden. Agent-basierter Traffic betrifft häufig **nicht** die Startseite, sondern andere Seiten weiter unten in der Hierarchie. Siehe das Dashboard [Agent-basierter Traffic](/help/assets/overview/agentic-traffic-card.png).
+   * Überwachen Sie den Agent-basierten Traffic, um zu verstehen, welche Seiten von LLMs besucht werden. Agent-basierter Traffic betrifft häufig **nicht** die Startseite, sondern andere Seiten weiter unten in der Hierarchie. Siehe das Dashboard [Agent-basierter Traffic](/help/assets/overview/agentic-traffic-card0.png).
 1. Überwachen Sie Änderungen im Zeitverlauf.
    * Verwenden Sie Zeitfilter, um Verschiebungen im Wochen- und Monatsverlauf zu verfolgen.
    * Achten Sie auf Spitzen oder Dellen in der Sichtbarkeitsbewertung.
