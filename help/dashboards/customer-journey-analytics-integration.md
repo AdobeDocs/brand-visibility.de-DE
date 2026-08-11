@@ -2,10 +2,10 @@
 title: Customer Journey Analytics-Integration
 description: Erfahren Sie, wie Sie Customer Journey Analytics (CJA) mit Adobe Brand Visibility verbinden, um die KI-gesteuerte Erkennung, Site-Interaktion und Geschäftsergebnisse im Referral Traffic-Dashboard zu messen.
 feature: Referral Traffic
-source-git-commit: 5ea9619702cb802a84c74e990990fa03b545e9d9
+source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
 workflow-type: tm+mt
-source-wordcount: '1503'
-ht-degree: 10%
+source-wordcount: '1534'
+ht-degree: 9%
 
 ---
 
@@ -36,7 +36,7 @@ Um die Verbindung abzuschließen, benötigen Sie Folgendes:
 * Zugriff in derselben IMS-Organisation wie die ausgewählte Adobe Brand Visibility-Site.
 * Berechtigung zum Verwalten der Konfiguration in Adobe Brand Visibility (andernfalls ist die Konfiguration sichtbar, aber ihre Aktionen sind deaktiviert).
 
-Sie **&#x200B;**&#x200B;kein Adobe Developer Console-Projekt erstellen, Server-zu-Server-Anmeldeinformationen konfigurieren, ein technisches Konto angeben oder eine Client-ID oder ein Client-Geheimnis eingeben. Adobe Brand Visibility verwendet Ihre bestehende Adobe-Anmeldung, um die CJA-Datenansichten zu ermitteln, auf die Sie bereits Zugriff haben. Es ist kein separates OAuth-Fenster oder ein Einverständnis-Roundtrip erforderlich.
+Sie **** kein Adobe Developer Console-Projekt erstellen, Server-zu-Server-Anmeldeinformationen konfigurieren, ein technisches Konto angeben oder eine Client-ID oder ein Client-Geheimnis eingeben. Adobe Brand Visibility verwendet Ihre bestehende Adobe-Anmeldung, um die CJA-Datenansichten zu ermitteln, auf die Sie bereits Zugriff haben. Es ist kein separates OAuth-Fenster oder ein Einverständnis-Roundtrip erforderlich.
 
 ## Customer Journey Analytics mit dem Referral Traffic-Dashboard verbinden {#connect}
 
@@ -53,6 +53,8 @@ Der Verbindungsfluss beginnt im Dashboard [Referral Traffic](/help/dashboards/re
    ![Auswahl der Analytics-Anbieter in Brands Management mit Adobe Analytics, Google Analytics 4 und Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
 1. Wählen Sie bei Aufforderung **Anmelden** und authentifizieren Sie sich bei der Adobe ID, die CJA-Zugriff in der IMS-Organisation der Site hat, und klicken Sie dann auf **Verbinden**. Adobe Brand Visibility erkennt die CJA-Datenansichten, die über Ihren bestehenden Adobe-Zugriff verfügbar sind, und gruppiert sie nach CJA-Verbindung, wenn diese Informationen verfügbar sind.
+
+   ![Customer Journey Analytics-Verbindungsschritt mit der Schaltfläche „Verbinden“](/help/dashboards/assets/brands-management-cja-connect.png)
 
 1. Überprüfen Sie die vorgeschlagene **Datenansicht**. Adobe Brand Visibility wählt eine empfohlene Datenansicht aus, sofern möglich. Sie können eine andere auswählen.
 
