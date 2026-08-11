@@ -36,7 +36,7 @@ Um die Verbindung abzuschließen, benötigen Sie Folgendes:
 * Zugriff in derselben IMS-Organisation wie die ausgewählte Adobe Brand Visibility-Site.
 * Berechtigung zum Verwalten der Konfiguration in Adobe Brand Visibility (andernfalls ist die Konfiguration sichtbar, aber ihre Aktionen sind deaktiviert).
 
-Sie **** kein Adobe Developer Console-Projekt erstellen, Server-zu-Server-Anmeldeinformationen konfigurieren, ein technisches Konto angeben oder eine Client-ID oder ein Client-Geheimnis eingeben. Adobe Brand Visibility verwendet Ihre bestehende Adobe-Anmeldung, um die CJA-Datenansichten zu ermitteln, auf die Sie bereits Zugriff haben. Es ist kein separates OAuth-Fenster oder ein Einverständnis-Roundtrip erforderlich.
+Sie **&#x200B;**&#x200B;kein Adobe Developer Console-Projekt erstellen, Server-zu-Server-Anmeldeinformationen konfigurieren, ein technisches Konto angeben oder eine Client-ID oder ein Client-Geheimnis eingeben. Adobe Brand Visibility verwendet Ihre bestehende Adobe-Anmeldung, um die CJA-Datenansichten zu ermitteln, auf die Sie bereits Zugriff haben. Es ist kein separates OAuth-Fenster oder ein Einverständnis-Roundtrip erforderlich.
 
 ## Customer Journey Analytics mit dem Referral Traffic-Dashboard verbinden {#connect}
 
