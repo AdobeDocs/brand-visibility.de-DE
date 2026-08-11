@@ -17,10 +17,10 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
 workflow-type: tm+mt
-source-wordcount: 958
-ht-degree: 64%
+source-wordcount: 1175
+ht-degree: 43%
 
 ---
 
@@ -47,6 +47,15 @@ Diese Integration schließt die Lücke zwischen der Messung der KI-Sichtbarkeit 
 
 Der Verbindungsfluss beginnt im Dashboard [Referral Traffic](/help/dashboards/referral-traffic.md) wie folgt:
 
+### Bevor Sie beginnen {#before-you-start}
+
+* Für die Adobe Analytics-Integration ist das kostenpflichtige Adobe Brand Visibility-Angebot erforderlich.
+* Melden Sie sich mit einem Adobe-Konto an, das in derselben IMS-Organisation Zugriff auf Adobe Analytics hat wie die Site, die Sie konfigurieren.
+* Ihr Adobe Analytics-Produktzugriff muss die Report Suite enthalten, zu der Sie eine Verbindung herstellen möchten.
+* Sie müssen über die Berechtigung zum Verwalten der Konfiguration in Adobe Brand Visibility verfügen.
+
+Sie müssen kein Adobe Developer Console-Projekt erstellen oder ein technisches Konto, eine Client-ID oder ein Client-Geheimnis angeben. Adobe Brand Visibility verwendet Ihre bestehende Adobe-Anmeldung, um die Adobe Analytics-Unternehmen und Report Suites zu ermitteln, auf die Sie bereits Zugriff haben.
+
 1. Öffnen Sie das Dashboard [Referral Traffic](/help/dashboards/referral-traffic.md). Die Standardansicht ist **Traffic-Erkenntnisse**.
 
 1. Wählen Sie die Registerkarte **Geschäftliche Auswirkungen** aus. Wenn kein Analyseanbieter verbunden ist, wird folgender Banner angezeigt: **Verbinden, um geschäftliche Auswirkungen anzuzeigen**, mit **Mit Analytics verbinden**.
@@ -57,22 +66,33 @@ Der Verbindungsfluss beginnt im Dashboard [Referral Traffic](/help/dashboards/re
 
    ![Auswahl der Analytics-Anbieter in Brands Management mit Adobe Analytics, Google Analytics 4 und Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. Geben Sie unter **Anmeldedaten** die **Client-ID** und das **Client-Geheimnis** ein und wählen Sie dann **Verifizieren und fortfahren** aus. Bitte beachten Sie Folgendes:
+1. Wählen Sie **Verbindung mit Adobe Analytics herstellen** aus. Wenn Sie dazu aufgefordert werden, melden Sie sich mit dem Adobe-Konto an, das Zugriff auf die IMS-Organisation der Website und auf Adobe Analytics Report Suites hat.
 
-   * **Verifizieren und fortfahren** ist nur verfügbar, wenn beide Felder ausgefüllt sind.
-   * Nach erfolgreicher Verifizierung werden die Report Suites geladen.
-   * Verwenden Sie die **Client-ID** und das **Client-Geheimnis** eines [technischen Kontos](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/), das Zugriff auf die benötigte Report Suite hat.
+   ![Adobe Analytics-Verbindungsschritt mit der Schaltfläche „Mit Adobe Analytics verbinden“](/help/dashboards/assets/brands-management-analytics-connect.png)
 
-1. Wählen Sie unter **Konfiguration** eine **Report Suite** aus.
+1. Wenn über Ihr Konto mehr als ein Adobe Analytics-Unternehmen verfügbar ist, wählen Sie das Unternehmen aus, dem die benötigte Report Suite gehört, und klicken Sie dann auf **Weiter**. Wenn nur ein berechtigtes Unternehmen verfügbar ist, überspringt Adobe Brand Visibility diesen Schritt.
 
-   Wenn eine Report Suite ausgewählt wird, lädt Adobe Brand Visibility die für diese Suite verfügbaren **Seiten** URL-Dimension).
+   ![Adobe Analytics-Unternehmensauswahl mit den verfügbaren Unternehmen](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. Wählen Sie eine **Seiten-URL-Dimension** (Suite-spezifische Dimensionsliste) aus und klicken Sie dann auf **Speichern und aktivieren**.
+1. Überprüfen Sie die vorgeschlagenen **Report Suite** und **Seiten-URL Dimension** und wählen Sie dann **Speichern und aktivieren**. Bitte beachten Sie Folgendes:
 
-   * **Seiten-URL-Dimension** bleibt deaktiviert, bis eine Report Suite ausgewählt und Dimensionen geladen wurden.
-   * **Speichern und aktivieren** ist erst verfügbar, nachdem Sie eine Seiten-URL-Dimension ausgewählt haben.
+   * Adobe Brand Visibility wählt empfohlene Werte nach Möglichkeit vorab aus. Sie können jede der beiden Optionen ändern.
+   * Die Standarddimension **Seite** ist standardmäßig verfügbar.
+   * Wenn Sie eine andere Report Suite auswählen, lädt Adobe Brand Visibility die verfügbaren Seitendimensionsoptionen dieser Suite.
 
-1. Nach dem Speichern sollte für die Konfiguration der Status **Verbunden** angzeigt werden. Über **Zum Dashboard „Referral Traffic“** können Sie zum Dashboard „Referral Traffic“ zurückkehren. In **Referral Traffic** sollte auf der Registerkarte **Geschäftliche Auswirkungen** der Status als **Mit Adobe Analytics verbunden** angezeigt werden.
+   ![Überprüfungsbildschirm der Report Suite- und Seiten-URL-Dimension mit Speichern und aktivieren](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+
+1. Nach dem Speichern zeigt die Konfiguration den Status **Verbunden** an. Über **Zum Dashboard „Referral Traffic“** können Sie zum Dashboard „Referral Traffic“ zurückkehren. In **Referral Traffic** sollte auf der Registerkarte **Geschäftliche Auswirkungen** der Status als **Mit Adobe Analytics verbunden** angezeigt werden.
+
+   ![Adobe Analytics-Konfiguration, die die Dimension „Verbundener Status“, „Report Suite“ und „Seiten-URL“ anzeigt](/help/dashboards/assets/brands-management-analytics-connected.png)
+
+### Wenn Ihr Unternehmen oder Ihre Report Suite fehlt {#troubleshooting}
+
+Der Verbindungsfluss spiegelt den bestehenden Adobe Analytics-Zugriff des angemeldeten Benutzers wider; er gewährt keinen zusätzlichen Zugriff.
+
+* Vergewissern Sie sich, dass Sie sich mit dem richtigen Adobe-Konto und der richtigen IMS-Organisation angemeldet haben.
+* Bitten Sie einen Adobe Analytics-Produktadministrator oder Systemadministrator, Ihre Produktzuweisung, Produktprofilberechtigungen und den Zugriff auf die Report Suite zu überprüfen.
+* Melden Sie sich nach Zugriffsänderungen bei Bedarf ab und wieder an. Wählen Sie dann erneut **Mit Adobe Analytics verbinden** aus.
 
 ### Nach Herstellen der Verbindung {#after-connect}
 

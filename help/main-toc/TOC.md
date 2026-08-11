@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Steigern Sie Ihre Markendarstellung mit Adobe Brand Visibility. Verfolgen Sie Erwähnungen nach, gewinnen Sie Erkenntnisse und dominieren Sie bei der KI-gestützten Suche. Übernehmen Sie die Kontrolle über Ihre Sichtbarkeit. Beginnen Sie jetzt mit der Optimierung.
 nudge: purple
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
 workflow-type: tm+mt
-source-wordcount: '211'
-ht-degree: 70%
+source-wordcount: '215'
+ht-degree: 80%
 
 ---
 
@@ -39,14 +39,14 @@ ht-degree: 70%
     + [Inhaltssichtbarkeit wiederherstellen](/help/dashboards/opportunities/recover-content-visibility.md)
     + [LLM-freundliche Zusammenfassungen hinzufügen](/help/dashboards/opportunities/add-llm-friendly-summaries.md)
     + [Relevante häufig gestellte Fragen hinzufügen](/help/dashboards/opportunities/add-relevant-faqs.md)
-    + [Hinzufügen von Multimedia-Transkriptzusammenfassungen](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
-    + [Inhaltsverzeichnis hinzufügen](/help/dashboards/opportunities/add-table-of-contents.md)
+    + [Zusammenfassung von Multimedia-Transkripten hinzufügen](/help/dashboards/opportunities/add-multimedia-transcript-summaries.md)
+    + [Hinzufügen von Inhaltsverzeichnissen](/help/dashboards/opportunities/add-table-of-contents.md)
     + [Komplexe Inhalte vereinfachen](/help/dashboards/opportunities/simplify-complex-content.md)
     + [Wikipedia-Analyse](/help/dashboards/opportunities/wikipedia-analysis.md)
     + [YouTube-Sentiment-Analyse](/help/dashboards/opportunities/youtube-sentiment-analysis.md)
     + [Reddit-Sentiment-Analyse](/help/dashboards/opportunities/reddit-sentiment-analysis.md)
     + [Sentiment-Analyse von Zitierungen](/help/dashboards/opportunities/cited-sentiment-analysis.md)
-    + [Produktkatalog anreichern](/help/dashboards/opportunities/enrich-product-catalog.md)
+    + [Anreichern von Produktkatalogen](/help/dashboards/opportunities/enrich-product-catalog.md)
     + [Anreichern von Produktdetailseiten](/help/dashboards/opportunities/enrich-product-detail-pages.md)
   + [Markenverwaltung](/help/dashboards/brands-management.md)
   + [Kundenkonfiguration](/help/dashboards/customer-configuration.md)
@@ -69,12 +69,13 @@ ht-degree: 70%
     + [Akamai (BYOCDN)](/help/dashboards/optimize-at-edge/akamai-byocdn.md)
     + [Cloudflare (BYOCDN)](/help/dashboards/optimize-at-edge/cloudflare-byocdn.md)
     + [CloudFront (BYOCDN)](/help/dashboards/optimize-at-edge/cloudfront-byocdn.md)
-    + [Azure-Haustür (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
+    + [Azure Front Door (BYOCDN)](/help/dashboards/optimize-at-edge/azure-front-door-byocdn.md)
     + [Apache HTTP Server](/help/dashboards/optimize-at-edge/apache-http-server.md)
   + [Aufprallmessgerät](/help/dashboards/opportunities/impact-measurement-engine.md)
   + [Zugangssteuerung](/help/dashboards/access-control.md)
   + [Adobe Analytics-Integration](/help/dashboards/adobe-analytics-integration.md)
   + [Google Analytics-Integration](/help/dashboards/google-analytics-integration.md)
+  + [Customer Journey Analytics-Integration](/help/dashboards/customer-journey-analytics-integration.md)
   + [Semrush-Vorschläge](/help/dashboards/semrush-suggestions.md)
   + [Zitierungsversuch](/help/dashboards/citation-attempt.md)
   + [Synthetische Personas](/help/dashboards/synthetic-personas.md)
