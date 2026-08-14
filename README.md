@@ -1,5 +1,5 @@
 ---
-source-git-commit: 66f8e4ab4959905042692ca9a89a2e223e52f6b8
+source-git-commit: 8f1c777d176e7d30de2dbcb81773c45842e29bed
 workflow-type: tm+mt
 source-wordcount: '521'
 ht-degree: 0%
@@ -62,4 +62,3 @@ Im öffentlichen Repository werden Pull-Anforderungen automatisierte Kennzeichnu
 
 * **Änderung an Autor gesendet**: Der Autor wurde über die ausstehende Pull-Anforderung informiert.
 * **ready-to-merge**: Bereit zur Überprüfung durch unser Pull-Anforderung-Überprüfungsteam.
-
