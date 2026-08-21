@@ -1,9 +1,9 @@
 ---
 title: Markensichtbarkeit-Übersicht
 description: Erfahren Sie, wie das Markensichtbarkeit die KI-Sichtbarkeit Ihres Unternehmens anhand der von Ihnen konfigurierten Prompt-Strategie misst.
-source-git-commit: 5fb5d2d783b8cab0ba25846f10f35d42c8c312e7
+source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
-source-wordcount: '801'
+source-wordcount: '771'
 ht-degree: 1%
 
 ---
@@ -75,10 +75,8 @@ Die folgende Tabelle fasst zusammen, wie sich die Markenpräsenz-Metriken im erw
 | Testversion | Erweitert | Anmerkungen |
 |---|---|---|
 | **Sichtbarkeitsbewertung** | **Markensichtbarkeit** | Umbenannt. Markensichtbarkeit misst den Prozentsatz der Eingabeaufforderungen, in denen Ihre Marke erwähnt wird. |
-| **Markenerwähnung** | **Antworten mit Erwähnungen** | Umbenannt. Wird nach derselben Methode wie die Testerfahrung berechnet - jede Antwort wird einmal gezählt, wenn Ihre Marke erwähnt wird. |
-| **Zitate** | **Antworten mit Zitaten** | Umbenannt. Wird nach derselben Methode wie die Testerfahrung berechnet - jede Antwort wird einmal gezählt, wenn Ihre Website zitiert wird. |
-| - | **Erwähnungen** | **Neu.** Zählt jedes Vorkommen Ihrer Marke in KI-generierten Antworten. |
-| - | **Zitate** | **Neu.** Zählt jedes Zitat-Vorkommen in KI-generierten Antworten. |
+| **Markenerwähnung** | **Erwähnungen** | Umbenannt. Wird nach derselben Methode wie die Testerfahrung berechnet - jede Antwort wird einmal gezählt, wenn Ihre Marke erwähnt wird. |
+| **Zitate** | **Zitate** | Umbenannt. Wird nach derselben Methode wie die Testerfahrung berechnet - jede Antwort wird einmal gezählt, wenn Ihre Website zitiert wird. |
 | - | **Sichtbarkeit von Source** | **Neu.** Misst, wie oft Ihre Website als Quelle in KI-generierten Antworten verwendet wird. |
 | **Beliebtheit** | **Themenband** | Ersetzt durch das tatsächliche Suchvolumen für ein Thema anstelle einer hohen, Medium- oder niedrigen Klassifizierung. |
 | **Share of Voice** | **Share of Voice** | Aktualisierte Methodik, die die Suchnachfrage und die Position des Rankings berücksichtigt, um ein repräsentativeres Maß für die Sichtbarkeit Ihrer Marke zu bieten. |
@@ -95,4 +93,4 @@ Die Eingabeaufforderungs-Organisation wurde auch in der erweiterten Benutzerober
 
 >[!NOTE]
 >
->Einige Metriken in der erweiterten -Version verwenden aktualisierte Methoden und zusätzliche Datenquellen. Daher können die Werte von denen abweichen, die während der Testphase angezeigt werden. Verwenden Sie beim Vergleich der historischen Leistung **Antworten mit Erwähnungen** und **Antworten mit Zitaten** für den nächsten Vergleich mit den Testmetriken und konzentrieren Sie sich auf allgemeine Trends anstatt auf direkte Eins-zu-eins-Metrikvergleiche.
+>Einige Metriken in der erweiterten -Version verwenden aktualisierte Methoden und zusätzliche Datenquellen. Daher können die Werte von denen abweichen, die während der Testphase angezeigt werden. Verwenden Sie beim Vergleich der historischen Leistung **Erwähnungen** und **Zitate** für den engsten Vergleich mit den Testmetriken und konzentrieren Sie sich auf die Gesamttrends anstatt auf direkte Eins-zu-eins-Metrikvergleiche.
