@@ -17,7 +17,7 @@ topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 334
 ht-degree: 85%
@@ -50,7 +50,7 @@ Rufen Sie vor dem Konfigurieren Ihres CDN Ihre Edge Optimize-API-Schlüssel von 
    >[!NOTE]
    >Im Dialogfeld wird möglicherweise angezeigt, dass die Einrichtung nicht abgeschlossen ist. Dies ist normal, solange das Routing noch nicht verifiziert ist. Sie können den API-Schlüssel aber trotzdem kopieren, damit Ihr IT- oder CDN-Team die Konfiguration abschließen kann.
 
-Wenn Sie Hilfe zu den oben genannten Schritten benötigen, wenden Sie sich an Ihr Adobe-Accountteam oder an `llmo-at-edge@adobe.com`.
+Wenn Sie Hilfe zu den oben genannten Schritten benötigen, wenden Sie sich an Ihr Adobe-Accountteam oder an `abv-at-edge@adobe.com`.
 
 ## Staging-API-Schlüssel (optional)
 
@@ -72,7 +72,7 @@ Um das Routing in einer Testumgebung zu validieren, bevor das Produktions-Routin
 
 Stellen Sie dieselben Routing-Regeln in Ihrer Staging-Umgebung mithilfe des Staging-API-Schlüssels bereit.
 
-Wenn Sie Hilfe benötigen, wenden Sie sich an `llmo-at-edge@adobe.com`.
+Wenn Sie Hilfe benötigen, wenden Sie sich an `abv-at-edge@adobe.com`.
 
 ## Nächste Schritte
 

@@ -24,7 +24,7 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 90799fe9dc000b598a3949822cb4fe7581950bfc
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
 source-wordcount: 3288
 ht-degree: 86%
@@ -70,7 +70,7 @@ Starten Sie den Onboarding-Prozess in Ihrem Adobe Brand Visibility-Konto:
 1. Für Kunden von AEM Cloud Service Managed Fastly ist die Routing-Einrichtung selbstständig und kann direkt in der Adobe Brand Visibility-Benutzeroberfläche abgeschlossen werden. Für Kundschaften, die andere CDN-Anbieter verwenden, muss Ihr IT-/CDN-Team die erforderlichen Einrichtungs- und Voraussetzungsschritte durchführen. Weitere Anleitungen finden Sie in den Handbüchern mit Beispiel-CDNs unten.
 
 >[!NOTE]
->Bitte beachten Sie die folgenden detaillierten Anleitungen, die den gesamten Onboarding-Fluss abdecken. Bei Problemen, die nicht in diesen Handbücher behandelt werden, können Sie sich an `llmo-at-edge@adobe.com` wenden.
+>Bitte beachten Sie die folgenden detaillierten Anleitungen, die den gesamten Onboarding-Fluss abdecken. Bei Problemen, die nicht in diesen Handbücher behandelt werden, können Sie sich an `abv-at-edge@adobe.com` wenden.
 
 Voraussetzungen für Ihr IT-/CDN-Team:
 
@@ -103,7 +103,7 @@ Um den Einrichtungsprozess zu durchlaufen, wählen Sie unten Ihren CDN-Anbieter 
 
 >[!NOTE]
 >
->Wenn Ihr CDN-Anbieter oben nicht aufgeführt ist oder Sie Ihre Domain oder E-Mail in der Adobe Brand Visibility-Benutzeroberfläche nicht finden, wenden Sie sich bitte an `llmo-at-edge@adobe.com`, um Unterstützung beim Onboarding zu erhalten. Sobald die Einrichtungskonfigurationen abgeschlossen sind, können Sie bei den Opportunities von Edge in Adobe Brand Visibility Optimierungsvorschläge bereitstellen.
+>Wenn Ihr CDN-Anbieter oben nicht aufgeführt ist oder Sie Ihre Domain oder E-Mail in der Adobe Brand Visibility-Benutzeroberfläche nicht finden, wenden Sie sich bitte an `abv-at-edge@adobe.com`, um Unterstützung beim Onboarding zu erhalten. Sobald die Einrichtungskonfigurationen abgeschlossen sind, können Sie bei den Opportunities von Edge in Adobe Brand Visibility Optimierungsvorschläge bereitstellen.
 
 Jede der oben genannten CDN-Setup-Anleitungen enthält am Ende detaillierte Überprüfungsschritte, mit denen Sie sicherstellen können, dass der Agent-basierter Traffic korrekt weitergeleitet wird und dass der menschliche Traffic nicht betroffen ist.
 
@@ -239,7 +239,7 @@ The CDN is where the optimized version of the page is assembled and delivered to
 
 F. Was passiert, wenn mein Onboarding für „Optimize at Edge“ noch nicht erfolgt ist?
 
-Wenn Sie auf **Optimierungen bereitstellen** klicken, bevor Sie die erforderliche Einrichtung abgeschlossen haben, werden keinerlei Änderungen auf Ihre Site angewendet. Stattdessen werden Sie in einem Popup-Dialogfeld aufgefordert, sich unter `llmo-at-edge@adobe.com` an unser Team zu wenden, um Unterstützung beim Onboarding zu erhalten. Bis zum Abschluss des Onboardings können Sie weiter die erkannten Möglichkeiten und Vorschläge erkunden, der Bereitstellungs-Workflow mit einem Klick bleibt jedoch inaktiv.
+Wenn Sie auf **Optimierungen bereitstellen** klicken, bevor Sie die erforderliche Einrichtung abgeschlossen haben, werden keinerlei Änderungen auf Ihre Site angewendet. Stattdessen werden Sie in einem Popup-Dialogfeld aufgefordert, sich unter `abv-at-edge@adobe.com` an unser Team zu wenden, um Unterstützung beim Onboarding zu erhalten. Bis zum Abschluss des Onboardings können Sie weiter die erkannten Möglichkeiten und Vorschläge erkunden, der Bereitstellungs-Workflow mit einem Klick bleibt jedoch inaktiv.
 
 F: Was passiert, wenn der Inhalt an der Quelle aktualisiert wird?
 

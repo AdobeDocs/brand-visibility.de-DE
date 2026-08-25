@@ -21,7 +21,7 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
 ht-degree: 84%
@@ -71,7 +71,7 @@ Weiterleiten von Agent-basiertem Traffic an Edge Optimize:
 
    Um das Routing jederzeit zu deaktivieren, kehren Sie zum Abschnitt **Optimierungen für AI Agents bereitstellen** in der Registerkarte **CDN-Konfiguration** zurück und klicken Sie auf **Deaktivieren**.
 
-Wenn Sie Hilfe zu den oben genannten Schritten benötigen, wenden Sie sich an Ihr Adobe-Accountteam oder an `llmo-at-edge@adobe.com`.
+Wenn Sie Hilfe zu den oben genannten Schritten benötigen, wenden Sie sich an Ihr Adobe-Accountteam oder an `abv-at-edge@adobe.com`.
 
 ## Fehlerbehebung
 
@@ -117,7 +117,7 @@ Verwenden Sie die folgende Liste zum Identifizieren des Fehlers und befolgen Sie
 
    **Empfehlung:** Melden Sie sich von Adobe Brand Visibility ab, melden Sie sich wieder an und versuchen Sie dann erneut, das Routing zu aktivieren.
 
-Wenn das Problem weiterhin besteht, wenden Sie sich an Ihr Adobe-Accountteam oder an `llmo-at-edge@adobe.com`.
+Wenn das Problem weiterhin besteht, wenden Sie sich an Ihr Adobe-Accountteam oder an `abv-at-edge@adobe.com`.
 
 ## (Optional) Überprüfen der Einrichtung
 

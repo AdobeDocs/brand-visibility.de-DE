@@ -19,10 +19,10 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 45119f7d209b692de80a24c7865654658acfe7f3
 workflow-type: tm+mt
 source-wordcount: 2557
-ht-degree: 78%
+ht-degree: 87%
 
 ---
 
@@ -49,6 +49,8 @@ Es gibt zwei Möglichkeiten, CloudFront für „Optimieren“ bei Edge zu konfig
 
 ## Option 1: Geführte Einrichtung in Adobe Brand Visibility
 
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+
 1. Öffnen Sie **CDN-**) für die URL, die Sie konfigurieren möchten.
 2. Wählen **unter „Optimierungen für KI** Agenten bereitstellen bei **die Option** Aktivieren“ aus.
 3. Wählen Sie **Routing in CloudFront (Beta) bereitstellen**.
@@ -61,7 +63,7 @@ Es gibt zwei Möglichkeiten, CloudFront für „Optimieren“ bei Edge zu konfig
 
 >[!NOTE]
 >
->Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2: Manuelle Einrichtung
 
@@ -85,7 +87,7 @@ Führen Sie die folgenden Schritte aus, um CloudFront manuell zu konfigurieren.
    |--------|-------|
    | `x-edgeoptimize-api-key` | Ihr API-Schlüssel |
    | `x-forwarded-host` | `www.example.com` |
-   | `x-edgeoptimize-fetcher-key` | Ihr Abrufschlüssel (nur bei WAFS erforderlich) |
+   | `x-edgeoptimize-fetcher-key` | Ihr Fetcher-Schlüssel (nur erforderlich bei WAF-Zulassungsliste) |
 
    Ersetzen Sie `www.example.com` durch Ihre tatsächliche Website-Domain und `Your API key` durch den vom Adobe-Support bereitgestellten Edge Optimize-API-Schlüssel.
 
@@ -271,24 +273,24 @@ Die automatisch erstellte Rolle verfügt über eine`AWSLambdaBasicExecutionRole`
 
 #### Korrigieren des Links CloudWatch-Protokolle
 
-Standardmäßig verweist der **CloudWatch-Protokolle anzeigen** Tastaturbefehl in der Lambda-Konsole auf `/aws/lambda/FUNCTION_NAME` in `us-east-1` - die falsche Protokollgruppe für Lambda@Edge. Konfigurieren Sie eine benutzerdefinierte Protokollgruppe so, dass der Link auf den richtigen Pfad verweist.
+Standardmäßig verweist der Tastaturbefehl **CloudWatch-Protokolle anzeigen** in der Lambda-Konsole auf `/aws/lambda/FUNCTION_NAME` in `us-east-1` – die falsche Protokollgruppe für Lambda@Edge. Konfigurieren Sie eine benutzerdefinierte Protokollgruppe, damit der Link auf den korrekten Pfad verweist.
 
-**Navigation:** AWS Console > Lambda > [Ihre Funktion] > Konfiguration > Überwachungs- und Betriebswerkzeuge
+**Navigation:** AWS-Konsole > Lambda > [Ihre Funktion] > Konfiguration > Überwachungs- und Betriebs-Tools
 
 1. Klicken Sie auf **Bearbeiten**.
 
-2. Wählen **unter „CloudWatch-Protokollgruppe** die Option **Benutzerdefiniert** aus.
+2. Wählen Sie unter **CloudWatch-Protokollgruppe** die Option **Benutzerdefiniert** aus.
 
-3. Legen Sie den benutzerdefinierten Protokollgruppennamen auf `/aws/lambda/us-east-1.edgeoptimize-origin` fest.
+3. Legen Sie `/aws/lambda/us-east-1.edgeoptimize-origin` als Namen der benutzerdefinierten Protokollgruppe fest.
 
-4. Lassen **unter** das Kontrollkästchen **Erforderliche Berechtigungen hinzufügen** (**)**.
+4. Lassen Sie unter **Berechtigungen** das Kontrollkästchen **Erforderliche Berechtigungen hinzufügen** **deaktiviert**.
 
-   ![Lambda-Konfiguration für benutzerdefinierte Protokollgruppen](/help/assets/optimize-at-edge/cloudfront-lambda-custom-log-group.png)
+   ![Konfiguration der benutzerdefinierten Lambda-Protokollgruppe](/help/assets/optimize-at-edge/cloudfront-lambda-custom-log-group.png)
 
 5. Klicken Sie auf **Speichern**.
 
 >[!NOTE]
->Auch nach dieser Fehlerbehebung wird der Link **CloudWatch-** anzeigen) den richtigen Protokollgruppennamen öffnen, aber möglicherweise keine Daten anzeigen, wenn Sie sich in der falschen Region befinden. Lambda@Edge-Protokolle werden in der Edge-Region geschrieben, die die Anfrage verarbeitet hat (z. B. `eu-west-1`, `ap-south-1`), nicht `us-east-1`. Sie müssen weiterhin zur richtigen Region in CloudWatch wechseln, um die Protokolle anzuzeigen.
+>Selbst nach dieser Korrektur öffnet der Link **CloudWatch-Protokolle anzeigen** zwar den richtigen Namen der Protokollgruppe, zeigt aber möglicherweise keine Daten an, wenn Sie sich in der falschen Region befinden. Lambda@Edge-Protokolle werden in der Edge-Region geschrieben, die die Anfrage bedient hat (z. B. `eu-west-1`, `ap-south-1`), und nicht in `us-east-1`. Sie müssen weiterhin zur korrekten Region in CloudWatch wechseln, um die Protokolle zu sehen.
 
 #### Version veröffentlichen
 
@@ -321,7 +323,7 @@ Standardmäßig verweist der **CloudWatch-Protokolle anzeigen** Tastaturbefehl i
 
 4. Klicken Sie auf **Änderungen speichern**.
 
-### Zulassen, dass bei Edge durch Firewall-Regeln optimiert wird (optional)
+### Zulassen von „Optimize at Edge“ durch Firewall-Regeln (optional)
 
 {{waf-allowlist-setup}}
 
