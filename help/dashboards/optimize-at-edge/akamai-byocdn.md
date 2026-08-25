@@ -4,24 +4,15 @@ description: Erfahren Sie, wie Sie Akamai BYOCDN für „Optimieren“ bei Edge 
 feature: Opportunities
 autotag-review: '2026-07-15T17:40:02.356Z'
 TQID: 'https://experienceleague.adobe.com/XlHpXbtxqPl-XQQKWeQc3rbsizCT7U0TF1bQkyv0iM8'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: 40b366826935c6b760a6006f5bfce3775664e204
 workflow-type: tm+mt
-source-wordcount: 1170
-ht-degree: 46%
+source-wordcount: 1218
+ht-degree: 61%
 
 ---
 
@@ -32,7 +23,7 @@ Diese Konfiguration leitet den Agent-basierten Traffic (Anfragen von KI-Bots und
 
 **Voraussetzungen**
 
-Bevor Sie die Regeln für den Akamai Property Manager einrichten, stellen Sie sicher, dass Sie über Folgendes verfügen:
+Stellen Sie vor dem Einrichten der Akamai Property Manager-Regeln sicher, dass Sie über Folgendes verfügen:
 
 * Zugriff auf den Akamai Property Manager für Ihre Domain.
 * Einen Edge Optimize-API-Schlüssel, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
@@ -78,7 +69,7 @@ Wenn Sie noch keinen geeigneten API-Client haben, erstellen Sie einen im Akamai 
 
 >[!NOTE]
 >
->Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [llmo-at-edge@adobe.com](mailto:llmo-at-edge@adobe.com).
+>Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2: Manuelle Einrichtung
 
@@ -139,7 +130,7 @@ Legen Sie folgende eingehende Anfrage-Header fest:
 
 ![Ändern der eingehenden Anfrage-Header](/help/assets/optimize-at-edge/akamai-step5-request.png)
 
-### Zulassen, dass bei Edge durch Firewall-Regeln optimiert wird (optional)
+### Zulassen von „Optimize at Edge“ durch Firewall-Regeln (optional)
 
 {{waf-allowlist-setup}}
 
@@ -165,44 +156,64 @@ Festlegen des `x-forwarded-host`-Headers auf `{{builtin.AK_HOST}}`
 
 ### &#x200B;9. Standort-Failover
 
-Die Site-Failover-Konfiguration besteht aus zwei Teilen: einem Failover-Verhalten innerhalb der Haupt-Routing-Regel von Optimize at Edge und einer gleichrangigen Regel, die eine Antwort-Kopfzeile hinzufügt, wenn ein Fallback erfolgt.
+Die Site-Failover-Konfiguration besteht aus zwei Teilen: dem Failover-Verhalten (konfiguriert innerhalb der Haupt-Routing-Regel von „optimize-at-edge“) und einer separaten Header-Regel für den Failover-Test.
 
-#### 9a. Konfigurieren des Site-Failover-Verhaltens
+#### 9a. Site-Failover-Verhalten (innerhalb der Haupt-Routingregel „optimieren an Edge„)
 
-Erstellen Sie innerhalb der Routingregel „Optimieren bei Edge&quot; eine untergeordnete Regel mit dem Namen **Site-Failover-Verhalten**. Setzen Sie ihn auf **Übereinstimmung mit &quot;**&quot; und fügen Sie die folgenden Kriterien hinzu:
+Erstellen Sie innerhalb der Haupt-Routing-Regel von „Optimize at Edge“ eine untergeordnete Regel mit dem Namen **Failover-Verhalten der Site**. Setzen Sie diese Regel auf **Beliebige Übereinstimmung** und fügen Sie die folgenden Kriterien hinzu:
 
-* **Antwort-Status-**) liegt im Bereich `400` bis `599`.
+* **Antwort-Status-Code** liegt im Bereich von `400` bis `599`.
 * **Ursprungs-Timeout** ist `Yes`.
+
+Fügen Sie dieser untergeordneten Regel das Site-Failover-Verhalten und das erweiterte XML-Snippet hinzu.
+
+>[!IMPORTANT]
+>
+>Der XML-Ausschnitt in diesem Schritt erfordert das **erweiterte** Verhalten. In einigen Akamai-Umgebungen ist dieses Verhalten bei der Selbstbearbeitung nicht verfügbar. Falls die Option **Erweitert** nicht angezeigt wird, wenden Sie sich bitte an Ihr Akamai-Konto-Team oder den Akamai-Support, um die erforderliche Konfiguration zu aktivieren.
 
 ![Site-Failover](/help/assets/optimize-at-edge/akamai-step9-failover.png)
 
-![Konfigurieren des Site-Failover-Verhaltens](/help/assets/optimize-at-edge/akamai-step9-failover-settings.png)
+Fügen Sie den Anfrage-Header `x-edgeoptimize-request` mit dem Wert `fo` über Advanced XML hinzu:
 
-#### 9b. Konfigurieren der Header-Regel für die Failover-Antwort
+```
+<forward:availability.fail-action2>
+<add-header>
+<status>on</status>
+<name>x-edgeoptimize-request</name>
+<value>fo</value>
+</add-header>
+</forward:availability.fail-action2>
+```
+
+![Failover-Verhalten](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
+
+#### 9b. Failovertest-Header-Regel (gleichrangige Regel)
 
 >[!IMPORTANT]
 >
 >Erstellen Sie die Regel **EdgeOptimize Failover – Test-Header** als **gleichrangige Regel** (auf derselben Ebene) der Routing-Regeln – **nicht** in diese verschachtelt. In der Regelstruktur des Akamai Property Manager sollte die Hierarchie wie folgt aussehen:
 >
 >```
->▼ Optimize at Edge                         ← parent rule group
->   ▼ Optimize at Edge Routing               ← routing child
->       Site Failover Behavior                 ← nested child
->   EdgeOptimize Failover - Test Header      ← sibling of routing child
+>▼ Optimize at Edge                          ← parent rule
+>   ▼ Optimize at Edge Routing                ← routing rule
+>           Site Failover Behavior                ← child of the routing rule
+>   EdgeOptimize Failover - Test Header       ← sibling of the routing rule
 >```
 >
->Die gleichrangige Regel wird ausgewertet, wenn Akamai die fehlgeschlagene Anfrage für den ursprünglichen Host-Namen neu erstellt. Das API-Schlüsselkriterium in der Routing-Regel verhindert, dass diese Anfrage erneut an Edge Optimize gesendet wird.
+>Dadurch wird sichergestellt, dass die Header-Regel des Failover-Tests für **alle** Routing-Regeln und nicht nur für eine bewertet wird.
 >
 >Stellen Sie außerdem sicher, dass die Regel **Optimize at Edge Routing** nicht durch eine spätere übereinstimmende Regel überschrieben wird, die den Ursprung, das Caching-Verhalten oder die Cache-ID für dieselben Anfragen ändert. Wenn eine andere übereinstimmende Regel diese Verhaltensweisen zurücksetzt, funktionieren Routing oder Caching der Art „Optimize at Edge“ möglicherweise nicht wie erwartet.
 
-![Konfigurieren der Header-Regel für die Failover-Antwort](/help/assets/optimize-at-edge/akamai-step9-failover-header.png)
+Wenn der Wert des Anfrage-Headers `x-edgeoptimize-request` gleich `fo` ist, legen Sie den ausgehenden Antwort-Header `x-edgeoptimize-fo` auf `true` fest.
 
-Site Failover stellt sicher, dass Akamai die Anfrage für Ihren ursprünglichen Hostnamen neu erstellt, wenn Edge Optimize einen Fehler zurückgibt oder eine Zeitüberschreitung auftritt, sodass der Besucher weiterhin die normale Antwort der Site erhält.
+![Failover-Regeln](/help/assets/optimize-at-edge/akamai-step9-failover-rules.png)
+
+Site-Failover stellt sicher, dass die Anfrage automatisch an Ihren Standardursprung zurückgeleitet wird, wenn Edge Optimize einen `4XX`- oder `5XX`-Fehler zurückgibt, sodass der bzw. die Endbenutzende weiterhin eine Antwort erhält.
 
 | Szenario | Verhalten |
 | --- | --- |
-| Edge Optimize gibt `2XX` oder `3XX` zurück | Die optimierte Antwort wird bereitgestellt. `x-edgeoptimize-request-id` ist vorhanden. |
-| Edge Optimize gibt `4XX`-`5XX` zurück oder die Herkunft überschreitet das Zeitlimit | Die Anfrage wird für den ursprünglichen Host-Namen neu erstellt. Die Antwort enthält `x-edgeoptimize-fo: true`. |
+| Edge Optimize gibt `2XX` zurück | Der Client erhält eine optimierte Antwort. |
+| Edge Optimize gibt `4XX` oder `5XX` zurück | Die Anfrage wird an den Standardursprung zurückgeleitet. |
 
 ## Überprüfen des Setups
 
