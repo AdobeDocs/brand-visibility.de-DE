@@ -4,26 +4,15 @@ description: Erfahren Sie, wie Sie Cloudflare BYOCDN for Optimize bei Edge in Ad
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
-source-wordcount: 1706
-ht-degree: 79%
+source-wordcount: 1738
+ht-degree: 78%
 
 ---
 
@@ -78,6 +67,8 @@ Es gibt zwei Möglichkeiten, Cloudflare für „Optimieren“ bei Edge zu konfig
 Für die manuelle Einrichtung müssen Sie den Worker manuell mit Ihrer Domain verknüpfen. Siehe [Hinzufügen einer Route zu Ihrer Domain](#add-a-route-to-your-domain).
 
 ## Option 1: Geführte Einrichtung in Adobe Brand Visibility
+
+>[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
 
 1. Öffnen Sie **CDN-**) für die URL, die Sie konfigurieren möchten.
 2. Wählen **unter „Optimierungen für KI** Agenten bereitstellen bei **die Option** Aktivieren“ aus.
@@ -303,6 +294,8 @@ Die Antwort sollte **nicht** den `x-edgeoptimize-request-id`-Header enthalten. D
 | `x-edgeoptimize-request-id` | Vorhanden – enthält eine eindeutige Anfrage-ID | Abwesend |
 | `x-edgeoptimize-fo` | Nur vorhanden, wenn Failover stattgefunden hat (Wert: `1`) | Abwesend |
 
-{{verify-routing-status-in-ui}}
+Der Status des Traffic-Routings kann auch in der Adobe Brand Visibility-Benutzeroberfläche überprüft werden. Navigieren Sie zu **Kundenkonfiguration** und wählen Sie die Registerkarte **CDN-Konfiguration** aus.
+
+![Optimierungen für AI Agents bereitstellen – abgeschlossen](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 
 {{return-to-overview}}
