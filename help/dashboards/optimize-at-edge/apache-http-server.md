@@ -2,9 +2,12 @@
 title: Optimize at Edge – Apache HTTP Server
 description: Erfahren Sie, wie Sie Apache HTTP Server (selbst gehosteter Reverse-Proxy) BYOCDN für „Optimize at Edge“ in Adobe Brand Visibility konfigurieren können.
 feature: Opportunities
-product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+product_v2:
+  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2:
+  - id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2:
+  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
 workflow-type: ht
 source-wordcount: 588
