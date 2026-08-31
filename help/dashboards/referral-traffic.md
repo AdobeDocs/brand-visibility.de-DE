@@ -4,22 +4,15 @@ description: Erfahren Sie, wie Sie mit dem Dashboard „Referral Traffic“ anze
 feature: Referral Traffic
 autotag-review: '2026-07-15T18:05:26.973Z'
 TQID: 'https://experienceleague.adobe.com/L1Aqqdbs-aPaX0Qj0ekHaQHjx0713gZfY740wIwAtRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e3c08d81-9e25-4503-9df5-8dd1f489aa99
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +31,7 @@ Navigieren Sie zu **Referral Traffic** und wählen Sie die Site aus, für die Si
 <!-- -->
 
 >[!NOTE]
->Sie können auch **Customer Journey Analytics** (CJA) verbinden, um die Registerkarte **Geschäftsauswirkungen** auszufüllen, sobald CJA für Ihr Unternehmen aktiviert wurde. Siehe [Customer Journey Analytics-Integration](/help/dashboards/customer-journey-analytics-integration.md) für weitere Details.
+>Sie können auch eine Verbindung mit **Customer Journey Analytics** (CJA) herstellen, um die Registerkarte **Geschäftliche Auswirkungen** auszufüllen, sobald CJA für Ihre Organisation aktiviert wurde. Weitere Informationen finden Sie unter [Customer Journey Analytics-Integration](/help/dashboards/customer-journey-analytics-integration.md).
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -85,7 +78,7 @@ Nachdem Sie den gewünschten Filter ausgewählt haben, klicken Sie auf **Filter 
 
 Das Dashboard zeigt die Gesamtleistung der Referenzen anhand von Schlüsselmetriken an, darunter die folgenden:
 
-* **Referral Traffic von LLMs** - Der gesamte Traffic von menschlichen Benutzern, die in KI-generierten Antworten auf Zitat-Links geklickt haben.
+* **Referral Traffic von LLM&#39;s** – Der gesamte Traffic von menschlichen Benutzenden, die auf Zitierungs-Links in KI-generierten Antworten geklickt haben.
 * **Einverständnisrate** – Der Prozentsatz der Besuchenden, die eine Einverständnisaufforderung akzeptieren.
 * **Absprungrate** – Der Prozentsatz der Sitzungen aus Referenzquellen, die kein Interaktionsereignis hatten.
 

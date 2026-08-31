@@ -1,36 +1,25 @@
 ---
 title: Protokollweiterleitung – Andere Anbieter (manueller Upload)
-description: Erfahren Sie, wie Sie bei Verwendung eines nicht unterstützten CDN-Anbieters CDN-Protokolle manuell in den S3-Bucket von Adobe für die agentische Traffic-Datenerfassung in Adobe Brand Visibility hochladen.
+description: Erfahren Sie, wie Sie CDN-Protokolle manuell in den S3-Bucket von Adobe für die Erfassung von Daten zu Agent-basiertem Traffic in Adobe Brand Visibility hochladen können, wenn Sie einen nicht unterstützten CDN-Anbieter verwenden.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: dd952468-5202-43af-a365-6e0d2e67a703
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: dd952468-5202-43af-a365-6e0d2e67a703id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # Protokollweiterleitung: Andere Anbieter (manueller Upload) {#log-forwarding-other}
 
-Die **Andere BYOCDN**-Bereitstellungsmethode ist eine Sammeloption für Kunden, die CDN-Protokolle an Adobe Brand Visibility bereitstellen möchten, wenn:
+Die Bereitstellungsmethode **Anderes BYOCDN** ist eine allgemeine Option für Nutzende, die CDN-Protokolle an Adobe Brand Visibility unter folgenden Bedingungen bereitstellen möchten:
 
 - **Manuelle Uploads** werden bevorzugt, z. B. exportieren operative Teams Protokolle und laden sie regelmäßig hoch.
 - **Automatisierte Ad-hoc-Prozesse** werden verwendet (einmalige Skripte, geplante Exporte, Server-lose Aufträge).
@@ -38,13 +27,13 @@ Die **Andere BYOCDN**-Bereitstellungsmethode ist eine Sammeloption für Kunden, 
 
 Diese Methode imitiert das Modell der „kontinuierlichen Weiterleitung“: Protokolle werden generiert, an den erwarteten S3-Speicherort hochgeladen und schließlich automatisch von den Aufnahme-Pipelines verarbeitet.
 
-## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
+## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
 
-Auf [Adobe Brand Visibility](https://abv.adobe.com/):
+In [Adobe Brand Visibility](https://abv.adobe.com/):
 
 1. Gehen Sie zu **Markenverwaltung**.
 
-1. Klicken Sie auf die **CDN**-Bezeichnung.
+1. Klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 

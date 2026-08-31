@@ -4,28 +4,22 @@ description: Erfahren Sie, wie Sie mit dem Dashboard „Agent-basierter Traffic�
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:38:14.233Z'
 TQID: 'https://experienceleague.adobe.com/4pvsCwqZXkX7xOJWqKge6rkJYaAq27cSjLeTxaA4ysM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1253
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
 
 # Agent-basierter Traffic {#agentic-traffic}
 
-Das Dashboard „Agent-basierter Traffic“ zeigt, wie AI Agents (Crawler und Chatbots) mit Ihrer Site interagieren. Mithilfe dieser Ansicht können Sie die Gesamtzahl der Anfragen und allgemeine leistungsbezogene Metriken verfolgen. Sie können auch die Verteilung des Traffics auf Märkte, Kategorien, Seiten und Agents anzeigen. Die von diesem Dashboard verwendeten Daten stammen aus den CDN-Protokollen. Daher müssen Sie die **CDN-Protokollweiterleitung** konfigurieren, um Metriken anzeigen zu können. Es gibt auch anpassbare Filter, mit denen Sie die angezeigten Daten verfeinern können. Navigieren Sie zu **Agent Traffic** und wählen Sie die Site aus, für die Sie die Agentenverkehrseinblicke anzeigen möchten.
+Das Dashboard „Agent-basierter Traffic“ zeigt, wie AI Agents (Crawler und Chatbots) mit Ihrer Site interagieren. Mithilfe dieser Ansicht können Sie die Gesamtzahl der Anfragen und allgemeine leistungsbezogene Metriken verfolgen. Sie können auch die Verteilung des Traffics auf Märkte, Kategorien, Seiten und Agents anzeigen. Die von diesem Dashboard verwendeten Daten stammen aus den CDN-Protokollen. Daher müssen Sie die **CDN-Protokollweiterleitung** konfigurieren, um Metriken anzeigen zu können. Es gibt auch anpassbare Filter, mit denen Sie die angezeigten Daten verfeinern können. Navigieren Sie zu **Agent-basierter Traffic** und wählen Sie die Site aus, für die Sie die Erkenntnisse zu Agent-basiertem Traffic anzeigen möchten.
 
 ![Agent-basierter Traffic – Site-Auswahl (markenorientierte Oberfläche)](/help/assets/brand-centric-experience/agentic-traffic-dashboard.png)
 
@@ -42,13 +36,13 @@ Diese Seite beschreibt Folgendes:
 
 Ohne **CDN-Protokollweiterleitung** bleibt das Dashboard „Agent-basierter Traffic“ leer. Damit Agent-basierte Interaktionen angezeigt werden können, müssen Sie die **CDN-Protokollweiterleitung** konfigurieren.
 
-Sie können Informationen zur CDN-Protokollweiterleitung hinzufügen, indem Sie zu **Brands Management** navigieren und auf die **CDN**-Beschriftung klicken.
+Sie können Informationen zur CDN-Protokollweiterleitung hinzufügen, indem sie zu **Markenverwaltung** navigieren und auf das Label **CDN** klicken.
 
 ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
 Einzelheiten zur Protokollweiterleitung bei Verwendung eines kundenseitig verwalteten CDN (BYOCDN) finden Sie unter [BYOCDN-Protokollweiterleitung – Überblick](/help/overview/log-forwarding/log-forwarding-overview.md)
 
-Adobe Brand Visibility verarbeitet eine Teilmenge von Feldern aus den CDN-Protokollen. Auch wenn die Rohnamen der Protokollfelder je nach CDN-Anbieter variieren, werden sie normalisiert und wie folgt dargestellt:
+Adobe Brand Visibility verarbeitet eine Teilmenge der Felder aus den CDN-Protokollen. Auch wenn die Rohnamen der Protokollfelder je nach CDN-Anbieter variieren, werden sie normalisiert und wie folgt dargestellt:
 
 * URL (Pfad- und Abfrageparameter)
 * Benutzer-Agent

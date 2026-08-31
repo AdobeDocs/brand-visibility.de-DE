@@ -1,25 +1,18 @@
 ---
-title: Markenpräsenz (Test)
-description: Erfahren Sie, wie Sie die Testerfahrung des Markenpräsenz-Dashboards verwenden, um zu verstehen, wie Ihre Marke auf der Ebene der KI-generierten Reaktionen wahrgenommen wird.
+title: Markenpräsenz (Testversion)
+description: Erfahren Sie, wie Sie mit der Testversion des Dashboards „Markenpräsenz“ analysieren können, wie Ihre Marke in KI-generierten Antworten wahrgenommen wird.
 feature: Brand Presence
 autotag-review: '2026-07-15T17:44:10.254Z'
 TQID: 'https://experienceleague.adobe.com/XBRLNcs-1flf9qdYI93NAwqusTP8i8-1ulTfz-iLD-4'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
-subfeature_v2:
-  - id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+subfeature_v2: id: f718ad75-b1df-4dc1-89bf-0c3167e83b33
+role_v2: id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1364
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
@@ -28,9 +21,9 @@ ht-degree: 89%
 
 Das Dashboard „Markenpräsenz“ bietet einen detaillierten Überblick darüber, wie Ihre Marke in KI-generierten Antworten wahrgenommen wird. Es zeigt an, wo, wie oft und in welchem Kontext Ihre Marke erwähnt wird. Sie können das Dashboard verwenden, um die Sichtbarkeit zu messen, Zitierungen zu verfolgen und Sentiment-Trends zu erkunden. Das Dashboard ist in mehrere Abschnitte unterteilt, die jeweils unterschiedliche Erkenntnisse bereitstellen. Es gibt auch anpassbare Filter, mit denen Sie die angezeigten Daten verfeinern können.
 
-![Markenpräsenz-Übersicht (Testversion) mit Filtern, Schlüsselmetriken, Marktverfolgung, Sentiment-Analyse und Dateneinblicken](/help/dashboards/assets/brand-presence-trial-overview.png)
+![Überblick über „Markenpräsenz (Testversion)“ mit Filtern, Schlüsselmetriken, Marktverfolgung, Sentiment-Analyse und Datenerkenntnissen](/help/dashboards/assets/brand-presence-trial-overview.png)
 
-Wenn Sie von dieser Testversion zur erweiterten Semrush-Version wechseln, lesen Sie den Abschnitt [Wechsel von der Testversion zur erweiterten Version](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
+Wenn Sie von dieser Testversion zum erweiterten Semrush-Erlebnis wechseln, lesen Sie den Abschnitt [Wechsel von der Testversion zur erweiterten Version](/help/dashboards/brand-visibility-overview.md#transitioning-trial-to-enhanced).
 
 Navigieren Sie zu **Markenpräsenz**. Wählen Sie im Dropdown-Menü „Marke“ entweder die zu analysierende Marke aus oder wählen Sie **Alle Marken** aus, um die Sichtbarkeit für Ihre gesamte Markenpalette zu überprüfen.
 
@@ -51,7 +44,7 @@ Oben auf der Seite können Sie Filter anwenden, um Ihre Ansicht zu verfeinern. D
 * **Datumsbereich** – Wählen Sie den Zeitrahmen für die angezeigten Daten aus. Zum Beispiel die letzten 4 Wochen. Sie können den Zeitraum auch mit der Option **Benutzerdefinierte Wochen** anpassen.
 * **Kategorie** – Filtert die angezeigten Ergebnisse nach vordefinierten Kategorien oder benutzerdefinierten Kategorien.
 * **Thema** – Filtern Sie nach Thema, um Inhaltsthemen und Themenbereiche zu analysieren, in denen Ihre Marke in KI-Antworten erscheint.
-* **Plattform** – Wählen Sie die zu analysierende KI-Engine aus. Adobe Brand Visibility unterstützt derzeit ChatGPT, Google-KI-Übersichten, den Google-KI-Modus, den Microsoft-Co-Piloten, Google Gemini und Perplexity.
+* **Plattform** – Wählen Sie die zu analysierende KI-Engine aus. Adobe Brand Visibility unterstützt derzeit ChatGPT, Google AI Overviews, den Google-KI-Modus, Microsoft Copilot, Google Gemini und Perplexity.
 * **Herkunft der Prompts** – Wählen Sie die Herkunft der Prompts. Die Herkunft kann entweder von den Benutzenden eingegeben oder per KI generiert werden.
 * **Prompt-Branding** – Filtern Sie die Ergebnisse nach Prompts mit oder ohne Branding.
 * **Region** – Filtern Sie die Ergebnisse nach Geografie. Bei Veröffentlichung werden noch nicht alle Regionen verfügbar sein.
@@ -80,15 +73,15 @@ Für jede Schlüsselmetrik zeigen Trend-Indikatoren an, wie sich die Werte im Ze
 
 ## Markt-Tracking {#market-tracking}
 
-Im Bereich „Market Tracking“ können Sie bis zu fünf weitere Marken auswählen und ihre Erwähnungen und Zitate mit Ihrer Marke vergleichen. So können Sie Ihre Leistung im Verhältnis zu anderen Marken anzeigen und benchmarken.
+Im Abschnitt „Markt-Tracking“ können Sie bis zu fünf andere Marken auswählen und deren Erwähnungen und Zitierungen mit denen Ihrer Marke vergleichen. So können Sie Ihre Leistung im Verhältnis zu anderen Marken anzeigen und benchmarken.
 
-![Marktverfolgung](/help/dashboards/assets/other-comparison.png)
+![Markt-Tracking](/help/dashboards/assets/other-comparison.png)
 
 Die anderen Marken werden aus der Dropdown-Liste ausgewählt und die Diagramme werden aktualisiert, wenn Sie auf **Filter anwenden** klicken. Die Diagramme zeigen wöchentliche Erwähnungen und Zitierungen der Marken nebeneinander. Sie können auch den Mauszeiger über das Diagramm bewegen, um die Datenentwicklung im wöchentlichen Zeitrahmen zu sehen.
 
 ## Sentiment-Analyse {#sentiment-analysis}
 
-Im Abschnitt Sentiment-Analyse können Sie verfolgen, wie Ihre Marke in den KI-Stichprobenantworten wahrgenommen wird. Die Sentiment-Metrik kann entweder positiv, neutral oder negativ sein. Beispielsweise kann sie positiv sein, wenn Antworten die Produktqualität hervorheben, oder negativ, wenn sie schlechten Service erwähnen. Das Trend-Diagramm zeigt die Veränderungen der Markenwahrnehmung von Woche zu Woche. Dieser Abschnitt wird erst mit Daten gefüllt, wenn Ihre Marke erwähnt wurde.
+Im Abschnitt „Sentiment-Analyse“ können Sie verfolgen, wie Ihre Marke in den KI-Antworten der Stichprobe wahrgenommen wird. Die Sentiment-Metrik kann entweder positiv, neutral oder negativ sein. Beispielsweise kann sie positiv sein, wenn Antworten die Produktqualität hervorheben, oder negativ, wenn sie schlechten Service erwähnen. Das Trend-Diagramm zeigt die Veränderungen der Markenwahrnehmung von Woche zu Woche. Dieser Abschnitt wird erst mit Daten gefüllt, wenn Ihre Marke erwähnt wurde.
 
 ![Sentiment-Analyse](/help/dashboards/assets/sentiment-trend.png)
 

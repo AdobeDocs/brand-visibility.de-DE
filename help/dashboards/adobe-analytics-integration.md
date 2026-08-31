@@ -1,35 +1,27 @@
 ---
 title: Adobe Analytics-Integration
-description: Erfahren Sie, wie Sie Adobe Analytics mit Adobe Brand Visibility verbinden, um die KI-gesteuerte Erkennung, Website-Interaktion und Geschäftsergebnisse im Referral Traffic-Dashboard zu messen.
+description: Erfahren Sie, wie Sie Adobe Analytics mit Adobe Brand Visibility verbinden, um KI-gestützte Auffindbarkeit, Site-Interaktion und Geschäftsergebnisse im Dashboard „Referral Traffic“ zu messen.
 feature: Referral Traffic
 autotag-review: '2026-07-15T16:46:49.693Z'
 TQID: 'https://experienceleague.adobe.com/H0p8HV2bf1KuKYqF1ByAF2BpGlb4YScsWDQU5mMkTRY'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: e69d5a42-0217-4ca5-9396-a9a826a170da
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c2be0313-b3ae-45e0-b454-d20bf54b23f2
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: e69d5a42-0217-4ca5-9396-a9a826a170da
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 080ca6ca28d213a151ce524f7fb4056ea0e57c9e
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1175
-ht-degree: 43%
+ht-degree: 100%
 
 ---
 
 
 # Adobe Analytics-Integration
 
-Die Adobe Analytics-Integration verbindet Adobe Brand Visibility mit den Adobe Analytics-Daten Ihres Unternehmens, damit Sie messen können, wie die KI-gesteuerte Erkennung in echte Website-Interaktion und Geschäftsergebnisse übersetzt wird. Nach Abschluss des Integrationsprozesses stehen die Daten im Dashboard **Referral Traffic** unter der Registerkarte **Geschäftliche Auswirkungen** zur Verfügung.
+Die Adobe Analytics-Integration verbindet Adobe Brand Visibility mit den Adobe Analytics-Daten Ihrer Organisation, sodass Sie messen können, wie KI-gestützte Erkenntnisse in tatsächliche Website-Interaktion und Geschäftsergebnisse umgesetzt werden. Nach Abschluss des Integrationsprozesses stehen die Daten im Dashboard **Referral Traffic** unter der Registerkarte **Geschäftliche Auswirkungen** zur Verfügung.
 
-Durch die Verknüpfung von Analysedaten mit Einblicken in die KI-Sichtbarkeit hilft Ihnen Adobe Brand Visibility beim Nachverfolgen:
+Durch die Verknüpfung von Analysedaten mit Erkenntnissen zur KI-Sichtbarkeit hilft Ihnen Adobe Brand Visibility beim Tracking von:
 
 * Benutzerinteraktion auf KI-gestützten Seiten.
 * Konversionssignale im Zusammenhang mit KI-Auffindbarkeitsprozessen.
@@ -54,68 +46,68 @@ Der Verbindungsfluss beginnt im Dashboard [Referral Traffic](/help/dashboards/re
 * Ihr Adobe Analytics-Produktzugriff muss die Report Suite enthalten, zu der Sie eine Verbindung herstellen möchten.
 * Sie müssen über die Berechtigung zum Verwalten der Konfiguration in Adobe Brand Visibility verfügen.
 
-Sie müssen kein Adobe Developer Console-Projekt erstellen oder ein technisches Konto, eine Client-ID oder ein Client-Geheimnis angeben. Adobe Brand Visibility verwendet Ihre bestehende Adobe-Anmeldung, um die Adobe Analytics-Unternehmen und Report Suites zu ermitteln, auf die Sie bereits Zugriff haben.
+Sie müssen kein Adobe Developer Console-Projekt erstellen und kein technisches Konto, keine Client-ID oder kein Client-Geheimnis angeben. Adobe Brand Visibility verwendet Ihre bestehende Adobe-Anmeldung, um die Adobe Analytics-Unternehmen und Report Suites zu ermitteln, auf die Sie bereits Zugriff haben.
 
 1. Öffnen Sie das Dashboard [Referral Traffic](/help/dashboards/referral-traffic.md). Die Standardansicht ist **Traffic-Erkenntnisse**.
 
 1. Wählen Sie die Registerkarte **Geschäftliche Auswirkungen** aus. Wenn kein Analyseanbieter verbunden ist, wird folgender Banner angezeigt: **Verbinden, um geschäftliche Auswirkungen anzuzeigen**, mit **Mit Analytics verbinden**.
 
-   ![Referral Traffic, Registerkarte „Geschäftsauswirkungen“ mit dem Banner „Verbinden, um die Geschäftsauswirkungen zu sehen“](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
+   ![Referral Traffic, Registerkarte „Geschäftliche Auswirkungen“ mit dem Banner „Verbinden, um geschäftliche Auswirkungen anzuzeigen“](/help/dashboards/assets/referral-traffic-business-impact-connect.png)
 
-1. Wählen Sie **Mit Analytics verbinden** aus, wodurch Sie automatisch zu &quot;**&quot; > „Analytics“**. Wählen Sie in der Auswahl des Analytics-Anbieters **Adobe Analytics verbinden** aus.
+1. Wählen Sie **Mit Analytics verbinden** aus, wodurch Sie automatisch zu **Markenverwaltung > Analytics** weitergeleitet werden. Wählen Sie in der Auswahl des Analytics-Anbieters die Option **Google Analytics verbinden** aus.
 
-   ![Auswahl der Analytics-Anbieter in Brands Management mit Adobe Analytics, Google Analytics 4 und Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
+   ![Auswahl der Analytics Anbieter in der Markenverwaltung mit Adobe Analytics, Google Analytics 4 und Customer Journey Analytics](/help/dashboards/assets/brands-management-analytics-provider-picker.png)
 
-1. Wählen Sie **Verbindung mit Adobe Analytics herstellen** aus. Wenn Sie dazu aufgefordert werden, melden Sie sich mit dem Adobe-Konto an, das Zugriff auf die IMS-Organisation der Website und auf Adobe Analytics Report Suites hat.
+1. Wählen Sie **Mit Adobe Analytics verbinden** aus. Wenn Sie dazu aufgefordert werden, melden Sie sich mit dem Adobe-Konto an, das Zugriff auf die IMS-Organisation der Website und auf die Report Suites von Adobe Analytics hat.
 
-   ![Adobe Analytics-Verbindungsschritt mit der Schaltfläche „Mit Adobe Analytics verbinden“](/help/dashboards/assets/brands-management-analytics-connect.png)
+   ![Schritt zum Verbinden von Adobe Analytics mit der Schaltfläche „Mit Adobe Analytics verbinden“](/help/dashboards/assets/brands-management-analytics-connect.png)
 
 1. Wenn über Ihr Konto mehr als ein Adobe Analytics-Unternehmen verfügbar ist, wählen Sie das Unternehmen aus, dem die benötigte Report Suite gehört, und klicken Sie dann auf **Weiter**. Wenn nur ein berechtigtes Unternehmen verfügbar ist, überspringt Adobe Brand Visibility diesen Schritt.
 
    ![Adobe Analytics-Unternehmensauswahl mit den verfügbaren Unternehmen](/help/dashboards/assets/brands-management-analytics-choose-company.png)
 
-1. Überprüfen Sie die vorgeschlagenen **Report Suite** und **Seiten-URL Dimension** und wählen Sie dann **Speichern und aktivieren**. Bitte beachten Sie Folgendes:
+1. Überprüfen Sie die vorgeschlagene **Report Suite** und die **Seiten-URL-Dimension** und wählen Sie dann **Speichern und aktivieren** aus. Bitte beachten Sie Folgendes:
 
    * Adobe Brand Visibility wählt empfohlene Werte nach Möglichkeit vorab aus. Sie können jede der beiden Optionen ändern.
    * Die Standarddimension **Seite** ist standardmäßig verfügbar.
    * Wenn Sie eine andere Report Suite auswählen, lädt Adobe Brand Visibility die verfügbaren Seitendimensionsoptionen dieser Suite.
 
-   ![Überprüfungsbildschirm der Report Suite- und Seiten-URL-Dimension mit Speichern und aktivieren](/help/dashboards/assets/brands-management-analytics-review-settings.png)
+   ![Bildschirm zur Überprüfung der Report Suite und der Seiten-URL-Dimension mit „Speichern und aktivieren“](/help/dashboards/assets/brands-management-analytics-review-settings.png)
 
-1. Nach dem Speichern zeigt die Konfiguration den Status **Verbunden** an. Über **Zum Dashboard „Referral Traffic“** können Sie zum Dashboard „Referral Traffic“ zurückkehren. In **Referral Traffic** sollte auf der Registerkarte **Geschäftliche Auswirkungen** der Status als **Mit Adobe Analytics verbunden** angezeigt werden.
+1. Nach dem Speichern zeigt die Konfiguration den Status **Verbunden**. Über **Zum Dashboard „Referral Traffic“** können Sie zum Dashboard „Referral Traffic“ zurückkehren. In **Referral Traffic** sollte auf der Registerkarte **Geschäftliche Auswirkungen** der Status als **Mit Adobe Analytics verbunden** angezeigt werden.
 
-   ![Adobe Analytics-Konfiguration, die die Dimension „Verbundener Status“, „Report Suite“ und „Seiten-URL“ anzeigt](/help/dashboards/assets/brands-management-analytics-connected.png)
+   ![Adobe Analytics-Konfiguration, die den Status „Verbunden“, die Report Suite und die Seiten-URL-Dimension anzeigt](/help/dashboards/assets/brands-management-analytics-connected.png)
 
 ### Wenn Ihr Unternehmen oder Ihre Report Suite fehlt {#troubleshooting}
 
-Der Verbindungsfluss spiegelt den bestehenden Adobe Analytics-Zugriff des angemeldeten Benutzers wider; er gewährt keinen zusätzlichen Zugriff.
+Der Verbindungsfluss spiegelt den bestehenden Adobe Analytics-Zugriff der angemeldeten Person wider; er gewährt keinen zusätzlichen Zugriff.
 
 * Vergewissern Sie sich, dass Sie sich mit dem richtigen Adobe-Konto und der richtigen IMS-Organisation angemeldet haben.
-* Bitten Sie einen Adobe Analytics-Produktadministrator oder Systemadministrator, Ihre Produktzuweisung, Produktprofilberechtigungen und den Zugriff auf die Report Suite zu überprüfen.
+* Bitten Sie einen bzw. eine Adobe Analytics-Produktadmin oder -Systemadmin, Ihre Produktzuweisung, Produktprofilberechtigungen und den Zugriff auf die Report Suite zu überprüfen.
 * Melden Sie sich nach Zugriffsänderungen bei Bedarf ab und wieder an. Wählen Sie dann erneut **Mit Adobe Analytics verbinden** aus.
 
 ### Nach Herstellen der Verbindung {#after-connect}
 
-* Adobe Brand Visibility füllt die **letzten vier vollen Kalenderwochen** und die **aktuelle Kalenderwoche bis heute** auf.
+* Adobe Brand Visibility stockt die **letzten vier vollen Kalenderwochen** und die **aktuelle Kalenderwoche bis heute** auf.
 * Nach der Aufstockung werden die Daten **täglich** über einen Abruf des **ganzen Vortags** aktualisiert.
 
 >[!NOTE]
 >
 >Die Aufstockung kann einige Stunden dauern.
 
-## Siehe Geschäftliche Auswirkungen in Aktion
+## Erleben Sie geschäftliche Auswirkungen in der Praxis
 
-Die Sichtbarkeit der KI ist nur ein Teil der Geschichte. Um zu verstehen, ob Ihre Optimierungsbemühungen zu Geschäftsergebnissen führen, müssen Sie wissen, was passiert, nachdem Besucher auf Ihrer Site ankommen.
+KI-Sichtbarkeit ist nur ein Teil der Geschichte. Um zu verstehen, ob Ihre Optimierungsmaßnahmen zu echten Geschäftsergebnissen führen, müssen Sie wissen, was passiert, nachdem Besuchende auf Ihre Site gelangen.
 
-In diesem Video wird die Ansicht **Geschäftsauswirkungen** vorgestellt, die Adobe Brand Visibility mit Adobe Analytics kombiniert, um zu zeigen, wie sich KI-bezogener Traffic in Interaktion, Konversionen und Umsatz niederschlägt. So können Sie den wahren Wert Ihrer KI-Präsenz messen.
+In diesem Video wird die Ansicht **Geschäftliche Auswirkungen** vorgestellt. Sie kombiniert Adobe Brand Visibility mit Adobe Analytics, um zu zeigen, wie KI-generierter Traffic zu Interaktion, Konversionen und Umsatz führt, damit Sie den wahren Wert Ihrer KI-Präsenz messen können.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492512/?captions=ger&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
 
 ## Funktionsweise {#how-it-works}
 
 ### Konfiguration
 
-Während des Setups definieren Sie, welche Report Suite- und Seitendimension Adobe Brand Visibility für die Adobe Analytics-Aufnahme verwendet. Die Seitendimension kann je nach Report Suite die standardmäßige `variables/page`-Zuordnung oder eine benutzerdefinierte `eVar` sein.
+Während der Einrichtung definieren Sie, welche Report Suite und Seitendimension Adobe Brand Visibility für die Adobe Analytics-Aufnahme verwendet. Die Seitendimension kann je nach Report Suite die standardmäßige `variables/page`-Zuordnung oder eine benutzerdefinierte `eVar` sein.
 
 ### Identifizierung von LLM-Traffic
 
@@ -154,7 +146,7 @@ Die folgenden Daten werden von Adobe Brand Visibility aufgenommen:
 
 ### Verwendung dieser Daten durch Adobe Brand Visibility
 
-Dieser Datensatz ermöglicht Adobe Brand Visibility Insights für:
+Dieser Datensatz ermöglicht Adobe Brand Visibility Erkenntnisse für Folgendes:
 
 * LLM-Traffic-Leistung auf Seitenebene.
 * Referrer-Leistung über LLM-Quellen hinweg.
@@ -165,21 +157,21 @@ Dieser Datensatz ermöglicht Adobe Brand Visibility Insights für:
 
 F: Ist die Adobe Analytics-Integration im Rahmen der Testversion verfügbar?
 
-Nein. Die Integration ist nur für Kunden von Paid Adobe Brand Visibility verfügbar.
+Nein. Die Integration ist nur für Kundinnen und Kunden der kostenpflichtigen Version von Adobe Brand Visibility verfügbar.
 
 F: Welche Daten werden erfasst oder gespeichert?
 
-Informationen dazu finden Sie im obigen Kapitel [Aufgenommene Daten](#data-ingested). Adobe Brand Visibility arbeitet mit aggregierten Metriken aus den von Ihrem Unternehmen autorisierten Adobe Analytics-APIs und nicht mit den rohen Daten auf Trefferebene.
+Informationen dazu finden Sie im obigen Kapitel [Aufgenommene Daten](#data-ingested). Adobe Brand Visibility arbeitet mit aggregierten Metriken aus den von Ihrer Organisation autorisierten Adobe Analytics-APIs und nicht mit den Rohdaten auf Trefferebene.
 
 F: Wie werden Daten aufgenommen?
 
-Ihr Unternehmen autorisiert Adobe Brand Visibility, Adobe Analytics-APIs abzufragen. An LLM-Quellen angepasster Referral Traffic wird über diese APIs genutzt.
+Ihre Organisation autorisiert Adobe Brand Visibility, Adobe Analytics-APIs abzufragen. An LLM-Quellen angepasster Referral Traffic wird über diese APIs genutzt.
 
 F: Wie oft werden die Daten aktualisiert?
 
 Daten werden **täglich** aktualisiert (ganzer Vortag nach Abschluss der Aufstockung).
 
-F.: Werden in Adobe Brand Visibility Daten auf Trefferebene gespeichert?
+F: Werden in Adobe Brand Visibility Daten auf Trefferebene gespeichert?
 
 Nein. Nur **aggregierte** Metriken werden zum Verständnis von Traffic-Mustern und -Trends verwendet.
 

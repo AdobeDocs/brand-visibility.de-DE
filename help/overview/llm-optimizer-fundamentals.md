@@ -1,45 +1,37 @@
 ---
-title: Grundlagen zu Adobe Brand Visibility
-description: Erfahren Sie, wie Adobe Brand Visibility das Markensichtbarkeit in der KI-gestützten Suche steigert. Verfolgen Sie Erwähnungen, Zitierungen und Erkenntnisse nach. Beginnen Sie noch heute mit der Optimierung für mehr Interaktionen und Einfluss.
+title: Adobe Brand Visibility – Grundlagen
+description: Erfahren Sie, wie Adobe Brand Visibility die Markensichtbarkeit in KI-gestützten Suchvorgängen erhöht. Verfolgen Sie Erwähnungen, Zitierungen und Erkenntnisse nach. Beginnen Sie noch heute mit der Optimierung für mehr Interaktionen und Einfluss.
 autotag-review: '2026-07-15T17:59:11.436Z'
 TQID: 'https://experienceleague.adobe.com/FfpcsoeownQ6gVm9GsNH51RPu6P0OHGu9xN2BIL1HJg'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: b69b2659-1057-424e-8fc5-ed9e016dc554id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 521
-ht-degree: 71%
+ht-degree: 100%
 
 ---
 
 
-# Grundlagen zu Adobe Brand Visibility
+# Adobe Brand Visibility – Grundlagen
 
 Diese Seite beschreibt Folgendes:
 
-* [Was ist Adobe Brand Visibility](#what-is-adobe-brand-visibility)
-* [Funktionen von Adobe Brand Visibility](#what-are-adobe-brand-visibility-capabilities)
-* [Warum ist die LLM-Optimierung für Ihre Marke wichtig?](#why-llm-optimization-matters-for-your-brand)
-* [Wer sollte Adobe Brand Visibility verwenden?](#who-should-use-adobe-brand-visibility)
-* [Was kann ich mit Adobe Brand Visibility tun?](#what-can-i-do-with-adobe-brand-visibility)
+* [Worum es sich bei Adobe Brand Visibility handelt](#what-is-adobe-brand-visibility)
+* [Welche Funktionen von Adobe Brand Visibility es gibt](#what-are-adobe-brand-visibility-capabilities)
+* [Warum die LLM-Optimierung für Ihre Marke wichtig ist](#why-llm-optimization-matters-for-your-brand)
+* [Wer Adobe Brand Visibility verwenden sollte](#who-should-use-adobe-brand-visibility)
+* [Wofür ich Adobe Brand Visibility einsetzen kann](#what-can-i-do-with-adobe-brand-visibility)
 
 ## Was ist Adobe Brand Visibility?
 
-Adobe Brand Visibility ist eine generative KI-First-Anwendung für die Optimierung generativer Suchmaschinen (auch als Antwortmaschinenoptimierung bezeichnet), mit der Marken ihre Sichtbarkeit, Genauigkeit und ihren Einfluss in KI-gestützten Suchumgebungen verbessern können. Das Programm stellt Erkenntnisse zur Markenpräsenz in KI-generierte Antworten bereit, bietet präskriptive Inhaltsempfehlungen und automatisiert Optimierungskorrekturen.
+Adobe Brand Visibility ist eine auf generativer KI basierende Anwendung für Generative Engine Optimization (auch als Answer Engine Optimization bezeichnet), mit der Marken ihre Sichtbarkeit, Genauigkeit und ihren Einfluss in KI-gestützten Suchumgebungen verbessern können. Das Programm stellt Erkenntnisse zur Markenpräsenz in KI-generierten Antworten bereit, bietet präskriptive Inhaltsempfehlungen und automatisiert Optimierungskorrekturen.
 
-## Was sind Adobe Brand Visibility-Funktionen?
+## Welche Funktionen bietet Adobe Brand Visibility?
 
-Adobe Brand Visibility bietet eine Reihe von Tools zur Optimierung der generativen Engine:
+Adobe Brand Visibility bietet eine Reihe von Tools für Generative Engine Optimization:
 
 * Messen der Markensichtbarkeit: Verfolgen Sie nach, wann, wo und wie oft Ihre Marke in KI-gestützten Suchergebnissen angezeigt wird, mit einer eindeutigen Sichtbarkeitsbewertung für das Benchmarking.
 * Benchmarks von anderen: Vergleichen Sie Share of Voice und Präsenz Ihrer Marke in generativen Engines mit der von Wettbewerbern und anderen.
@@ -47,22 +39,22 @@ Adobe Brand Visibility bietet eine Reihe von Tools zur Optimierung der generativ
 * Nachverfolgen der Traffic-Wirkung: Überwachen Sie sowohl Agent-basierten (KI-Assistent) als auch Referral Traffic auf Ihren Präsenzen und verknüpfen Sie Sichtbarkeit mit Interaktion.
 * Ermöglichen der Zusammenarbeit im Team: Geben Sie Dashboards frei, weisen Sie Eigentümerinnen und Eigentümer zu und stimmen Sie Ziele über Marketing-, SEO- und Kommunikations-Teams hinweg ab.
 
-## Warum ist die LLM-Optimierung für Ihre Marke wichtig?
+## Warum die LLM-Optimierung für Ihre Marke wichtig ist
 
 * KI-generierte Antworten verändern grundlegend die Art und Weise, wie Verbraucherinnen und Verbraucher Marken entdecken.
-* Adobe Brand Visibility stellt sicher, dass Ihre Marke in diesen Umgebungen sichtbar, akkurat und einflussreich ist.
+* Adobe Brand Visibility stellt sicher, dass Ihre Marke in diesen Umgebungen sichtbar, präzise und einflussreich ist.
 * Das Programm verbindet KI-Sichtbarkeit mit echten Geschäftsergebnissen wie Interaktionen und Umsatz.
 * In einer Welt mit Null-Klick-Journeys ist dieses Tool unverzichtbar, um wettbewerbsfähig zu bleiben.
 
 ## Wer sollte Adobe Brand Visibility verwenden?
 
-Generative Engine Optimization ist von Natur aus funktionsübergreifend. Adobe Brand Visibility wurde mit diesem Objektiv für die verschiedenen unten aufgeführten Rollen entwickelt:
+Generative Engine Optimization ist von Natur aus funktionsübergreifend. Adobe Brand Visibility wurde mit diesem Fokus auf die verschiedenen unten aufgeführten Personas entwickelt:
 
 * **Marketing-Management-Fachkräfte** messen Markensichtbarkeit und Kampagneneffektivität bei der KI-Suche.
 * **SEO-Analyse-Fachkräfte** verfolgen Erwähnungen der Marke, Zitierungen und andere Erkenntnisse nach, um fundierte Inhaltsstrategien zu entwickeln.
 * **Fachkräfte für PR- und Kommunikations-Management** verfolgen die Markenwahrnehmung in LLMs durch Drittanbieterplattformen nach und beheben Fehlinformationen, verwalten Sentiment und schützen das Markenvertrauen.
 
-## Was kann ich mit Adobe Brand Visibility tun?
+## Wofür kann ich Adobe Brand Visibility einsetzen?
 
 Mit Adobe Brand Visibility können Sie:
 

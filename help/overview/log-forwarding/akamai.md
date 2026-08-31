@@ -1,42 +1,33 @@
 ---
 title: Protokollweiterleitung – Akamai
-description: Erfahren Sie, wie Sie CDN-Protokolle von Akamai an den S3-Bucket von Adobe für die Erfassung von Agentenverkehrsdaten in Adobe Brand Visibility weiterleiten.
+description: Erfahren Sie, wie Sie CDN-Protokolle von Akamai an den S3-Bucket von Adobe für die Erfassung von Daten zu Agent-basiertem Traffic in Adobe Brand Visibility weiterleiten.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:40:31.728Z'
 TQID: 'https://experienceleague.adobe.com/I-FHVzjiUvTwncGnfR2aAV2lOgtyltvac8aRN5LEQoE'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: d3cdead0-685a-4489-9250-4bb709942f66id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 624
-ht-degree: 65%
+ht-degree: 100%
 
 ---
 
 
 # Protokollweiterleitung: Akamai {#log-forwarding-akamai}
 
-Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von Akamai an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Adobe Brand Visibility CDN-Konfigurationsseite, um sich bei Adobe Brand Visibility einzuarbeiten. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte aus, um die Protokollweiterleitung im Akamai Control Panel zu konfigurieren.
+Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von Akamai an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Seite „CDN-Konfiguration“ von Adobe Brand Visibility für das Onboarding bei Adobe Brand Visibility. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte aus, um die Protokollweiterleitung im Akamai Control Panel zu konfigurieren.
 
-## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
+## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
 
 Auf der Adobe Brand Visibility-Seite [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Gehen Sie zu **Markenverwaltung**.
+1. Navigieren Sie zu **Markenverwaltung**.
 
-1. Klicken Sie auf die **CDN**-Bezeichnung.
+1. Klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -62,9 +53,9 @@ Befolgen Sie im Akamai Control Panel [https://control.akamai.com/](https://contr
 
 ## Schritt 3: Auswählen der Datenparameter {#step-3}
 
-Klicken Sie nach der Erstellung des Streams im Akamai-Control Panel auf **Weiter**, um zur Registerkarte **Datensätze** zu wechseln. Befolgen Sie die Schritten in der offiziellen Akamai-Dokumentation, um die [Datenparameter](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters) auszuwählen. Die folgenden Felder aus der Adobe Brand Visibility-Konfiguration werden benötigt:
+Klicken Sie nach der Erstellung des Streams im Akamai Control Panel auf **Weiter**, um zur Registerkarte **Datensätze** zu gelangen. Befolgen Sie die Schritten in der offiziellen Akamai-Dokumentation, um die [Datenparameter](https://techdocs.akamai.com/datastream2/docs/choose-data-parameters) auszuwählen. Die folgenden Felder aus der Adobe Brand Visibility-Konfiguration werden benötigt:
 
-![Adobe Brand Visibility-Konfigurationsfelder](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
+![Konfigurationsfelder für Adobe Brand Visibility](/help/overview/assets/log-forwarding/akamai/akamai-llmo-config-fields.png)
 
 Die Zuordnung sollte wie folgt sein:
 
@@ -87,7 +78,7 @@ timeToFirstByte -> Zeit bis zum ersten Byte
 
 >[!NOTE]
 >
->Der `queryStr` ist optional. Sie können es weglassen, wenn die Abfragezeichenfolge personenbezogene Daten enthält.
+>Der Parameter `queryStr` ist optional. Sie können diesen weglassen, wenn die Abfragezeichenfolge personenbezogene Daten enthält.
 
 Die Akamai-Datensatzfelder (einschließlich IDs) lauten wie folgt:
 
@@ -109,19 +100,19 @@ Nachdem Sie die Datenströme erstellt und die Parameter ausgewählt haben, müss
 
 1. Wählen Sie unter **Ziel** **S3** aus.
 2. Geben Sie unter **Name** eine für Menschen lesbare Beschreibung des Ziels ein.
-3. Kopieren **in „Bucket** den **Bucket-Namen** von der Adobe Brand Visibility-Konfigurationsseite.
+3. Kopieren Sie für **Bucket** den **Bucket-Namen** von der Adobe Brand Visibility-Konfigurationsseite.
 
    ![Bucket-Name](/help/overview/assets/log-forwarding/common/bucket-name.png)
 
-4. Kopieren **unter** den **Pfad** von der Adobe Brand Visibility-Konfigurationsseite.
+4. Kopieren Sie für **Ordnerpfad** den **Pfad** von der Adobe Brand Visibility-Konfigurationsseite.
 
    ![Pfadkonfiguration](/help/overview/assets/log-forwarding/akamai/akamai-path-config.png)
 
-5. Kopieren Sie **Region** die **Region** von der Adobe Brand Visibility-Konfigurationsseite.
+5. Kopieren Sie für **Region** die **Region** von der Adobe Brand Visibility-Konfigurationsseite.
 
    <!--![Region](/help/overview/assets/log-forwarding/common/region.png)-->
 
-6. Kopieren **in „Zugriffsschlüssel** ID“ und **Geheimer Zugriffsschlüssel** beide Werte aus der Adobe Brand Visibility-Konfigurationsseite.
+6. Kopieren Sie für **Zugriffsschlüssel-ID** und **Geheimer Zugriffsschlüssel** beide Werte von der Adobe Brand Visibility-Konfigurationsseite.
 
    ![Zugriffsschlüssel](/help/overview/assets/log-forwarding/common/access-keys.png)
 
