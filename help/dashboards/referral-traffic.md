@@ -17,9 +17,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
 source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 741
-ht-degree: 92%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +38,7 @@ Navigieren Sie zu **Referral Traffic** und wählen Sie die Site aus, für die Si
 <!-- -->
 
 >[!NOTE]
->Sie können auch **Customer Journey Analytics** (CJA) verbinden, um die Registerkarte **Geschäftsauswirkungen** auszufüllen, sobald CJA für Ihr Unternehmen aktiviert wurde. Siehe [Customer Journey Analytics-Integration](/help/dashboards/customer-journey-analytics-integration.md) für weitere Details.
+>Sie können auch eine Verbindung mit **Customer Journey Analytics** (CJA) herstellen, um die Registerkarte **Geschäftliche Auswirkungen** auszufüllen, sobald CJA für Ihre Organisation aktiviert wurde. Weitere Informationen finden Sie unter [Customer Journey Analytics-Integration](/help/dashboards/customer-journey-analytics-integration.md).
 
 <!-- ![Referral Page](/help/dashboards/assets/referral-traffic.png)-->
 
@@ -85,7 +85,7 @@ Nachdem Sie den gewünschten Filter ausgewählt haben, klicken Sie auf **Filter 
 
 Das Dashboard zeigt die Gesamtleistung der Referenzen anhand von Schlüsselmetriken an, darunter die folgenden:
 
-* **Referral Traffic von LLMs** - Der gesamte Traffic von menschlichen Benutzern, die in KI-generierten Antworten auf Zitat-Links geklickt haben.
+* **Referral Traffic von LLM&#39;s** – Der gesamte Traffic von menschlichen Benutzenden, die auf Zitierungs-Links in KI-generierten Antworten geklickt haben.
 * **Einverständnisrate** – Der Prozentsatz der Besuchenden, die eine Einverständnisaufforderung akzeptieren.
 * **Absprungrate** – Der Prozentsatz der Sitzungen aus Referenzquellen, die kein Interaktionsereignis hatten.
 

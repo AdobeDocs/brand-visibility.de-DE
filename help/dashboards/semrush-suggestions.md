@@ -1,78 +1,78 @@
 ---
 title: Semrush-Vorschläge
-description: Erfahren Sie, wie Semrush-Vorschläge in Prompt Strategy die KI-Sichtbarkeitsdaten von Semrush in einen kuratierten Themenkomplex verwandeln, der verfolgt werden sollte.
+description: Erfahren Sie, wie Semrush-Vorschläge in der Prompt-Strategie die KI-Sichtbarkeitsdaten von Semrush in einen kuratierten Themenkomplex verwandeln, der es wert ist, verfolgt zu werden.
 source-git-commit: 7dc90f58c399218153bd1014b9d058998b0bd6a6
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '767'
-ht-degree: 0%
+ht-degree: 100%
 
 ---
 
 
 # Semrush-Vorschläge
 
-Semrush-Vorschläge sind sofortige Empfehlungen in der Sofortstrategie, die die KI-Sichtbarkeitsdaten von Semrush in einen kuratierten Themenkomplex verwandeln, der es wert ist, verfolgt zu werden - personalisiert auf Ihre Marke und ihre Mitbewerber und organisiert nach der Art der von jedem repräsentierten Opportunity.
+Semrush-Vorschläge sind Prompt-Empfehlungen in der Prompt-Strategie, die die KI-Sichtbarkeitsdaten von Semrush in einen kuratierten Themenkomplex verwandeln, der es wert ist, verfolgt zu werden – personalisiert für Ihre Marke und ihre Kokurrenten und organisiert nach der Art der jeweiligen Möglichkeit geordnet.
 
-Semrush analysiert, wie Marken in KI-generierten Antworten in ChatGPT, Gemini, Google AI Overview und Google AI Mode angezeigt werden. Semrush-Vorschläge verwenden diese Daten, um die Bereiche zu ermitteln, in denen Ihre Marke ihre Sichtbarkeit am meisten verbessern - oder verteidigen - kann, sodass Sie nicht erraten müssen, welche Eingabeaufforderungen zu Ihrer Überwachung hinzugefügt werden sollen.
+Semrush analysiert, wie Marken in KI-generierten Antworten in ChatGPT, Gemini, Google AI Overview und Google AI Mode angezeigt werden. In Semrush-Vorschlägen werden diese Daten verwendet, um die Themen aufzuzeigen, bei denen Ihre Marke ihre Sichtbarkeit am meisten verbessern – oder aufrechterhalten – kann, sodass Sie nicht raten müssen, welche Prompts zu Ihrer Überwachung hinzugefügt werden sollen.
 
-Semrush-Vorschläge finden Sie unter &quot;**Strategie**. Filtern Sie die Vorschlagswarteschlange nach Quelle, um nur Semrush-Empfehlungen anzuzeigen. Jede Semrush-Karte ist mit einem **Semrush**-Badge gekennzeichnet. Von dort aus können Sie die Themen zu jedem Vorschlag überprüfen und die gewünschten Vorschläge zu Ihrer Eingabeaufforderungsbibliothek hinzufügen.
+Semrush-Vorschläge finden Sie unter **Prompt-Strategie**. Filtern Sie die Vorschlagswarteschlange nach Quelle, um nur Semrush-Empfehlungen anzuzeigen. Jede Semrush-Karte ist mit einem **Semrush**-Badge gekennzeichnet. Von dort aus können Sie die Themen zu jedem Vorschlag überprüfen und die gewünschten Vorschläge zu Ihrer Prompt-Bibliothek hinzufügen.
 
 ## Verwenden Sie Semrush-Vorschläge für Folgendes: {#use-semrush-suggestions-to}
 
-* Geben Sie Themen ein, zu denen Mitbewerber in KI-Antworten angezeigt werden, Ihre Marke jedoch nicht.
-* Verteidigen Sie Themen, bei denen Sie anfangen, Boden an einen Konkurrenten zu verlieren.
-* Schließen Sie Lücken, in denen Sie auf einigen KI-Engines erscheinen, aber nicht auf anderen.
-* Sammeln Sie Zitate für Themen, bei denen Sie erwähnt werden, Ihre Seiten jedoch nicht die Quelle sind.
-* Verstärken und überwachen Sie die Themen, die Sie bereits gewinnen.
+* Eingeben von Themen, bei denen Konkurrenten in den KI-Antworten vorkommen, Ihre Marke jedoch nicht.
+* Verteidigen der Themen, bei denen Sie anfangen, Boden an die Konkurrenz zu verlieren.
+* Schließen der Lücken, bei denen Sie in KI-Engines vorkommen, in anderen jedoch nicht.
+* Erhalten von Zitierungen für Themen, bei denen Sie erwähnt werden, Ihre Seiten jedoch nicht als Quelle angegeben sind.
+* Verstärken und weiterhin Überwachen der Themen, bei denen Sie bereits erfolgreich sind.
 
 ## Vorschlagskategorien {#suggestion-categories}
 
-Jeder Semrush-Vorschlag wird je nach der damit verbundenen Chance in eine von fünf Kategorien eingeteilt. Die Kategorie wird oben auf jeder Karte angezeigt.
+Jeder Semrush-Vorschlag wird je nach der damit verbundenen Möglichkeit in eine von fünf Kategorien eingeteilt. Die Kategorie wird oben auf jeder Karte angezeigt.
 
 | Kategorie | Bedeutung | Warum das wichtig ist |
 |---|---|---|
-| **Versorgungslücke** | Themen, bei denen Wettbewerber in KI-Antworten auftauchen und Ihre Marke fehlt. | Neues Terrain zum Betreten - Sichtbarkeit fehlt ganz. |
-| **Themen, die Sie gewinnen** | Themen, bei denen Ihre Marke bereits in KI-Antworten führend ist. | Bestätigen Sie Ihre Stärken und überwachen Sie sie, damit Sie nicht verrutschen. |
-| **Bodenverlust** | Themen, bei denen ein Wettbewerber Ihre Marke in der KI übertrifft, beantworten. | Eine frühe Warnung, Positionen zu verteidigen, bevor Sie sie verlieren. |
-| **KI-Motorlücken** | Themen, bei denen Ihre Marke auf einigen KI-Engines auftritt, auf anderen jedoch fehlt, wenn ein Wettbewerber auftritt. | Schließen Sie Lücken zwischen den Engines, damit Sie überall sichtbar sind, wo Ihre Zielgruppe fragt. |
-| **Zitationslücken** | Themen, bei denen Ihre Marke in einer KI-Antwort erwähnt wird, Ihre eigenen Seiten jedoch nicht als Quelle angegeben werden. | Erwähnungen in Zitate umwandeln, indem diese Themen verfolgt und gestärkt werden. |
+| **Abdeckungslücke** | Themen, bei denen Konkurrenz in KI-Antworten vorkommt und Ihre Marke fehlt. | Neuland – Sichtbarkeit, die Ihnen völlig fehlt. |
+| **Ihre Gewinner-Themen** | Themen, bei denen Ihre Marke bereits in KI-Antworten führend ist. | Bestätigen Sie Ihre Stärken und behalten Sie sie im Blick, damit Sie nicht nachlassen. |
+| **An Reichweite verlieren** | Themen, bei denen ein Konkurrent bei KI-Antworten besser abschneidet als Ihre Marke. | Eine frühe Warnung, Positionen zu verteidigen, bevor Sie sie verlieren. |
+| **Lücken in den KI-Engines** | Themen, bei denen Ihre Marke in einigen KI-Engines vorkommt, bei anderen jedoch fehlt, wenn ein Konkurrent erscheint. | Schließen Sie Engine-übergreifende Lücken, damit Sie überall dort präsent sind, wo Ihre Zielgruppe Sie sucht. |
+| **Zitierungslücken** | Themen, bei denen Ihre Marke in einer KI-Antwort erwähnt wird, Ihre eigenen Seiten jedoch nicht als Quelle zitiert werden. | Erwähnungen in Zitierungen umwandeln, indem diese Themen verfolgt und gestärkt werden. |
 
-## So lesen Sie einen Vorschlag {#how-to-read-a-suggestion}
+## Wie ein Vorschlag interpretiert wird {#how-to-read-a-suggestion}
 
-Jeder Semrush-Vorschlag wird als Karte angezeigt. Von oben nach unten enthält eine Karte:
+Jeder Semrush-Vorschlag wird als Karte angezeigt. Eine Karte besteht von oben nach unten aus folgenden Elementen:
 
-* Ein **Semrush**-Badge und die **Kategorie** (eine der fünf oben genannten).
-* Eine **Überschrift** die die Opportunity zusammenfasst.
-* Eine kurze **Begründung** die erklärt, warum die Themen vorgeschlagen wurden und wofür sie stehen.
-* Eine **Thementabelle** die Sie überprüfen und auswählen können.
+* Einem **Semrush**-Badge und der **Kategorie** (eine der fünf oben genannten).
+* Einer **Überschrift**, die die Möglichkeit zusammenfasst.
+* Einer kurzen **Begründung**, in der erklärt wird, warum die Themen vorgeschlagen wurden und wofür sie stehen.
+* Einer **Thementabelle**, die Sie überprüfen und auswählen können.
 
-Die Tabelle Themen enthält immer:
+Die Thementabelle enthält immer Folgendes:
 
-* **Thema** - das Thema, um das sich die Eingabeaufforderungen drehen.
-* **Markt** - das Land oder die Region, für das bzw. die das Thema gilt.
-* **Volumen** - wie viel Interesse das Thema an der Suche hat.
+* **Thema** – das Thema, um das es bei den Prompts geht.
+* **Markt** – das Land oder die Region, für das bzw. die das Thema gilt.
+* **Volumen** – wie groß das Suchinteresse an diesem Thema ist.
 
 Die letzte Spalte hängt von der Kategorie ab:
 
-* Bei den meisten Kategorien zeigt eine Spalte **Erwähnungen nach Marke** an, wie oft jede Marke - Ihre und Ihre Konkurrenten - in KI-Antworten zu diesem Thema erwähnt wird, sodass Sie sehen können, wo Sie stehen. Ihre Marke wird zuerst aufgeführt.
-* Bei **KI-Engine-Lücken** zeigt die Tabelle stattdessen den **Ihrer Marke bei jeder KI-Engine** (ChatGPT, Gemini, KI-Übersicht und KI-Modus) für dieses Thema an - eine Position wie &quot;#3“ oder „fehlt“, wenn Ihre Marke nicht angezeigt wird. Dadurch können Sie leicht die Motoren erkennen, bei denen Sie nicht anwesend sind.
+* Bei den meisten Kategorien zeigt die Spalte **Erwähnungen nach Marke** an, wie oft jede Marke – Ihre und die Ihrer Konkurrenten – in KI-Antworten zu diesem Thema erwähnt wird, sodass Sie sehen können, wo Sie stehen. Ihre Marke wird zuerst aufgeführt.
+* Bei **KI-Engine-Lücken** zeigt die Tabelle stattdessen den **Rang Ihrer Marke bei jeder KI-Engine** (ChatGPT, Gemini, KI-Überblick und KI-Modus) für das jeweilige Thema an – beispielsweise „#3“ oder „Fehlt“, wenn Ihre Marke nicht aufgeführt ist.Dadurch können Sie leicht die Engines erkennen, bei denen Sie nicht vorkommen.
 
 ## Tracking-Vorschläge {#tracking-suggestions}
 
-Wenn ein Vorschlag relevant erscheint, fügen Sie seine Themen zu den Eingabeaufforderungen hinzu, die Sie aktiv überwachen:
+Wenn ein Vorschlag relevant erscheint, fügen Sie die entsprechenden Themen zu den Prompts hinzu, die Sie aktiv überwachen:
 
-1. Wählen Sie auf einer Karte die gewünschten Themen aus - oder lassen Sie „Keine“ ausgewählt, um alle Themen einzuschließen.
-1. Wählen Sie **Nachverfolgen** aus („Alle nachverfolgen“ oder &quot;[n] Themen nachverfolgen“, sobald Sie eine Auswahl getroffen haben).
+1. Wählen Sie auf einer Karte die gewünschten Themen aus – oder lassen Sie „Keine“ ausgewählt, um alle Themen einzuschließen.
+1. Wählen Sie **Nachverfolgen** aus („Alle nachverfolgen“ oder „[n] Themen nachverfolgen“, sobald Sie eine Auswahl getroffen haben).
 1. Im sich öffnenden Dialogfeld:
-   * Wählen Sie unter **Einbezogene Eingabeaufforderungen einbeziehen am**, welche Eingabeaufforderungen der KI-Engines hinzugefügt werden sollen (ChatGPT, Gemini, Google-KI-Modus, Google-KI-Übersicht).
-   * Überprüfen Sie die **Erkannte Abfragen aus Semrush** - der echte Benutzer fordert Semrush auf, die für die ausgewählten Themen und Engines beobachtet wurden.
-   * Wählen Sie **Kategorie** in Ihrer Bibliothek aus, um die Eingabeaufforderungen unter einzureichen.
-1. Bestätigen Sie mit **Eingabeaufforderungen hinzufügen**. Die Eingabeaufforderungen werden Ihrer **Eingabeaufforderungsbibliothek“**.
+   * Wählen Sie unter **Prompts einschließen, die beobachtet wurden auf** aus, welche Prompts der KI-Engines hinzugefügt werden sollen (ChatGPT, Gemini, Google AI Mode, Google AI Overview).
+   * Überprüfen Sie die Angaben unter **Erkannte Abfragen von Semrush** – die von Semrush für die ausgewählten Themen und Engines beobachteten echten Benutzer-Prompts.
+   * Wählen Sie in Ihrer Bibliothek die **Kategorie** aus, unter der die Prompts gesammelt werden sollen.
+1. Bestätigen Sie mit **Prompts hinzufügen**. Die Prompts werden Ihrer **Prompt-Bibliothek** hinzugefügt.
 
-Um einen nicht gewünschten Vorschlag zu entfernen, wählen Sie **Verwerfen** - die Karte verlässt die Warteschlange.
+Um einen nicht gewünschten Vorschlag zu entfernen, wählen Sie **Verwerfen** aus – die Karte wird aus der Warteschlange entfernt.
 
-Neu hinzugefügte Eingabeaufforderungen müssen verarbeitet werden, bevor sie zum Markenpräsenz beitragen. Weitere Informationen finden Sie in der [Eingabeaufforderungsbibliothek](/help/dashboards/prompt-management.md#prompt-library).
+Neu hinzugefügte Prompts müssen verarbeitet werden, bevor sie zur Markenpräsenz beitragen. Weitere Informationen finden Sie in der Dokumentation zur [Prompt-Bibliothek](/help/dashboards/prompt-management.md#prompt-library).
 
-## Top-Opportunities {#top-opportunities}
+## Top-Möglichkeiten {#top-opportunities}
 
-Oben in der Prompt-Strategie zeigt eine Reihe von Hervorhebungskacheln Ihre hochwertigsten Semrush-Opportunities auf einen Blick - jede zeigt die Anzahl der Themen und ihr gesamtes Suchvolumen, mit einer Verknüpfung, um den vollständigen Vorschlag anzuzeigen. Nutzen Sie diese, um direkt zu den Gelegenheiten zu springen, die Ihre Aufmerksamkeit wert sind.
+Im oberen Bereich der Prompt-Strategie werden in einer Reihe von Hervorhebungskacheln Ihre hochwertigsten Semrush-Möglichkeiten auf einen Blick angezeigt – jede Kachel enthält die Anzahl der Themen und deren gesamtes Suchvolumen, mit einer Verknüpfung, über die der vollständige Vorschlag aufgerufen werden kann.Nutzen Sie diese, um direkt zu den Möglichkeiten zu springen, die Ihre Aufmerksamkeit am meisten verdienen.

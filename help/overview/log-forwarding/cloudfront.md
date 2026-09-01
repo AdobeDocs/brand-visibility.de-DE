@@ -1,6 +1,6 @@
 ---
 title: Protokollweiterleitung – CloudFront
-description: Erfahren Sie, wie Sie CDN-Protokolle zur Erfassung von agenten Traffic-Daten in Adobe Brand Visibility von CloudFront an den S3-Bucket von Adobe weiterleiten.
+description: Erfahren Sie, wie Sie CDN-Protokolle von CloudFront an den S3-Bucket von Adobe für die Erfassung von Daten zu Agent-basiertem Traffic in Adobe Brand Visibility weiterleiten.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:47:22.372Z'
 TQID: 'https://experienceleague.adobe.com/0aPeInYmcNRZLHUdABG2cEpT-dXb6GhEMoNUqMLMusY'
@@ -20,24 +20,24 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 473
-ht-degree: 67%
+ht-degree: 100%
 
 ---
 
 
 # Protokollweiterleitung: CloudFront {#log-forwarding-cloudfront}
 
-Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von CloudFront an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Adobe Brand Visibility CDN-Konfigurationsseite, um sich bei Adobe Brand Visibility einzuarbeiten. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte aus, um die Protokollweiterleitung in der CloudFront-Dashboard-Konsole zu konfigurieren.
+Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von CloudFront an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Seite „CDN-Konfiguration“ von Adobe Brand Visibility für das Onboarding bei Adobe Brand Visibility. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte aus, um die Protokollweiterleitung in der CloudFront-Dashboard-Konsole zu konfigurieren.
 
-## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
+## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
 
 Auf der Adobe Brand Visibility-Seite [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Gehen Sie zu **Markenverwaltung**.
+1. Navigieren Sie zu **Markenverwaltung**.
 
-1. Klicken Sie auf die **CDN**-Bezeichnung.
+1. Klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -71,17 +71,17 @@ Um die Standardprotokollierung zu aktivieren, führen Sie folgende Schritte in d
 
 1. Wählen Sie **Hinzufügen** und dann den Service aus, der Protokolle empfangen soll, in diesem Fall **Amazon S3**.
 
-1. Wählen Sie als **Ziel** eine Ressource aus oder erstellen Sie sie. Geben Sie den **Behälternamen** ein. Sie können den Wert von der Adobe Brand Visibility CDN-Konfigurationsseite kopieren.
+1. Wählen Sie als **Ziel** eine Ressource aus oder erstellen Sie sie. Geben Sie den **Bucket-Namen** ein. Sie können den Wert auf der Seite „CDN-Konfiguration“ in Adobe Brand Visibility kopieren.
 
    ![CloudFront-Bucket-Name](/help/overview/assets/log-forwarding/cloudfront/cloudfront-bucket-name.png)
 
 1. Konfigurieren Sie **zusätzliche Einstellungen**:
 
-   - **Feldauswahl**: Wählen Sie die Protokolldateifelder aus. Die erforderlichen Felder finden Sie auf der Seite Adobe Brand Visibility CDN-Konfiguration .
+   - **Feldauswahl**: Wählen Sie die Protokolldateifelder aus. Sie die erforderlichen Felder finden Sie auf der Seite „CDN-Konfiguration“ in Adobe Brand Visibility.
 
      ![CloudFront-Feldauswahl](/help/overview/assets/log-forwarding/cloudfront/cloudfront-field-selection.png)
 
-   - **Partitionierung** - Kopieren Sie das **Pfad-Suffix** von der Adobe Brand Visibility-Konfigurationsseite.
+   - **Partitionierung** – Kopieren Sie das **Pfadsuffix** von der Adobe Brand Visibility-Konfigurationsseite.
 
      ![CloudFront-Partitionierung](/help/overview/assets/log-forwarding/cloudfront/cloudfront-partitioning.png)
 
@@ -95,13 +95,13 @@ Um die Standardprotokollierung zu aktivieren, führen Sie folgende Schritte in d
 
 ## Aktivieren der Standardprotokollierung für kontoübergreifende Bereitstellung {#cross-account}
 
-Das **Quellkonto** (mit der CloudFront-Verteilung) sendet Zugriffsprotokolle an das **Zielkonto** (der S3-Bucket, der auf der Adobe Brand Visibility CDN-Konfigurationsseite angezeigt wird). Beide Konten müssen über die entsprechenden Berechtigungen verfügen.
+Das **Quellkonto** (mit der CloudFront-Verteilung) sendet Zugriffsprotokolle an das **Zielkonto** (den S3-Bucket, der auf der Seite „CDN-Konfiguration“ in Adobe Brand Visibility angezeigt wird). Beide Konten müssen über die entsprechenden Berechtigungen verfügen.
 
 Beispiel: Das Quellkonto `111111111111` sendet Protokolle an einen S3-Bucket im Zielkonto `222222222222`. Sie können die [AWS-Befehlszeilenschnittstelle](https://aws.amazon.com/cli/) verwenden.
 
 >[!NOTE]
 >
->Ersetzen Sie in den folgenden Befehlen den ARN-Wert (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) des Versandziels durch den Wert **ARN des Versandziels** auf der Adobe Brand Visibility-Konfigurationsseite.
+>Ersetzen Sie in den folgenden Befehlen den Wert des Bereitstellungsziel-ARN (`arn:aws:logs:us-east-1:222222222222:delivery-destination:cloudfront-delivery-destination`) durch den Wert des **Bereitstellungsziel-ARN** auf der Adobe Brand Visibility-Konfigurationsseite.
 
 ![Bereitstellungsziel-ARN](/help/overview/assets/log-forwarding/cloudfront/cloudfront-delivery-destination-arn.png)
 

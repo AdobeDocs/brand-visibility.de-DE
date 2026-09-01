@@ -1,6 +1,6 @@
 ---
 title: YouTube-Sentiment-Analyse
-description: Erfahren Sie, wie Adobe Brand Visibility YouTube-Videos und -Kommentare analysiert, um Empfehlungen zu präsentieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in den KI-Suchen verbessern.
+description: Erfahren Sie, wie Adobe Brand Visibility YouTube-Videos und Kommentare analysiert, um Empfehlungen zu generieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in KI-Suchergebnissen verbessern.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
@@ -16,9 +16,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1257
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ Ihre Marke wird hinsichtlich sechs Dimensionen analysiert:
 
 ## Funktionsweise
 
-Adobe Brand Visibility überwacht von KI-Systemen zitierte YouTube-Videos auf Eingabeaufforderungen in der Eingabeaufforderung für das Markenpräsenz-Dashboard. Wenn zitierte Videos erkannt werden, werden diese Videos und ihre Kommentare hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der Konkurrenz am Markt und der zugehörigen Marken verglichen, wiederkehrende Themen mit Auswirkungen auf das Sentiment werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken werden generiert.
+Adobe Brand Visibility überwacht YouTube-Videos, die von KI-Systemen für Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ zitiert werden. Wenn zitierte Videos erkannt werden, werden diese Videos und ihre Kommentare hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der Konkurrenz am Markt und der zugehörigen Marken verglichen, wiederkehrende Themen mit Auswirkungen auf das Sentiment werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken werden generiert.
 
 Wenn für die Prompts in Ihrem Prompt-Set keine YouTube-Videos zitiert werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 

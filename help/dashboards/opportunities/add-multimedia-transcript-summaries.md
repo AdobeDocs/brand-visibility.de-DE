@@ -1,6 +1,6 @@
 ---
-title: Hinzufügen von Multimedia-Transkriptzusammenfassungen
-description: Erfahren Sie, wie Adobe Brand Visibility Seiten identifiziert, auf denen wichtige Informationen ohne maschinenlesbaren Text in Videos eingebettet sind, und wie Sie mit Optimize bei Edge KI-generierte Transkriptzusammenfassungen überprüfen und bereitstellen können.
+title: Hinzufügen von Zusammenfassungen von Multimedia-Transkripten
+description: Erfahren Sie, wie Adobe Brand Visibility Seiten ermittelt, auf denen wichtige Informationen in Videos ohne maschinenlesbaren Text eingebettet sind, und wie Sie KI-generierte Transkript-Zusammenfassungen mit „Optimize at Edge“ überprüfen und bereitstellen können.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:13.112Z'
 TQID: 'https://experienceleague.adobe.com/lsMTVS4cFaGnhZonULQE4MB31bMdkzxoKA62o4IBcz0'
@@ -18,89 +18,89 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 779
-ht-degree: 9%
+ht-degree: 100%
 
 ---
 
 
-# Hinzufügen von Multimedia-Transkriptzusammenfassungen
+# Hinzufügen von Zusammenfassungen von Multimedia-Transkripten
 
 >[!NOTE]
 >
-> **EARLY ACCESS** - Zusammenfassungen von Multimedia-Transkripten hinzufügen sind im EARLY ACCESS-Bereich verfügbar. Verfügbarkeit, Eignung und Teile des Workflows können sich mit zunehmender Reife der Funktion ändern. Wenden Sie sich an Ihr Adobe-Accountteam, wenn Sie Fragen zum Zugriff haben.
+> **Frühzeitiger Zugriff** – „Zusammenfassung von Multimedia-Transkripten hinzufügen“ ist mit frühzeitigem Zugriff verfügbar. Verfügbarkeit, Eignung und Teile des Workflows können sich im Zuge der Weiterentwicklung dieser Funktion noch ändern. Wenden Sie sich bei Fragen zum Zugriff an Ihr Adobe-Accountteam.
 
-Die Gelegenheit „Zusammenfassungen von Multimedia-Transkripten hinzufügen“ identifiziert Seiten, auf denen wichtige Informationen in Videos oder anderen Medien ohne Transkripte oder kurze Textzusammenfassungen vorhanden sind, die KI-Agenten lesen können. Sie führt **KI-generierte Transkriptzusammenfassungen** ein, die auf dem Medien- und Seitenkontext basieren. Es hilft dabei, wichtige Markeninformationen wiederherzustellen, die andernfalls verpasst würden, indem es Multimedia-Inhalte für KI-Agenten verständlich macht.
+Die Möglichkeit „Zusammenfassung von Multimedia-Transkripten hinzufügen“ identifiziert Seiten, auf denen wichtige Informationen in Videos oder anderen Medien enthalten sind, ohne dass Transkripte oder kurze Textzusammenfassungen vorliegen, die AI Agents lesen können. Damit werden **KI-generierte Transkriptzusammenfassungen** eingeführt, die auf dem Medium sowie dem umgebenden Seitenkontext basieren. Sie helfen dabei, wichtige Markeninformationen wiederherzustellen, die andernfalls verloren gingen, indem Multimedia-Inhalte für AI Agents verständlich gemacht werden.
 
-Für jede betroffene URL können Sie die vorgeschlagenen Details **Content Patch**, **Implementierung** (z. B. den Ziel-CSS-Selektor und -Vorgang) und **Rationale** überprüfen und dann mit [Optimieren in Edge](/help/dashboards/optimize-at-edge/overview.md) bereitstellen, sodass der Agent-Traffic die angereicherte HTML erhält, ohne dass Änderungen am Content Management System (CMS) erforderlich sind.
+Für jede betroffene URL können Sie den vorgeschlagenen **Inhalts-Patch**, die **Implementierungsdetails** (z. B. Ziel-CSS-Auswahl und -Vorgang) sowie die **Begründung** überprüfen und anschließend mit [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) bereitstellen, sodass Agent-basierter Traffic das angereicherte HTML erhält, ohne das Änderungen am Content-Management-System (CMS) erforderlich sind.
 
-## So wird das Problem behoben
+## Wie das Problem dadurch gelöst wird
 
-Fehlerbehebungen werden mit [Optimieren in Edge](/help/dashboards/optimize-at-edge/overview.md) angewendet, die:
+Fehlerbehebungen werden mithilfe von [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) angewendet, was:
 
-- Bereitstellung eines vorab gerenderten HTML-Snapshots für KI-Agenten.
-- In wird die Seite mit dem Transkript-Zusammenfassungstext in der abgerufenen HTML angereichert (z. B. in der Nähe des entsprechenden Inline-Videos).
-- Funktioniert auf CDN-Ebene (keine CMS-Änderungen).
-- Ist nur KI - keine Auswirkungen auf menschliche Besucher oder SEO-Bots.
-- Wird innerhalb von Minuten bereitgestellt und kann **der Benutzeroberfläche** Adobe Brand Visibility vollständig rückgängig gemacht werden.
+- Eine vorgerenderte HTML-Momentaufnahme für AI Agents bereitstellt.
+- Die Seite im abgerufenen HTML um den Text der Transkriptzusammenfassung anreichert (z. B. in der Nähe des relevanten Inline-Videos).
+- Auf CDN-Ebene funktioniert (keine Änderungen am CMS).
+- Ausschließlich für KI gilt – ohne Auswirkungen auf menschliche Kundschaft oder SEO-Bots.
+- Wird in wenigen Minuten bereitgestellt und ist über die Adobe Brand Visibility-Schnittstelle **vollständig reversibel**.
 
 ## Funktionsweise
 
-Adobe Brand Visibility kennzeichnet Seiten mit hohem Traffic, auf denen maschinenlesbarer Text für eingebettete Medien fehlt, basierend auf Ihrer Konfiguration und der Seitenstruktur. Betroffene URLs werden in der Tabelle **URLs mit Vorschlägen** auf der Registerkarte **Aktuelle**&quot; angezeigt, wo Sie eine Zeile erweitern können, um jeden **Inhaltspatch** zu untersuchen, wie er angewendet wird und warum er empfohlen wird.
+Adobe Brand Visibility kennzeichnet auf Basis Ihrer Konfiguration und der Seitenstruktur Seiten mit hohem Traffic, auf denen maschinenlesbarer Text für eingebettete Medien fehlt. Betroffene URLs werden in der Tabelle **URLs mit Vorschlägen** auf der Registerkarte **Aktuelle Vorschläge** angezeigt, wo Sie eine Zeile erweitern können, um jeden **Inhalts-Patch**, seine Anwendung und die Gründe für die Empfehlung zu überprüfen.
 
-Für jede Seite gibt es Folgendes:
+Für jede Seite haben Sie folgende Möglichkeiten:
 
-**Multimedia-Zusammenfassung** - Strukturierte Zusammenfassungen, die aus Videoinhalten abgeleitet sind.
-**Vorschau** - Vor und nach dem Seitenvergleich.
+**Multimedia-Zusammenfassung** – Strukturierte Zusammenfassungen auf Basis von Videoinhalten.
+**Vorschau** – Vorher-Nachher-Vergleich der Seite.
 
-![URLs mit Vorschlägen zu aktuellen Vorschlägen, erweiterte Zeile mit Inhalts-Patch, Implementierungsdetails und Begründung](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-expand.png)
+![URLs mit Vorschlägen auf der Registerkarte „Aktuelle Vorschläge“, erweiterte Zeile mit Inhalts-Patch, Implementierungsdetails und Begründung](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-expand.png)
 
-Die Tabelle **URLs mit Vorschlägen** listet Seiten auf, auf denen das Transkript oder der Zusammenfassungstext die Erkennung durch Agenten erleichtern würde. Die Vorschläge sind in **Aktuelle Vorschläge**, **Feste Vorschläge** und **Ignorierte Vorschläge** unterteilt. Für jede URL haben Sie folgende Möglichkeiten:
+In der Tabelle **URLs mit Vorschlägen** werden Seiten aufgeführt, auf denen ein Transkript- oder Zusammenfassungstext die Agent-basierte Auffindbarkeit verbessern würde. Vorschläge sind unterteilt in **Aktuelle Vorschläge**, **Korrigierte Vorschläge** und **Ignorierte Vorschläge**. Für jede URL haben Sie folgende Möglichkeiten:
 
-- **Erweitern Sie die Zeile** um den **Inhaltspatch**-Text, **Implementierungsdetails** (einschließlich des geplanten DOM-Vorgangs und der CSS-Auswahl) und **Begründung** für die Änderung anzuzeigen.
-- **Vorschau** des Vorher-Nachher-Vergleichs für agenten Traffic.
-- **Als behoben markieren** wenn Sie die Opportunity außerhalb von Adobe Brand Visibility angesprochen haben.
+- **Erweitern Sie die Zeile**, um den **Inhalts-Patch**-Text, die **Implementierungsdetails** (einschließlich des geplanten DOM-Vorgangs und der CSS-Auswahl) sowie die **Begründung** für die Änderung anzuzeigen.
+- **Zeigen Sie die Vorschau** für den Vorher-Nachher-Vergleich für Agent-basierten Traffic an.
+- Wählen Sie **Als korrigiert markieren** aus, wenn Sie die Möglichkeit außerhalb von Adobe Brand Visibility umgesetzt haben.
 - **Ignorieren** Sie nicht relevante Vorschläge.
 
-Sie können den Patch-Text aus der Zeile bearbeiten, wenn er unterstützt wird (Bleistiftsymbol), und dann die Zeilen-Kontrollkästchen verwenden, um auszuwählen, was bereitgestellt werden soll. Die Fußzeile zeigt an, wie viele ausgewählt sind, und bietet **Als behoben markieren**, **Vorschläge ignorieren** und **Optimierungen bereitstellen**.
+Sie können den Patch-Text direkt in der Zeile bearbeiten, sofern dies unterstützt wird (Stiftsymbol), und anschließend über die Kontrollkästchen der Zeile auswählen, was bereitgestellt werden soll. Die Fußzeile zeigt an, wie viele Elemente ausgewählt sind, und bietet die Optionen **Als korrigiert markieren**, **Vorschläge ignorieren** sowie **Optimierungen bereitstellen**.
 
 ### Bereitstellen der Optimierung
 
-Wenn Sie bereit sind, am Edge zu veröffentlichen, klicken Sie auf **Optimierungen bereitstellen**. In **Dialogfeld „Für Edge bereitstellen** werden die URLs, Selektoren und Vorgänge aufgelistet, die Sie ausführen möchten. Überprüfen Sie die Liste und wählen Sie **Bereitstellen** oder **Abbrechen**.
+Wenn Sie bereit sind, in Edge zu veröffentlichen, klicken Sie auf **Optimierungen bereitstellen**. Im Dialogfeld **In Edge bereitstellen** werden die URLs, Auswahlen und Vorgänge aufgeführt, die Sie ausführen möchten. Überprüfen Sie die Liste und wählen Sie anschließend **Bereitstellen** oder **Abbrechen** aus.
 
-![Dialogfeld „In Edge bereitstellen“ für Patches für zusammenfassenden Multimediainhalt von Transkripten](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-dialog.png)
+![Dialogfeld „In Edge bereitstellen“ für Inhalts-Patches zur Zusammenfassung von Multimedia-Transkripten](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-dialog.png)
 
-Nach erfolgreicher Bereitstellung wird mit **Bereitstellung abgeschlossen** bestätigt, wie viele Optimierungen live gingen. Schließen Sie das Dialogfeld und öffnen Sie **Behobene Vorschläge**, um den Status zu überprüfen.
+Nach einer erfolgreichen Bereitstellung bestätigt **Bereitstellung abgeschlossen**, wie viele Optimierungen live geschaltet wurden. Schließen Sie das Dialogfeld und öffnen Sie **Korrigierte Vorschläge**, um den Status zu überprüfen.
 
-![Bestätigung des Bereitstellungsabschlusses](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-confirm.png)
+![Bestätigung „Bereitstellung abgeschlossen“](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-deploy-confirm.png)
 
 >[!NOTE]
 >
 > Das Bereitstellen von Optimierungen erfordert den Abschluss des Onboarding-Prozesses „Optimize at Edge“. Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klicken auf **Optimierungen bereitstellen** zum Onboarding-Prozess. Ausführliche Informationen zur Funktionsweise von „Optimize at Edge“, zu den unterstützten CDN-Anbietern und zum Onboarding-Prozess finden Sie auf der Seite [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).
 
-### Behobene Vorschläge und Live-Ansicht
+### Korrigierte Vorschläge und Live anzeigen
 
-Bei **Behobenen**) werden bereitgestellte URLs in **Statusspalte** Optimiert“ angezeigt. Erweitern Sie eine Zeile, um die Live **Inhaltspatch**, **Implementierung** Details und **Begründung** zu überprüfen. Darüber hinaus können Sie **Details** für Analysen oder &quot;**anzeigen** verwenden, sofern verfügbar, um zu bestätigen, welchen Agent-Traffic erhält.
+Auf der Registerkarte **Korrigierte Vorschläge** wird für bereitgestellte URLs in der Spalte „Status“ **Optimiert** angezeigt. Erweitern Sie eine Zeile, um die Live-**Inhalts-Patch**, die **Implementierungsdetails** und die **Begründung** zu überprüfen. Zusätzlich können Sie **Details** für Analysen oder, sofern verfügbar, **Live anzeigen** nutzen, um zu überprüfen, was Agent-basierter Traffic empfängt.
 
-![Behobene Vorschläge mit optimiertem Status, erweitertem Inhaltspatch und Rollback](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-fixed.png)
+![Korrigierte Vorschläge mit dem Status „Optimiert“, erweitertem Inhalts-Patch und Rollback](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-fixed.png)
 
-Um ein Rollback in großen Mengen durchzuführen, wählen Sie die optimierten Zeilen mithilfe der Kontrollkästchen aus und verwenden Sie dann **Rollback** in der Kopfzeile.
+Um ein Massen-Rollback durchzuführen, wählen Sie die optimierten Zeilen über die Kontrollkästchen aus und klicken Sie anschließend in der Kopfzeile auf **Rollback**.
 
-![Es wurden Vorschläge korrigiert, bei denen Zeilen vor dem Rollback ausgewählt wurden](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-select-in-fixed.png)
+![Korrigierte Vorschläge mit ausgewählten Zeilen vor dem Rollback](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-select-in-fixed.png)
 
 ## Rollback
 
-Wenn Sie es sich anders überlegen, können Sie eine bereitgestellte Optimierung zurücksetzen. Wählen **unter &quot;** Vorschläge“ die Zeilen aus, die zurückgesetzt werden sollen, und klicken Sie dann auf **Rollback**.
+Falls Sie Ihre Meinung ändern, können Sie eine bereitgestellte Optimierung wieder rückgängig machen. Wählen Sie unter **Korrigierte Vorschläge** die Zeilen aus, die Sie zurücksetzen möchten, und klicken Sie anschließend auf **Rollback**.
 
-Das **Rollback**-Dialogfeld listet die Vorschläge auf, die zurückgesetzt werden sollen, und warnt davor, dass bereitgestellte Optimierungen aus dem Live-Pfad für Agentendatenverkehr entfernt werden. Bestätigen Sie und klicken Sie dann auf **Rollback** oder **Abbrechen**.
+Im Dialogfeld **Rollback** werden die Vorschläge aufgeführt, die zurückgesetzt werden, zusammen mit einer Warnung, dass bereitgestellte Optimierungen aus dem Live-Pfad für Agent-basierten Traffic entfernt werden. Bestätigen Sie die Eingabe und klicken Sie anschließend auf **Rollback** oder **Abbrechen**.
 
-![Dialogfeld „Rollback“ mit Vorschlägen zum Zurücksetzen](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-dialog.png)
+![Dialogfeld „Rollback“ mit einer Übersicht der zurückzusetzenden Vorschläge](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-dialog.png)
 
-Nach Abschluss des Vorgangs wird eine Zusammenfassung **Erfolgreich zurückgesetzt** angezeigt. Schließen Sie sie, um zum Dashboard zurückzukehren.
+Nach Abschluss des Vorgangs wird eine Zusammenfassung **Rollback erfolgreich durchgeführt** angezeigt. Schließen Sie sie, um zum Dashboard zurückzukehren.
 
-![Rollback abgeschlossen - Rollback erfolgreich durchgeführt](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-confirm.png)
+![Rollback abgeschlossen – Rollback erfolgreich durchgeführt](/help/dashboards/opportunities/assets/add-multimedia-transcript-summaries-rollback-confirm.png)
 
 ## Ausprobieren in der Demo
 
-Erkunden Sie den Workflow „Zusammenfassungen von Multimedia-Transkripten hinzufügen“ in der [Frescopa-Demo](https://play.bv.now/org/demo-org).
+Erfahren Sie in der [Frescopa-Demo](https://play.bv.now/org/demo-org) mehr über den Workflow „Zusammenfassung von Multimedia-Transkripten hinzufügen“.

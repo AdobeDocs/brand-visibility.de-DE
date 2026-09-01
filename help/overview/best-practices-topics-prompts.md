@@ -27,29 +27,29 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1488
-ht-degree: 68%
+ht-degree: 100%
 
 ---
 
-# Best Practices zum Konfigurieren von Kategorien, Themen, Eingabeaufforderungen und anderen Marken, die verfolgt werden sollen
+# Best Practices bei der Konfiguration nachzuverfolgender Kategorien, Themen, Prompts und anderer Marken
 
-In diesem Abschnitt werden Best Practices beschrieben, mit deren Hilfe Sie festlegen können, welche Kategorien, Themen, Eingabeaufforderungen und andere Marken verfolgt werden sollen. Darüber hinaus enthält er Informationen zur Brachen-Prompt-Bibliothek, die Adobe mit umfangreichen Recherchen gemeinsam mit Branchenfachleuten entwickelt hat.
+In diesem Abschnitt finden Sie Best Practices für die Entscheidung, wie Sie Ihre Kategorien, Themen, Prompts und andere Marken zur Nachverfolgung einrichten. Darüber hinaus enthält er Informationen zur Brachen-Prompt-Bibliothek, die Adobe mit umfangreichen Recherchen gemeinsam mit Branchenfachleuten entwickelt hat.
 
-Diese Konfiguration ist ein wichtiger erster Schritt. Ihre Entscheidungen zu diesem Zeitpunkt bestimmen, wie Informationen für Ihren Unternehmenskontext zugeschnitten werden. Alle späteren Änderungen an Kategorien führen zum Zurücksetzen historischer Daten.
+Diese Konfiguration ist ein entscheidender erster Schritt. Ihre Entscheidungen zu diesem Zeitpunkt bestimmen, wie Informationen für Ihren Unternehmenskontext zugeschnitten werden. Alle späteren Änderungen an Kategorien führen zum Zurücksetzen historischer Daten.
 
-Im [[!UICONTROL Brands Management]](/help/dashboards/customer-configuration.md)-Dashboard legen Sie fest, wie Ihre Marke innerhalb der LLM Optimizer-Plattform überwacht und analysiert wird.
+Im Dashboard [[!UICONTROL Markenverwaltung]](/help/dashboards/customer-configuration.md) legen Sie fest, wie Ihre Marke innerhalb der LLM Optimizer-Plattform überwacht und analysiert wird.
 
-Hier können Sie Kategorien anpassen (z. B. Geschäftsbereiche oder Produktlinien), andere Marken verfolgen und Markenerwähnung-Aliase hinzufügen, um alle Varianten Ihrer Marke über Eingabeaufforderungen hinweg zu erfassen. Durch diese Einrichtung wird sichergestellt, dass die Plattform die Erkenntnisse auf Ihren Unternehmenskontext zuschneidet, sodass Sichtbarkeit, Traffic und Möglichkeiten genau analysiert werden können.
+Hier können Sie Kategorien anpassen (z. B. Geschäftseinheiten oder Produktlinien), andere Marken verfolgen und Aliasse für Markenerwähnungen hinzufügen, um alle Varianten Ihrer Marke über alle Prompts hinweg zu erfassen. Durch dieses Setup wird sichergestellt, dass die Plattform die Erkenntnisse auf Ihren Unternehmenskontext zuschneidet, sodass Sichtbarkeit, Traffic und Möglichkeiten genau analysiert werden können.
 
-Standardmäßig beginnt jede Organisation mit einer aktiven Marke und weiteren vorgeschlagenen Marken zur Auswahl.
+Standardmäßig beginnt jede Organisation mit einer aktiven Marke und zusätzlichen vorgeschlagenen Marken, aus denen ausgewählt werden kann.
 
-![Markenverwaltung - App-Navigation (Markenzentriertes Erlebnis)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Markenverwaltung – App-Navigation (markenorientierte Oberfläche)](/help/assets/brand-centric-experience/llmo-app-shell.png)
 
-![Markenverwaltung - Konfigurationsübersicht](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Markenverwaltung – Konfigurationsüberblick](/help/assets/brand-centric-experience/brands-management-configuration.png)
 
-Um Themen und Eingabeaufforderungen für eine bestimmte Marke einzurichten, verwenden Sie das Dashboard **Eingabeaufforderungsbibliothek**.
+Um Themen und Prompts für eine bestimmte Marke einzurichten, verwenden Sie das Dashboard **Prompt-Bibliothek**.
 
 <!-- Add link to Prompt Library page when available-->
 
@@ -61,17 +61,17 @@ Um Ihnen den Einstieg in Prompts und Themen zu erleichtern, hat Adobe eine Branc
 
 So verwenden Sie die Branchen-Prompt-Bibliothek:
 
-1. Navigieren Sie zum Dashboard **Bibliothek** Eingabeaufforderung“.
-1. Wählen Sie **Eingabeaufforderungsbibliothek herunterladen** aus, um die Bibliotheksdatei von Adobe Brand Visibility herunterzuladen.
+1. Navigieren Sie zum Dashbard **Prompt-Bibliothek**.
+1. Wählen Sie **Prompt-Bibliothek herunterladen** aus, um die Bibliotheksdatei von Adobe Brand Visibility herunterzuladen.
 1. Prüfen Sie auf der entsprechenden Registerkarte die vorgeschlagenen **Themen** und **Prompts** für die Branche Ihrer Marke und wählen Sie die für Sie relevantesten Optionen aus.
 1. Prüfen Sie die Spalte **Phase der Customer Journey**, um die Prompt-Optionen im gesamten Kundenzyklus anzuzeigen (z. B. von der Entdeckung über die Konversion bis zur Bindung). Prompts in frühen Phasen bzw. im oberen Teil des Trichters haben hohe Priorität. Erwägen Sie aber auch Optionen für spätere Phasen, um die Kundenbindung zu fördern, Kunden-Support zu ermöglichen usw.
-1. Ändern Sie Themen oder Eingabeaufforderungen nach Bedarf, um Ihre Produktziele bestmöglich zu unterstützen, bevor Sie Ihre Themen und Eingabeaufforderungen in Adobe Brand Visibility hochladen (fügen Sie beispielsweise Ihren Marken-/Produktnamen hinzu oder verwenden Sie markeninterne Terminologie). Eingabeaufforderungen können manuell oder über einen Massen-Upload unter Verwendung der bereitgestellten Vorlage *.csv* zu Adobe Brand Visibility hinzugefügt werden.
+1. Passen Sie Themen oder Prompts bestmöglich für Ihre Produktziele an, bevor Sie sie in Adobe Brand Visibility hochladen (fügen Sie beispielsweise Ihren Marken-/Produktnamen hinzu oder verwenden Sie markenkonforme Terminologie). Prompts können manuell oder per Massen-Upload unter Verwendung der bereitgestellten *.csv*-Vorlage zu Adobe Brand Visibility hinzugefügt werden.
 
 <!--![Industry prompt library download](/help/assets/best-practices/download-prompts.png) - add screenshot to steps-->
 
 >[!TIP]
 >
-> Verwenden Sie eine Kombination aus Domain-spezifischen Eingabeaufforderungen, die von Adobe Brand Visibility während der Ersteinrichtung empfohlen werden, und der Industry Prompt Library, um Ihre Eingabeaufforderungsstrategie zu kuratieren.
+> Verwenden Sie eine Kombination aus Domain-spezifischen Prompts, die von Adobe Brand Visibility während der Ersteinrichtung empfohlen werden, und Prompts aus der Branchen-Prompt-Bibliothek, um Ihre Prompt-Strategie zu erstellen.
 
 ### Recherchefundament der Prompt-Bibliothek
 
@@ -83,11 +83,11 @@ Die Branchen-Prompt-Bibliothek wurde im Rahmen einer umfassenden Recherche-Initi
 
 Top-Themen, die von Kundschaft aus verschiedenen Branchen gesucht werden:
 
-* **Auto:** Fehlerbehebung bei Autoproblemen, Vergleich von Fahrzeugen und Finanzierung/Leasing
+* **Automobil:** Fehlerbehebung bei Fahrzeugproblemen, Fahrzeugvergleiche und Finanzierung/Leasing
 * **Finanzdienstleistungen:** Recherchen zu Finanzprodukten.
-* **Gesundheitswesen:** Nachschlagen von Symptomen oder Gesundheitsproblemen, Vergleichen von Behandlungsoptionen und Verstehen von Laborergebnissen oder medizinischen Begriffen
-* **Telekommunikation:** Vergleichen von Plänen, Vertragsbedingungen und Werbeaktionen und Überprüfen von Dienstleistungen in der Region
-* **AirlineTravel:** Vorbereitung auf eine Reise und Recherche und Buchung von Reisen
+* **Gesundheitswesen:** Recherchieren von Symptomen oder Gesundheitsproblemen, Vergleichen von Behandlungsoptionen, Verständnis von Laborergebnissen oder medizinischen Begriffen
+* **Telekommunikation:** Vergleichen von Tarifen, Vertragsbedingungen und Werbeaktionen, Prüfen von Service-Optionen in der Umgebung
+* **Flugreisen:** Vorbereitung auf eine Reise, Recherche und Buchung von Reisen
 
 Kunden-Trends in Bezug auf das Verhalten bei KI-Suchen und Prompts in LLM-Tools:
 
@@ -162,7 +162,7 @@ Bei der Entscheidung über Themen sollten Sie eine kurze, eindimensionale Liste 
 
 Beachten Sie beim Erstellen der Liste Folgendes:
 
-* Kann jemand das Thema in 5 Sekunden nach der Eingabeaufforderung verstehen? Falls nicht, benennen Sie ihn um/vereinfachen Sie ihn.
+* Kann jemand das Thema anhand des Prompt-Texts innerhalb von 5 Sekunden verstehen? Falls nicht, benennen Sie ihn um/vereinfachen Sie ihn.
 * Sind für die Fehlerbehebung für verschiedene Themen unterschiedliche Teams zuständig? Falls ja, haben Sie nützliche Themen ausgewählt.
 
 <!-- Last bullet point does not make sense. Clarification needed. Also not sure what is meant by "editor"?-->
@@ -175,7 +175,7 @@ Zusätzliche hilfreiche Hinweise:
 >[!IMPORTANT]
 >
 > * Gestalten Sie die Themen absichtsbasiert, nicht organisatorisch.
-> * Fügen Sie keine Kategorien/Filter für Marke/Nicht-Marke/Geografie hinzu, da Sie im Dashboard **[!UICONTROL Markenpräsenz]** gezielt danach filtern können.
+> * Fügen Sie keine Kategorien/Filter für Marke/Nicht-Marke/Geografie hinzu, da Sie im Dashboards **[!UICONTROL Markenpräsenz]** gezielt danach filtern können.
 > * Themen gelten über mehrere Kategorien hinweg. Es ist **nicht möglich**, für jede Kategorie individuelle Themen zu definieren.
 > * Ein einzelner Prompt **kann** in mehreren Themen oder Kategorien vorhanden sein.
 
@@ -193,16 +193,16 @@ Best Practices für Prompts:
 
 >[!TIP]
 >
->* Sie können Tools wie die Adobe Brand Visibility- und die Google-Suchkonsole mit Regex-Filtern verwenden, um gängige Fragestrukturen zu identifizieren (z. B. „wie“, „was“, „wann“, „wo„) und herauszufinden, welche Aufforderungen die Personen für den Besuch Ihrer Site verwenden.
+>* Sie können Tools wie Adobe Brand Visibility und Google Search Console mit Regex-Filtern verwenden, um gängige Fragemuster zu identifizieren (z. B. „wie“, „was“, „wann“, „wo“) und um herauszufinden, welche Prompts die Personen für den Besuch Ihrer Site verwenden.
 >* Um herauszufinden, welche Prompts für Ihre Site/Marke relevant sind, können Sie Site-Suchdaten oder häufig gestellte Fragen in Ergebnisseiten von Suchmaschinen verwenden oder sogar LLM-Chatbots direkt fragen, welche Fragen Kundinnen und Kunden zu Ihrer Marke stellen könnten.
 
 ## Best Practices für die Nachverfolgung anderer Marken
 
-Durch das Tracking anderer Marken können Sie die Sichtbarkeit und Erwähnungen in LLM-Antworten für Aufforderungen und Themen überwachen, die für Ihr Unternehmen wichtig sind.
+Wenn Sie andere Marken nachverfolgen, können Sie die Sichtbarkeit und Erwähnungen in LLM-Antworten für Prompts und Themen überwachen, die für Ihr Unternehmen wichtig sind.
 
-[!UICONTROL **Andere Marken zum Nachverfolgen**] ist unter **Markenverwaltung** > **Marktverfolgung** verfügbar und ermöglicht das Hinzufügen weiterer Marken, einschließlich Wettbewerbern, um ihre Sichtbarkeit für bestimmte Eingabeaufforderungen und Themen zu verfolgen.
+[!UICONTROL **Andere zu verfolgende Marken**] ist unter **Markenverwaltung** > **Markt-Tracking** verfügbar und ermöglicht das Hinzufügen weiterer Marken, einschließlich Konkurrenten, um ihre Sichtbarkeit für bestimmte Prompts und Themen zu verfolgen.
 
-Wenn Sie andere Marken nachverfolgen möchten, können Sie sehen, wie oft andere Marken neben Ihrer Marke in verschiedenen Regionen und Kategorien erwähnt werden, und ihre Sichtbarkeit mit der Ihrer eigenen vergleichen.
+Beim Tracking von anderen Marken können Sie sehen, wie oft andere Marken neben Ihrer Marke in verschiedenen Regionen und Kategorien erwähnt werden, und deren Sichtbarkeit mit der Ihrer eigenen vergleichen.
 
 >[!TIP]
 >
@@ -210,7 +210,7 @@ Wenn Sie andere Marken nachverfolgen möchten, können Sie sehen, wie oft andere
 
 ## Weitere Informationen
 
-* [Markenverwaltung](/help/dashboards/customer-configuration.md) konfigurieren Sie Ihre Kategorien und andere Marken, die Sie verfolgen möchten.
-* [Eingabeaufforderungsbibliothek](/help/dashboards/customer-configuration.md) konfigurieren Sie die Themen und Eingabeaufforderungen.
-* [Best Practices für Adobe Brand Visibility](/help/tutorials/best-practices.md) beschreibt Best Practices für die LLM-Optimierung
+* Unter [Markenverwaltung](/help/dashboards/customer-configuration.md) konfigurieren Sie Ihre Kategorien und andere Marken, die Sie verfolgen möchten.
+* In der [Prompt-Bibliothek](/help/dashboards/customer-configuration.md) konfigurieren Sie Ihre Themen und Prompts.
+* In den [Best Practices für Adobe Brand Visibility](/help/tutorials/best-practices.md) werden die Best Practices rund um die LLM-Optimierung beschrieben
 

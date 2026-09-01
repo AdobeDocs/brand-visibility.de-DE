@@ -1,6 +1,6 @@
 ---
 title: Durch robots.txt blockierter Traffic
-description: Erfahren Sie, wie Adobe Brand Visibility erkennt, wenn Ihre robots.txt-Datei AI-Agenten am Zugriff auf Ihren Inhalt hindert, und wie Sie sie beheben können.
+description: Erfahren Sie, wie Adobe Brand Visibility erkennt, wenn Ihre robots.txt-Datei AI Agents am Zugriff auf Ihren Inhalt hindert, und wie Sie dies beheben können.
 feature: Opportunities
 autotag-review: '2026-07-15T18:04:23.113Z'
 TQID: 'https://experienceleague.adobe.com/rk82xEtvYBr47tTNzhC6ZbFw1Bim3Otr-D2ncBWPmwM'
@@ -19,9 +19,9 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 824
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
@@ -32,7 +32,7 @@ Ihre `robots.txt`-Datei steuert, welche Crawler auf Ihre Site zugreifen können.
 
 Die Möglichkeit „Durch robots.txt blockierter Traffic“ analysiert Ihre `robots.txt`-Datei im Kontext Ihrer Top-Seiten und identifiziert Regeln, die AI Agents am Zugriff auf Inhalte hindern, die sie erreichen sollten. Ergebnisse werden auf einzelner `robots.txt`-Zeilenebene angezeigt, sodass Sie bestimmte Anweisungen überprüfen und aktualisieren können, anstatt die gesamte Datei manuell überprüfen zu müssen.
 
-Es werden zwei Schlüsselmetriken auf einen Blick angezeigt:
+Es werden auf einen Blick zwei Schlüsselmetriken angezeigt:
 
 - **URLs insgesamt**: Anzahl der URLs, die von Blockierungsregeln in Ihrer `robots.txt`-Datei betroffen sind.
 - **Blockierte Agents**: Anzahl der AI Agents, die am Zugriff auf diese URLs gehindert werden.
@@ -41,7 +41,7 @@ Es werden zwei Schlüsselmetriken auf einen Blick angezeigt:
 
 ## Funktionsweise
 
-Adobe Brand Visibility ruft Ihre `robots.txt` ab und vergleicht Ihre Top-Seiten mit sechs wichtigen Benutzeragenten des KI-Agenten:
+Adobe Brand Visibility ruft Ihre `robots.txt`-Datei ab und vergleicht Ihre Top-Seiten mit sechs wichtigen AI-Agent-Benutzer-Agents:
 
 - ClaudeBot
 - GPTBot
@@ -86,7 +86,7 @@ User-agent: GPTBot
 Disallow: /blog/cold-brewing-101
 ```
 
-Nachdem Ihre `robots.txt` aktualisiert und erneut veröffentlicht wurde, erkennt Adobe Brand Visibility die Änderung beim nächsten Audit-Durchgang und markiert den Vorschlag als aufgelöst.
+Nachdem Ihre `robots.txt`-Datei aktualisiert und erneut veröffentlicht wurde, erkennt Adobe Brand Visibility die Änderung beim nächsten Audit-Durchgang und kennzeichnet den Vorschlag als erledigt.
 
 ## Ausprobieren in der Demo
 
@@ -104,7 +104,7 @@ Für die Generative Engine Optimization ist es erforderlich, dass KI-Crawler auf
 
 Eine pauschale Blockierung bedeutet, dass alle Crawler, einschließlich der allgemeinen Web-Crawler, am Zugriff auf eine Seite gehindert werden. Selektive Blockierung bedeutet, dass allgemeine Crawler auf die Seite zugreifen können, bestimmte AI Agents jedoch nicht. Bei dieser Möglichkeit wird nur auf selektive Blockierung hingewiesen, da es sich hierbau um einen beabsichtigten oder versehentlichen Ausschluss von AI Agents aus ansonsten öffentlichen Inhalten handelt, was das verwertbarste Ergebnis darstellt.
 
-**Welche KI-Agenten überprüft Adobe Brand Visibility?**
+**Welche AI Agents überprüft Adobe Brand Visibility?**
 
 Adobe Brand Visibility prüft auf ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, PerplexityBot und Perplexity-User.
 
@@ -112,9 +112,9 @@ Adobe Brand Visibility prüft auf ClaudeBot, GPTBot, OAI-SearchBot, OAI-User, Pe
 
 Sie können jede markierte Anweisung überprüfen und die Blockierung absichtlich beibehalten. Abgelehnte Vorschläge werden über Audit-Durchgänge hinweg beibehalten und erst dann wieder angezeigt, wenn sich die `robots.txt`-Datei ändert und die Regel erneut auftritt.
 
-**Wie verfolgt Adobe Brand Visibility Änderungen an meiner robots.txt im Laufe der Zeit?**
+**Wie verfolgt Adobe Brand Visibility Änderungen an meiner robots.txt-Datei im Laufe der Zeit**?
 
-Adobe Brand Visibility verwendet Hashing, um Ihre `robots.txt` Inhalte über mehrere Ausführungen hinweg zu verfolgen. Wenn eine zuvor aufgelöste Blockierungsregel erneut auftritt, z. B. nach einer `robots.txt`-Aktualisierung, wird sie als neuer Vorschlag wieder angezeigt.
+Adobe Brand Visibility verwendet Hashing, um Ihre `robots.txt`-Inhalte über mehrere Durchgänge hinweg zu verfolgen. Wenn eine zuvor aufgelöste Blockierungsregel erneut auftritt, z. B. nach einer `robots.txt`-Aktualisierung, wird sie als neuer Vorschlag wieder angezeigt.
 
 **Wie werden die Top-Seiten bestimmt?**
 

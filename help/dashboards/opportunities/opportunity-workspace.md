@@ -1,40 +1,40 @@
 ---
 title: Arbeitsbereich „Möglichkeiten“
-description: Erfahren Sie, wie Sie mit Opportunity Workspace KI-Initiativen zur Sichtbarkeitsoptimierung planen, ausführen und verfolgen und Ergebnisse mit der Wirkungsmessungs-Engine messen können.
+description: Erfahren Sie, wie Sie mit dem Arbeitsbereich „Möglichkeiten“ Initiativen zur KI-Sichtbarkeitsoptimierung planen, ausführen und tracken und Ergebnisse mit der Engine zur Wirkungsmessung messen können.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '492'
-ht-degree: 2%
+ht-degree: 100%
 
 ---
 
 
 # Arbeitsbereich „Möglichkeiten“
 
-Opportunity Workspace ist der zentrale Ort für die Planung, Ausführung und Verfolgung von KI-Sichtbarkeitsoptimierungsinitiativen.
+Der Arbeitsbereich „Möglichkeiten“ ist der zentrale Ort für die Planung, Ausführung und das Tracking von Initiativen zur KI-Sichtbarkeitsoptimierung.
 
-Eine Optimierungsinitiative wird als &quot;**&quot; dargestellt** die verwandte Chancen um ein gemeinsames Optimierungsziel gruppiert. Strategien bieten einen einzigen Arbeitsbereich, um die Arbeit zu organisieren, Verantwortlichkeit zuzuweisen, den Fortschritt zu überwachen und Ergebnisse zu messen.
+Eine Optimierungsinitiative wird als **Strategie** dargestellt, die verwandte Möglichkeiten um ein gemeinsames Optimierungsziel gruppiert. Strategien stellen einen einzelnen Arbeitsbereich zur Verfügung, um die Arbeit zu organisieren, die Eigentümerschaft zuzuweisen, den Fortschritt zu überwachen und Ergebnisse zu messen.
 
-Opportunity Workspace unterstützt sowohl automatisierte als auch manuelle Optimierungs-Workflows und ermöglicht es Teams, Optimierungsbemühungen über Onsite- und Offsite-Opportunities hinweg zu verwalten.
+Der Arbeitsbereich „Möglichkeiten“ unterstützt sowohl automatisierte als auch manuelle Optimierungs-Workflows und ermöglicht es Teams, Optimierungsbemühungen über Onsite- und Offsite-Möglichkeiten hinweg zu verwalten.
 
-Verwenden Sie Opportunity Workspace für Folgendes:
+Verwenden Sie den Arbeitsbereich „Möglichkeiten“ für Folgendes:
 
-* Organisieren Sie zugehörige Optimierungsmöglichkeiten in Strategien.
-* Priorisieren und koordinieren Sie Optimierungsarbeiten.
-* Zuweisen von Verantwortung und Verfolgen des Implementierungsfortschritts.
-* Überwachen Sie den Status von Optimierungsinitiativen.
-* Messen Sie Optimierungsergebnisse mit der Impact Measurement-Engine für unterstützte Opportunity-Typen.
+* Organisieren zugehöriger Optimierungsmöglichkeiten in Strategien.
+* Priorisieren und Koordinieren von Optimierungsarbeit.
+* Zuweisen der Eigentümerschaft und Tracking des Implementierungsfortschritts.
+* Überwachen des Status von Optimierungsinitiativen.
+* Messen von Optimierungsergebnissen mit der Engine zur Wirkungsmessung für unterstützte Möglichkeitstypen.
 
 ## Strategien
 
 Eine Strategie stellt eine vollständige Optimierungsinitiative dar.
 
-Jede Strategie enthält die Informationen, die zum Planen, Ausführen und Überwachen einer Optimierung erforderlich sind, einschließlich:
+Jede Strategie enthält die Informationen, die zum Planen, Ausführen und Überwachen einer Optimierung erforderlich sind, darunter:
 
 * Details und Ziele der Strategie
-* Zugeordnete Opportunities
+* Zugeordnete Möglichkeiten
 * Ziel-URLs
-* Überwachte Eingabeaufforderungen
+* Überwachte Prompts
 * KI-Plattformen
 * Optimierungsziel
 * Aktueller Status
@@ -42,44 +42,44 @@ Jede Strategie enthält die Informationen, die zum Planen, Ausführen und Überw
 
 Strategien bieten einen zentralen Überblick über den Optimierungsfortschritt von der Planung bis zum Abschluss.
 
-## Verwenden von Opportunity Workspace
+## Verwenden des Arbeitsbereichs „Möglichkeiten“
 
-Opportunity Workspace unterstützt drei Optimierungs-Workflows.
+Der Arbeitsbereich „Möglichkeiten“ unterstützt drei Optimierungs-Workflows.
 
-### Automatisierte Optimierung mit Impact Measurement Engine
+### Automatisierte Optimierung mit Engine zur Wirkungsmessung
 
-Für unterstützte Opportunity-Typen wie **Recover Content-Sichtbarkeit (RCV)** bietet Opportunity Workspace einen vollständig automatisierten Optimierungs-Workflow.
+Für unterstützte Möglichkeitstypen wie **Content-Sichtbarkeit wiederherstellen** bietet der Arbeitsbereich „Möglichkeiten“ einen vollständig automatisierten Optimierungs-Workflow.
 
-Wenn Sie eine RCV-Opportunity auf der Seite **Opportunities** bereitstellen, erstellt Adobe Brand Visibility automatisch eine Strategie in Opportunity Workspace. Die Strategie umfasst das Optimierungsziel, die zugehörigen URLs, überwachte Eingabeaufforderungen, das Optimierungsziel und Baseline-Messungen.
+Wenn Sie eine Möglichkeit des Typs „Content-Sichtbarkeit wiederherstellen“ über die Seite **Möglichkeiten** bereitstellen, erkennt Adobe Brand Visibility automatisch eine Strategie im Arbeitsbereich „Möglichkeiten“. Die Strategie umfasst die Optimierungszielsetzung, die zugehörigen URLs, überwachte Prompts, das Optimierungsziel und Baseline-Messungen.
 
-Im Zuge der Optimierung aktualisiert Opportunity Workspace automatisch die Strategie und verfolgt jede Phase des Optimierungslebenszyklus:
+Im Zuge der Optimierung aktualisiert der Arbeitsbereich „Möglichkeiten“ automatisch die Strategie und trackt jede Phase des Optimierungslebenszyklus:
 
 * Baseline erfasst
 * Optimierung bereitgestellt
 * Messung der Auswirkungen
 * Experiment abgeschlossen
 
-Sobald ausreichende Daten nach der Bereitstellung erfasst wurden, misst die Impact Measurement-Engine die Optimierungsergebnisse und zeigt die wichtigsten Ergebnisse direkt innerhalb der Strategie auf, einschließlich Verbesserungen an Metriken wie Content-Sichtbarkeit und Zitationsrate. Einzelheiten [&#x200B; Funktionsweise dieser Messung finden Sie &#x200B;](/help/dashboards/opportunities/impact-measurement-engine.md) „Impact Measurement Engine.
+Sobald ausreichende Daten nach der Bereitstellung erfasst wurden, misst die Engine zur Wirkungsmessung die Optimierungsergebnisse und zeigt die wichtigsten Ergebnisse direkt innerhalb der Strategie auf, einschließlich Verbesserungen an Metriken wie Content-Sichtbarkeit und Zitierungsrate. Weitere Informationen zur Funktionsweise dieser Messung finden Sie unter [Engine zur Wirkungsmessung](/help/dashboards/opportunities/impact-measurement-engine.md).
 
 ### Manuelles Erstellen und Verwalten von Strategien
 
-Opportunity Workspace kann auch verwendet werden, um Optimierungsinitiativen zu organisieren, die nicht automatisch von Adobe Brand Visibility verwaltet werden.
+Der Arbeitsbereich „Möglichkeiten“ kann auch verwendet werden, um Optimierungsinitiativen zu organisieren, die nicht automatisch von Adobe Brand Visibility verwaltet werden.
 
-Erstellen Sie eine Strategie, definieren Sie ein Optimierungsziel, fügen Sie eine oder mehrere Opportunitys hinzu und verwenden Sie den Arbeitsbereich, um die Implementierung in Ihrem gesamten Team zu koordinieren.
+Erstellen Sie eine Strategie, definieren Sie ein Optimierungsziel, fügen Sie eine oder mehrere Möglichkeiten hinzu und verwenden Sie den Arbeitsbereich, um die Implementierung in Ihrem gesamten Team zu koordinieren.
 
-Dieser Workflow ermöglicht Folgendes:
+Dieser Workflow ermöglicht Ihnen Folgendes:
 
-* Gruppieren Sie verwandte Chancen in einer einzigen Initiative.
-* Weisen Sie den Team-Mitgliedern Arbeit zu.
-* Verfolgen des Implementierungsfortschritts.
+* Gruppieren verwandter Möglichkeiten in einer einzelnen Initiative.
+* Zuweisen von Arbeit zu Team-Mitgliedern.
+* Tracking des Implementierungsfortschritts.
 * Überwachen des Gesamtstatus einer Strategie.
 
-Während der Implementierungsfortschritt in Opportunity Workspace verfolgt werden kann, müssen die Optimierungsergebnisse manuell ausgewertet werden.
+Während der Implementierungsfortschritt in Arbeitsbereich „Möglichkeiten“ verfolgt werden kann, müssen die Optimierungsergebnisse manuell ausgewertet werden.
 
 ### Verwalten von Offsite-Optimierungsinitiativen
 
-Opportunity Workspace kann auch zur Koordinierung von Offsite-Optimierungsmaßnahmen verwendet werden, wie z **B.** und **Earned Content**-Opportunities.
+Der Arbeitsbereich „Möglichkeiten“ kann auch zur Koordinierung von Offsite-Optimierungsmaßnahmen verwendet werden, zum Beispiel Möglichkeiten des Typs **Markenaussage** und **Verdiente Inhalte**.
 
-Erstellen Sie eine Strategie für einen bestimmten Anspruch oder eine bestimmte Empfehlung und verwenden Sie Opportunity Workspace , um die Arbeit zu organisieren, Eigentümerschaft zuzuweisen und den Abschluss teamübergreifend zu überwachen.
+Erstellen Sie eine Strategie für einen bestimmten Anspruch oder eine bestimmte Empfehlung und verwenden Sie den Arbeitsbereich „Möglichkeiten“, um die Arbeit zu organisieren, die Eigentümerschaft zuzuweisen und den Abschluss Team-übergreifend zu überwachen.
 
-Da diese Optimierungen außerhalb Ihrer eigenen digitalen Eigenschaften stattfinden, misst Adobe Brand Visibility Optimierungsergebnisse nicht automatisch. Opportunity Workspace bietet einen zentralen Ort, um die Ausführung zu koordinieren und den Fortschritt manuell zu verfolgen.
+Da diese Optimierungen außerhalb Ihrer eigenen digitalen Eigenschaften stattfinden, misst Adobe Brand Visibility Optimierungsergebnisse nicht automatisch. Der Arbeitsbereich „Möglichkeiten“ bietet einen zentralen Ort, um die Ausführung zu koordinieren und den Fortschritt manuell zu tracken.

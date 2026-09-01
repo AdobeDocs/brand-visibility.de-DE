@@ -1,6 +1,6 @@
 ---
 title: Inhaltssichtbarkeit wiederherstellen
-description: Erfahren Sie, wie Adobe Brand Visibility Seiten identifiziert, auf denen kritische Inhalte von KI-Agenten ausgeblendet werden, und wie Sie diese Sichtbarkeit mithilfe der Edge-basierten Optimierung wiederherstellen können.
+description: Erfahren Sie, wie Adobe Brand Visibility Seiten identifiziert, auf denen kritische Inhalte vor AI Agents verborgen bleiben, und wie Sie mithilfe der Edge-basierten Optimierung die Sichtbarkeit wiederherstellen können.
 feature: Opportunities
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
@@ -18,9 +18,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 933
-ht-degree: 87%
+ht-degree: 100%
 
 ---
 
@@ -45,7 +45,7 @@ Diese Möglichkeit kann mithilfe von [Optimize at Edge](/help/dashboards/optimiz
 
 ## Funktionsweise
 
-Adobe Brand Visibility analysiert Ihre Seiten, indem es vergleicht, auf was KI-Agenten zugreifen können, und was tatsächlich auf der Seite vorhanden ist. Seiten, die einen hohen Agent-basierten Traffic erhalten, aber eine niedrige Content-Sichtbarkeit haben, werden in der Tabelle **URLs mit Vorschlägen** priorisiert nach Volumen des Agent-basierten Traffics angezeigt.
+Adobe Brand Visibility analysiert Ihre Seiten und vergleicht die Inhalte, auf die AI Agents zugreifen können, mit dem tatsächlichen Inhalt der Seite. Seiten, die einen hohen Agent-basierten Traffic erhalten, aber eine niedrige Content-Sichtbarkeit haben, werden in der Tabelle **URLs mit Vorschlägen** priorisiert nach Volumen des Agent-basierten Traffics angezeigt.
 
 Für jede betroffene URL bietet Adobe Brand Visibility Folgendes:
 
@@ -99,11 +99,11 @@ Nein. „Optimize at Edge“ zielt ausschließlich auf KI-Benutzer-Agents ab. Me
 
 **Muss ich mein CMS ändern oder Entwickelnde einbeziehen?**
 
-Nein. Die Optimierung wird auf CDN-Edge angewendet und erfordert keine Authoring-Änderungen, Code-Bereitstellungen oder Entwicklerbeteiligung. Nach dem Onboarding von Optimizer bei Edge können Sie Änderungen in Minutenschnelle direkt über die Adobe Brand Visibility-Benutzeroberfläche bereitstellen und zurücksetzen.
+Nein. Die Optimierung wird auf CDN-Edge angewendet und erfordert keine Authoring-Änderungen, Code-Bereitstellungen oder Entwicklerbeteiligung. Nach dem Onboarding von „Optimize at Edge“ können Sie Änderungen innerhalb von Minuten direkt über die Adobe Brand Visibility-Benutzeroberfläche bereitstellen und zurücksetzen.
 
 **Was passiert, wenn sich der Inhalt meiner Seite nach der Bereitstellung ändert?**
 
-Für die Wiederherstellungs-Content-Sichtbarkeit verwendet Adobe Brand Visibility TTL-Einstellungen mit geringem Cache, damit alle Inhaltsaktualisierungen auf Ihrer Site innerhalb von Minuten aktualisiert werden können. AI Agents wird stets die aktuellste Version Ihrer Inhalte zur Verfügung gestellt.
+Für die Wiederherstellung der Content-Sichtbarkeit verwendet Adobe Brand Visibility niedrige Cache-TTL-Einstellungen, sodass jede Inhaltsaktualisierung auf Ihrer Site innerhalb weniger Minuten eine Aktualisierung auslöst. AI Agents wird stets die aktuellste Version Ihrer Inhalte zur Verfügung gestellt.
 
 **Was sind die ersten Schritte mit „Optimize at Edge“?**
 

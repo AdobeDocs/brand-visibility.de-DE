@@ -1,6 +1,6 @@
 ---
-title: Anreicherung der Produktdetailseite
-description: Erfahren Sie, wie Adobe Brand Visibility Produktseiten identifiziert, auf denen Katalogdaten vor KI-Agenten verborgen sind, und wie Sie diese Sichtbarkeit mithilfe von Edge-basierter Optimierung und Produktkatalogeinblicken auf der Grundlage von Adobe Commerce wiederherstellen können.
+title: Anreichern von Produktdetailseiten
+description: Erfahren Sie, wie Adobe Brand Visibility Produktseiten identifiziert, bei denen Katalogdaten vor AI Agents verborgen sind, und wie Sie diese Sichtbarkeit mithilfe von Edge-basierter Optimierung und Produktkatalogerkenntnissen auf Basis von Adobe Commerce wiederherstellen können.
 feature: Opportunities
 autotag-review: '2026-07-15T17:50:18.330Z'
 TQID: 'https://experienceleague.adobe.com/UINqU57uqqbNJE3cV6zK56hxCcAmRrMMv-esNEfxqKI'
@@ -18,61 +18,61 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1216
-ht-degree: 7%
+ht-degree: 100%
 
 ---
 
 
 # Anreichern von Produktdetailseiten
 
-KI-Agenten können nur Produkte empfehlen, die sie vollständig verstehen. In den meisten Commerce-Storefronts sind Produktseiten für menschliche Käufer konzipiert. Diese Produkte basieren auf von JavaScript gerenderten Registerkarten, erweiterbaren Bedienfeldern, Shopping-Assistenten, interaktiven Modalen und Links zu oberflächennahen Produktvarianten, Spezifikationen und Funktionen. KI-Agenten analysieren die Tiefen der Produktdetailseite nicht. Das bedeutet, dass diese umfangreichen Produktdaten von den LLM-Crawler nicht gesehen werden, die die KI-gesteuerte Erkennung antreiben, selbst wenn sie für menschliche Besucher vollständig sichtbar sind.
+AI Agents können nur Produkte empfehlen, die sie vollständig verstehen. Auf den meisten Commerce-Storefronts sind Produktseiten für die menschliche Kundschaft gestaltet. Diese Produkte nutzen daher von JavaScript gerenderte Registerkarten, erweiterbare Bedienfelder, Einkaufsassistenten, interaktive Modalfenster und Links, um Produktvarianten, technische Daten und Funktionen anzuzeigen. AI Agents analysieren Produktdetailseiten nicht bis in die letzte Ebene. Dadurch bleiben diese wertvollen Produktdaten für die LLM-Crawler der KI-gestützten Produktsuche unsichtbar, selbst wenn sie für die menschliche Kundschaft vollständig sichtbar sind.
 
-Die Opportunity Produktdetailseiten anreichern identifiziert Produktseiten in Ihrem Adobe Commerce-Katalog, auf denen diese Sichtbarkeitslücke besteht. Basierend auf dem Adobe Commerce-Katalog vergleicht er, auf welche KI-Agenten in der Storefront zugreifen können, mit den vollständigen Produktdaten in Ihrem Katalog und zeigt alle Attribute, Varianten und die Tiefe Ihrer Produktmerkmale an, die in der Ansicht des KI-Agenten fehlen.
+Die Möglichkeit zum Anreichern von Produktdetailseiten identifiziert Produktseiten in Ihrem Adobe Commerce-Katalog, die diese Sichtbarkeitslücke aufweisen. Basierend auf dem Adobe Commerce-Katalog vergleicht sie die für AI Agents auf der Storefront zugänglichen Informationen mit den vollständigen Produktdaten in Ihrem Katalog. So werden alle Attribute, Varianten und tiefergehenden Produkteigenschaften angezeigt, die in der Ansicht des AI Agents fehlen.
 
-Sie zeigt die folgenden Schlüsselmetriken auf einen Blick:
+Auf einen Blick werden die folgenden Schlüsselmetriken angezeigt:
 
-- **Produktseiten** - Die Liste aller Produktdetailseiten, die mit einer Sichtbarkeitslücke bei Katalogdaten identifiziert wurden.
-- **Agentenverkehr** - Die Gesamtzahl der Besuche und Interaktionen auf einer Site, die von autonomen KI-Agenten (wie LLM-gestützten Assistenten oder Bots) initiiert und gesteuert werden, die im Namen von Benutzern handeln, um Inhalte zu entdecken, abzurufen oder mit ihnen zu interagieren.
+- **Produktseiten** – Die Liste aller Produktdetailseiten, bei denen eine Sichtbarkeitslücke für Katalogdaten identifiziert wurde.
+- **Agent-basierter Traffic** – Die Gesamtzahl der Besuche und Interaktionen auf einer Site, die von autonomen AI Agents (wie LLM-gestützten Assistenten oder Bots) im Auftrag der Kundschaft initiiert und gesteuert werden, um Inhalte zu entdecken, abzurufen oder mit ihnen zu interagieren.
 
 ![Dashboard „Produktdetailseiten anreichern“](/help/dashboards/opportunities/assets/enrich-product-detail-pages-overview.png)
 
-Diese Möglichkeit kann mithilfe von [Optimize at Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) optimiert werden. Optimierungen werden ausschließlich an KI-Agenten bereitgestellt, haben keine Auswirkungen auf Besucherinnen und Besucher (Bot-only-Bereitstellung), werden auf der CDN-Ebene ohne erforderliche CMS- oder Katalogänderungen angewendet und können innerhalb von Minuten ohne Entwicklerinteraktion wirksam werden. Dies macht sie zu einem schnellen Bereitstellungspfad mit geringem Risiko für große Produktkataloge.
+Diese Möglichkeit kann mithilfe von [Optimize at Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) optimiert werden. Die Optimierungen werden ausschließlich für AI Agents bereitgestellt und haben keinerlei Auswirkungen auf die menschliche Kundschaft (reine Bot-Bereitstellung). Sie werden auf CDN-Ebene angewendet, ohne dass Änderungen am CMS oder Katalog erforderlich sind, und können innerhalb von Minuten ohne Einbindung von Entwicklungs-Teams wirksam werden, was eine schnelle, risikoarme Bereitstellung für große Produktkataloge ermöglicht.
 
 ## Funktionsweise
 
-Der Adobe Commerce-Katalogagent liest Ihre gesamten Produktkatalogdaten, einschließlich Varianten, vertiefter Produktbeziehungen, Attributen, Facetten, Kategoriemetadaten und aller Produktmerkmale. Anschließend werden die Daten mit dem verglichen, auf was tatsächlich für KI-Agenten in der entsprechenden Storefront-PDP zugegriffen werden kann. Seiten, auf denen Katalogdaten aus KI-Crawler ausgeblendet sind, werden in der **URLs mit Vorschlägen** angezeigt, die nach dem agenten Traffic-Volumen priorisiert sind.
+Der Katalog-Agent für Adobe Commerce liest Ihre vollständigen Produktkatalogdaten aus, einschließlich Varianten, tiefergehender Produktbeziehungen, Attribute, Facetten, Kategoriemetadaten und aller Produkteigenschaften. Anschließend gleicht er diese Daten mit den Informationen ab, die für AI Agents auf der entsprechenden Storefront-PDP tatsächlich zugänglich sind. Seiten, bei denen Katalogdaten vor KI-Crawlern verborgen sind, werden in der Tabelle **URLs mit Vorschlägen** angezeigt, priorisiert nach dem Volumen des Agent-basierten Traﬃcs.
 
 Für jede betroffene Produktseite bietet Adobe Brand Visibility Folgendes:
 
-- **KI-Analysevorschau** - Eine vollständige Liste der Kataloginformationen, die in der KI-Agentenansicht fehlen und warum sie für die LLM-gesteuerte Produkterkennung wichtig sind, einschließlich einer Liste wiederherstellbarer Datenpunkte wie Produktvarianten, Größenoptionen, Materialspezifikationen und Kompatibilitätsdetails.
+- **Vorschau der KI-Analyse** – Eine vollständige Liste aller Kataloginformationen, die in der Ansicht des AI Agents fehlen, sowie die Begründung, warum diese für die LLM-gestützte Produktsuche wichtig sind, einschließlich einer Aufstellung wiederherstellbarer Datenpunkte wie Produktvarianten, Größenangaben, Materialspezifikationen, Kompatibilitätsdetails und mehr.
 
-Die Fehlerbehebung erfolgt mit [Optimieren bei Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge) - der Edge-basierten Bereitstellungsfunktion von Adobe, die eine vollständig vorgerenderte, KI-freundliche HTML-Momentaufnahme für LLM-Benutzeragenten auf CDN-Ebene bereitstellt. Dadurch werden alle zuvor ausgeblendeten Katalogdaten (einschließlich Produktvarianten, technischen Spezifikationen und Funktionsdetails) wiederhergestellt, ohne den Commerce-Katalog oder die für Menschen sichtbare Storefront-Benutzeroberfläche zu berühren.
+Die Korrektur erfolgt mit [Optimize at Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge), der Edge-basierten Bereitstellungsfunktion von Adobe, die eine vollständig vorgerenderte, KI-freundliche HTML-Momentaufnahme für LLM-Benutzer-Agents auf CDN-Ebene bereitstellt. Dadurch werden alle zuvor verborgenen Katalogdaten (einschließlich Produktvarianten, technischer Spezifikationen und Funktionsdetails) wiederhergestellt, ohne Eingriffe in Ihren Commerce-Katalog oder die für die menschliche Kundschaft sichtbare Storefront-Benutzeroberfläche.
 
-![URLs mit Vorschlagstabelle](/help/dashboards/opportunities/assets/enrich-product-detail-pages-suggestions.png)
+![Tabelle „URLs mit Vorschlägen“](/help/dashboards/opportunities/assets/enrich-product-detail-pages-suggestions.png)
 
 ## URLs mit Vorschlägen
 
-Die Tabelle **URLs mit**&quot; listet alle identifizierten Produktseiten auf, für die eine Optimierung vorteilhaft ist. Für jede Produkt-URL haben Sie folgende Möglichkeiten:
+Die Tabelle **URLs mit Vorschlägen** führt alle identifizierten Produktseiten auf, die von einer Optimierung profitieren. Für jede Produkt-URL haben Sie folgende Möglichkeiten:
 
-- **Vorschau** um die KI-Analyse anzuzeigen, einschließlich der fehlenden Kataloginformationen und der Gründe, warum sie für die KI-gesteuerte Auffindbarkeit wichtig sind
-- **Als behoben markieren** sobald die Optimierung bereitgestellt und validiert wurde
-- **Ignorieren** Vorschläge, die für Ihre Merchandising-Strategie nicht relevant sind
+- **Vorschau**, um die KI-Analyse anzuzeigen, einschließlich der fehlenden Kataloginformationen und warum diese für die KI-gestützte Auffindbarkeit wichtig sind
+- **Als korrigiert markieren**, sobald die Optimierung bereitgestellt und überprüft wurde
+- **Ignorieren** Sie Vorschläge, die für Ihre Merchandising-Strategie nicht relevant sind
 
-Die Vorschläge sind in drei Ansichten unterteilt: **Aktuelle Vorschläge**, **Korrigierte Vorschläge** und **Ignorierte Vorschläge**. Sobald ein Vorschlag bereitgestellt wurde, wechselt er zu Feste Vorschläge mit dem Status **Optimiert** und zu einer **Live anzeigen**-Aktion, um zu überprüfen, ob die Anreicherung für agenten Traffic live ist. Feste Vorschläge können jederzeit zurückgesetzt werden.
+Die Vorschläge sind in drei Ansichten unterteilt: **Aktuelle Vorschläge**, **Korrigierte Vorschläge** und **Ignorierte Vorschläge**. Sobald ein Vorschlag bereitgestellt wurde, wird er in den Bereich „Behobene Vorschläge“ verschoben – mit dem Status **Optimiert** und der Aktion **Live anzeigen**, um zu überprüfen, dass die Anreicherung für den Agent-basierten Traffic live ist. Korrigierte Vorschläge können jederzeit rückgängig gemacht werden.
 
 ## Bereitstellen der Optimierung
 
-Nachdem Sie die Vorschläge geprüft und die zu optimierenden Produktseiten ausgewählt haben, klicken Sie auf **Optimierungen bereitstellen**, um die Anreicherung am CDN-Edge zu veröffentlichen. In **Bestätigungsdialogfeld „Für Edge bereitstellen** werden die ausgewählten Produkt-URLs, der Optimierungstyp und die angewendete Anreicherung angezeigt. Nach der Bereitstellung wird in einem Bestätigungsbildschirm bestätigt, welche Produktseiten erfolgreich optimiert wurden.
+Nachdem Sie die Vorschläge überprüft und die zu optimierenden Produktseiten ausgewählt haben, klicken Sie auf **Optimierungen bereitstellen**, um die Anreicherung am CDN-Edge zu veröffentlichen. Ein Bestätigungsdialogfeld **In Edge bereitstellen** zeigt die ausgewählten Produkt-URLs, den Optimierungstyp und die angewendete Anreicherung an. Nach der Bereitstellung wird auf einem Bestätigungsbildschirm angezeigt, welche Produktseiten erfolgreich optimiert wurden.
 
-Die Optimierung wird ausschließlich KI-Benutzeragenten über die CDN-Edge-Ebene bereitgestellt. Besuchende sehen Ihr bestehendes Storefront-Erlebnis weiterhin genau wie zuvor, ohne dass sich Ihr PDP-Design, Ihre Seitenleistung oder Ihr Markenerlebnis ändern.
+Die Optimierung wird ausschließlich über die CDN-Edge-Ebene für KI-Benutzer-Agents bereitgestellt. Die menschliche Kundschaft sieht weiterhin exakt das gewohnte Storefront-Erlebnis, ohne Änderungen am PDP-Design, der Seitenleistung oder dem Markenerlebnis.
 
 >[!NOTE]
 >
->Für die Bereitstellung von Optimierungen ist es erforderlich, (1) Adobe Brand Visibility mit Adobe Commerce zu verbinden und (2) den Onboarding-Prozess „Optimieren bei Edge&quot; abzuschließen.
+>Das Bereitstellen von Optimierungen erfordert (1) das Verbinden von Adobe Brand Visibility mit Adobe Commerce und (2) das Abschließen des Onboarding-Prozesses für „Optimize at Edge“.
 
-Wenn Ihre Commerce-Instanz noch nicht mit Adobe Brand Visibility verbunden ist, werden Sie zur Verbindungseinrichtung weitergeleitet, bevor Anreicherungen angewendet werden können.
+Wenn Ihre Commerce-Instanz noch nicht mit Adobe Brand Visibility verbunden ist, werden Sie zur Einrichtung der Verbindung weitergeleitet, bevor Anreicherungen angewendet werden können.
 
 Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klicken auf **Optimierungen bereitstellen** zum Onboarding-Prozess. Ausführliche Informationen zur Funktionsweise von „Optimize at Edge“, zu den unterstützten CDN-Anbietern und zum Onboarding-Prozess finden Sie auf der Seite [Optimize at Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 
@@ -80,28 +80,28 @@ Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klic
 
 ## Ausprobieren in der Demo
 
-Sehen Sie sich die Opportunity Produktdetailseiten anreichern mithilfe der Demo-Umgebung von Frescopa in Aktion an.
+Probieren Sie die Möglichkeit „Produktdetailseiten anreichern“ in der Frescopa-Demoumgebung aus.
 
-[Sehen Sie sich die Demo „Anreichern von Produktdetailseiten“ im Frescopa an](https://play.bv.now/org/demo-org/opportunities/commerce-product-page-enrichment/4e8b0428-0893-4864-a00e-fc1d77fb3372?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
+[Sehen Sie sich die Demo „Produktdetailseiten anreichern“ in der Frescopa-Demo an](https://play.bv.now/org/demo-org/opportunities/commerce-product-page-enrichment/4e8b0428-0893-4864-a00e-fc1d77fb3372?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
 
 ## Häufig gestellte Fragen
 
-**Warum sind meine Produktkatalogdaten vor KI-Agenten verborgen?**
+**Warum sind meine Produktkatalogdaten für AI Agents nicht sichtbar?**
 
-Commerce-Storefronts sind für Käufer gedacht. Produkteigenschaften, Varianten, Größenoptionen, Materialdetails und andere technische Spezifikationen werden häufig durch JavaScript-gesteuerte Interaktionen wie Registerkarten, ausblendbare Bedienfelder, Popup-Modale, Links und Einkaufs-Assistenten angezeigt. KI-Agenten analysieren die Tiefen der Produktdetailseite nicht, sodass alle diese Daten für LLM-Crawler nicht sichtbar sind, selbst wenn sie vollständig in Ihrem Produktkatalog vorhanden sind. Das Ergebnis ist, dass KI-Agenten Produktempfehlungen basierend auf einem Bruchteil der tatsächlichen Produktinformationen bereitstellen.
+Commerce-Storefronts sind für die menschliche Kundschaft konzipiert. Produkteigenschaften, Varianten, Größenoptionen, Materialdetails und andere technische Spezifikationen werden häufig über JavaScript-gesteuerte Interaktionen wie Registerkarten, ausblendbare Bedienfelder, Popup-Modale, Links und Einkaufsassistenten dargestellt. AI Agents analysieren die Produktdetailseite nicht bis in die letzte Ebene, sodass all diese Daten für LLM-Crawler unsichtbar sind, selbst wenn sie in Ihrem Produktkatalog vollständig vorhanden sind. Das führt dazu, dass AI Agents Produktempfehlungen auf der Grundlage nur eines Bruchteils der tatsächlich verfügbaren Produktinformationen aussprechen.
 
-**Welche Arten von Produktdaten werden bei dieser Optimierung wiederhergestellt?**
+**Welche Arten von Produktdaten werden durch diese Optimierung wiederhergestellt?**
 
-Der Katalogagent ruft alle im Adobe Commerce-Katalog verfügbaren Produktinformationen ab, auf die derzeit nicht in der Storefront für KI-Agenten zugegriffen werden kann. Dazu gehören Produktmerkmale, Beziehungen, Varianten (Größen, Farben, Konfigurationen), technische Spezifikationen und Attribute, Kompatibilitätsdetails, Kategoriemetadaten und Facettenwerte.
+Der Katalog-Agent stellt alle in Ihrem Adobe Commerce-Katalog verfügbaren Produktinformationen wieder her, die auf der Storefront für AI Agents derzeit nicht zugänglich sind. Dazu gehören Produkteigenschaften, Produktbeziehungen, Varianten (Größen, Farben, Konfigurationen), technische Spezifikationen und Attribute, Kompatibilitätsdetails, Kategoriemetadaten und Facettenwerte.
 
-**Wird sich diese Optimierung auf meine menschlichen Besucher, SEO-Bots oder die Leistung meiner Storefront auswirken?**
+**Wirkt sich diese Optimierung auf die menschliche Kundschaft, SEO-Bots oder die Storefront-Leistung aus?**
 
-Nein. „Optimize at Edge“ zielt ausschließlich auf KI-Benutzer-Agents ab. Besuchende und SEO-Bots erhalten die ursprüngliche Produktseite genau wie zuvor, ohne Änderungen an ihrem Erlebnis, ihrer Seitenladeleistung oder ihrem Storefront-Design.
+Nein. „Optimize at Edge“ zielt ausschließlich auf KI-Benutzer-Agents ab. Die menschliche Kundschaft und SEO-Bots erhalten die ursprüngliche Produktseite exakt wie bisher, ohne Änderungen am Nutzungserlebnis, der Ladezeit der Seite oder dem Storefront-Design.
 
-**Muss ich meinen Commerce-Katalog, CMS, ändern oder Entwickler einbeziehen?**
+**Muss ich meinen Commerce-Katalog oder mein CMS anpassen oder Entwickelnde einbeziehen?**
 
-Nein. Die Optimierung wird auf der CDN-Edge-Ebene angewendet und erfordert keine Änderungen am Adobe Commerce-Katalog, keine Code-Bereitstellungen und keine Interaktion mit Entwicklern. Nach dem Onboarding von Optimizer bei Edge können Sie Anreicherungen direkt in der Adobe Brand Visibility-Benutzeroberfläche bereitstellen und in Minuten zurücksetzen.
+Nein. Die Optimierung wird auf CDN-Edge-Ebene angewendet und erfordert keine Änderungen an Ihrem Adobe Commerce-Katalog, keine Code-Bereitstellungen und keine Entwicklerbeteiligung. Nach dem Onboarding von „Optimize at Edge“ können Sie Anreicherungen innerhalb von Minuten direkt über die Adobe Brand Visibility-Oberfläche bereitstellen und zurücksetzen.
 
 **Was passiert, wenn sich meine Produktdaten nach der Bereitstellung ändern?**
 
-Für die Möglichkeit, Produktdetailseiten anzureichern, verwendet Adobe Brand Visibility TTL-Einstellungen mit niedrigem Cache, damit jede Produktaktualisierung in Ihrem Commerce-Katalog innerhalb von Minuten eine Aktualisierung Trigger hat. KI-Agenten erhalten immer die aktuellsten verfügbaren Produktdaten.
+Für die Möglichkeit „Produktdetailseiten anreichern“ verwendet Adobe Brand Visibility niedrige Cache-TTL-Einstellungen, sodass jede Produktaktualisierung in Ihrem Commerce-Katalog innerhalb von Minuten eine Aktualisierung auslöst. AI Agents erhalten somit immer die aktuellsten verfügbaren Produktdaten.

@@ -1,6 +1,6 @@
 ---
 title: Sentiment-Analyse von Zitierungen
-description: Erfahren Sie, wie Adobe Brand Visibility die am häufigsten zitierten URLs analysiert, um Empfehlungen zu präsentieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in den KI-Suchen verbessern.
+description: Erfahren Sie, wie Adobe Brand Visibility die am häufigsten zitierten URLs analysiert, um Empfehlungen zu generieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in KI-Suchergebnissen verbessern.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
@@ -16,9 +16,9 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1032
-ht-degree: 94%
+ht-degree: 100%
 
 ---
 
@@ -43,7 +43,7 @@ Es werden vier Schlüsselmetriken angezeigt:
 
 ## Funktionsweise
 
-Adobe Brand Visibility identifiziert die am häufigsten zitierten URLs, die in KI-generierten Antworten für Eingabeaufforderungen in Ihrem Markenpräsenz-Dashboard-Eingabeaufforderungssatz angezeigt werden. Diese Seiten werden hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der Konkurrenz am Markt verglichen, wiederkehrende Themen werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken auf den für KI-Systeme wichtigsten Seiten werden generiert.
+Adobe Brand Visibility identifiziert die am häufigsten zitierten URLs, die in KI-generierten Antworten auf Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ erwähnt werden. Diese Seiten werden hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der Konkurrenz am Markt verglichen, wiederkehrende Themen werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken auf den für KI-Systeme wichtigsten Seiten werden generiert.
 
 Wenn für die Prompts in Ihrem Prompt-Set keine zitierten URLs gefunden werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 

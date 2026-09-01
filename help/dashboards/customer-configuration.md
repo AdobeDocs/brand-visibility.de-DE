@@ -21,9 +21,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3966
-ht-degree: 50%
+ht-degree: 100%
 
 ---
 
@@ -32,15 +32,15 @@ ht-degree: 50%
 
 >[!WARNING]
 >
->Diese Seite wird nur für veraltete Referenzzwecke beibehalten. Die Konfiguration wurde in das Dashboard [Markenverwaltung](/help/dashboards/brands-management.md) verschoben.
+>Diese Seite wird nur zu Referenzzwecken für Vorgängerversionen beibehalten. Die Konfiguration wurde in das Dashboard [Markenverwaltung](/help/dashboards/brands-management.md) verschoben.
 
-Das Dashboard „Kundenkonfiguration“ ist ein leistungsstarkes Tool, das Erkenntnisse zur Sichtbarkeit Ihrer Marke in LLMs bietet. Durch das korrekte Einrichten von Kategorien, Themen und Prompts können Sie sicherstellen, dass Ihre Marke gut positioniert ist, um in LLM-generierten Antworten angezeigt zu werden. Durch diese Einrichtung wird sichergestellt, dass die Plattform die Erkenntnisse auf Ihren Unternehmenskontext zuschneidet, sodass Sichtbarkeit, Traffic und Möglichkeiten genau analysiert werden können.
+Das Dashboard „Kundenkonfiguration“ ist ein leistungsstarkes Tool, das Erkenntnisse zur Sichtbarkeit Ihrer Marke in LLMs bietet. Durch das korrekte Einrichten von Kategorien, Themen und Prompts können Sie sicherstellen, dass Ihre Marke gut positioniert ist, um in LLM-generierten Antworten angezeigt zu werden. Durch dieses Setup wird sichergestellt, dass die Plattform die Erkenntnisse auf Ihren Unternehmenskontext zuschneidet, sodass Sichtbarkeit, Traffic und Möglichkeiten genau analysiert werden können.
 
 Das Dashboard „Kundenkonfiguration“ (siehe unten) wird angewendet, wenn Ihre Organisation diese Navigation weiterhin verwendet.
 
 ![Dashboard „Kundenkonfiguration“](/help/dashboards/assets/customer-config.png)
 
-Um zu konfigurieren, wie Adobe Brand Visibility Ihre Markenpräsenz in verschiedenen Märkten und Wettbewerbslandschaften überwacht und analysiert, haben Sie Zugriff auf die folgenden Registerkarten:
+Um zu konfigurieren, wie Adobe Brand Visibility Ihre Markenpräsenz in verschiedenen Märkten und Wettbewerbslandschaften überwacht und analysiert, können Sie die folgenden Registerkarten verwenden:
 
 * [Prompts](#prompts-brand)
 * [Kategorien](#categories)
@@ -48,13 +48,13 @@ Um zu konfigurieren, wie Adobe Brand Visibility Ihre Markenpräsenz in verschied
 * [Markenaliasse](#brand-aliases)
 * [CDN-Konfiguration](#agentic-cdn)
 * [Google Search Console](#google-console)
-* [Eingabeaufforderungen basierend auf Zitatversuchen und Referral Traffic](#prompt-suggestions)
+* [Prompt-Vorschläge basierend auf Zitierungsversuchen und Referral Traffic](#prompt-suggestions)
 
 Wenn Sie die [markenorientierte Oberfläche](/help/overview/quick-start.md#brand-centric-experience) verwenden, navigieren Sie zu **Markenverwaltung**, um Marken, Markenaliasse und Konkurrenz einzurichten und zu konfigurieren, um anhand des Trackings mit diesen Vergleiche zu ziehen. Die **Markenverwaltung** wird auch verwendet, um Integrationen wie Google Search Console, Adobe Analytics und CDN-Protokollweiterleitung zu konfigurieren, die sich auf mit Marken verknüpfte URLs beziehen. Klicken Sie dazu auf die entsprechenden Registerkarten: GSC, CDN usw.
 
-![Markenverwaltung - App-Navigation (Markenzentriertes Erlebnis)](/help/assets/brand-centric-experience/llmo-app-shell.png)
+![Markenverwaltung – App-Navigation (markenorientierte Oberfläche](/help/assets/brand-centric-experience/llmo-app-shell.png))
 
-![Markenverwaltung - Konfigurationsübersicht (Markenzentriertes Erlebnis)](/help/assets/brand-centric-experience/brands-management-configuration.png)
+![Markenverwaltung – Konfigurationsüberblick (markenorientierte Oberfläche](/help/assets/brand-centric-experience/brands-management-configuration.png))
 
 >[!IMPORTANT]
 >
@@ -144,11 +144,11 @@ Wenn Sie **Sonstige** auswählen, müssen Sie sich an llmo-now@adobe.com wenden,
 
 ## Google Search Console {#google-console}
 
-Mit Adobe Brand Visibility können Sie Ihr Google Search Console-Konto integrieren, um echte Suchabfragen direkt in die Benutzeroberfläche zu bringen. Indem Sie echte Google Search Console-Abfragen ermöglichen, können Sie Prompt-Sets erstellen, die auf tatsächlichem Suchverhalten und zielgerichteten Erkennungsmustern basieren. Auf diese Weise können Sie Prompts basierend auf bewährten Anforderungen priorisieren und die LLM-Optimierungsmaßnahmen an der aktuellen Suchmethode der Benutzenden ausrichten. Darüber hinaus behalten Sie die volle Kontrolle, da Abfragen nie automatisch hinzugefügt werden und explizit ausgewählt werden müssen, bevor Sie zu aktiven Prompts werden.
+Mit Adobe Brand Visibility können Sie Ihr Google Search Console-Konto integrieren, um echte Suchabfragen direkt in der Benutzeroberfläche zu ermöglichen. Indem Sie echte Google Search Console-Abfragen ermöglichen, können Sie Prompt-Sets erstellen, die auf tatsächlichem Suchverhalten und zielgerichteten Erkennungsmustern basieren. Auf diese Weise können Sie Prompts basierend auf bewährten Anforderungen priorisieren und die LLM-Optimierungsmaßnahmen an der aktuellen Suchmethode der Benutzenden ausrichten. Darüber hinaus behalten Sie die volle Kontrolle, da Abfragen nie automatisch hinzugefügt werden und explizit ausgewählt werden müssen, bevor Sie zu aktiven Prompts werden.
 
 ### Funktionsweise {#how-it-works}
 
-An die Integration zwischen Adobe Brand Visibility und Google Search Console sollte vor allem Folgendes erinnert werden: Anstatt manuell zu erraten, welche Kunden möglicherweise einen KI-Assistenten fragen, schauen wir uns an, wonach sie **bereits suchen** und wandeln diese echten Abfragen in natürliche, dialogorientierte Eingabeaufforderungen um. Dieser Prozess der Umstellung von Suchabfragen auf KI-Prompts wird im folgenden Diagramm veranschaulicht.
+Der wichtigste zu berücksichtigende Aspekt bei der Integration von Adobe Brand Visibility mit Google Search Console ist folgender: Anstatt manuell zu erraten, welche Kundinnen und Kunden möglicherweise einen KI-Assistenten fragen, sehen wir uns an, wonach sie **bereits suchen** und wandeln diese echten Abfragen in natürliche, dialogorientierte Prompts um. Dieser Prozess der Umstellung von Suchabfragen auf KI-Prompts wird im folgenden Diagramm veranschaulicht.
 
 ![Prozessfluss](/help/dashboards/assets/diagram-flow.png)
 
@@ -189,11 +189,11 @@ Vor der Bereitstellung durchläuft jeder Prompt mehrere automatisierte Qualität
 * Sprachliche Qualität: Künstlich klingende Formulierungen werden korrigiert, damit Prompts natürlich klingen.
 * Konsistenzprüfungen: Daten werden validiert, Füllwörter werden entfernt und kurze Textlänge wird sichergestellt.
 
-Darüber hinaus wird jede Eingabeaufforderung mit der zugehörigen Kategorie, dem Thema, dem Absichtstyp und der gebrandeten/nicht gebrandeten Klassifizierung versehen, damit Adobe Brand Visibility mit der Überwachung beginnen kann.
+Darüber hinaus wird jeder Prompt mit der zugehörigen Kategorie, dem Thema, dem Absichtstyp und der Klassifizierung mit/ohne Branding getaggt, damit Adobe Brand Visibility mit dem Monitoring beginnen kann.
 
 #### Prompt-Anatomie {#prompt-anatomy}
 
-Nach Abschluss des obigen Prozesses hat jede an Adobe Brand Visibility gesendete Eingabeaufforderung die folgenden Attribute:
+Nach Abschluss des obigen Prozesses weist jeder an Adobe Brand Visibility gesendete Prompt die folgenden Attribute auf:
 
 | Feld | Beschreibung |
 |---------|----------|
@@ -206,19 +206,19 @@ Nach Abschluss des obigen Prozesses hat jede an Adobe Brand Visibility gesendete
 
 ### Informationen zur Verwendung {#how-to-use}
 
-Gehen Sie wie folgt vor, um die Abfragen der Google-Suchkonsole in Adobe Brand Visibility zu integrieren und zu verwenden.
+Gehen Sie wie folgt vor, um die Google Search Console-Abfragen in Adobe Brand Visibility zu integrieren und zu verwenden.
 
 #### Verbinden mit Google Search Console {#connect-console}
 
 Bevor Sie diese Funktion verwenden können, müssen Sie Ihr Google Search Console-Konto mit LLM Optimizer integrieren.
 
-1. Öffnen Sie **Markenverwaltung** und klicken Sie auf die **GSC**-Kennzeichnung der Marke, die Sie verbinden möchten.
+1. Öffnen Sie die **Markenverwaltung** und klicken Sie auf das **GSC**-Label der Marke, die Sie verbinden möchten.
 
    ![Markenverwaltung mit dem GSC-Label auf einer Markenkarte](/help/dashboards/assets/brands-management-gsc-label.png)
 
    Dadurch wird die Google Search Console-Integration auf der Registerkarte **Google Search Console** geöffnet.
 
-   ![Registerkarte &quot;Google Search Console“ in Brands Management](/help/dashboards/assets/google-console.png)
+   ![Registerkarte „Google Search Console“ in der „Markenverwaltung“](/help/dashboards/assets/google-console.png)
 
 1. Klicken Sie auf **Konto verbinden**.
 1. Melden Sie sich mit einem Google-Konto an, das Zugriff auf die gewünschte Search Console-Eigenschaft hat.
@@ -263,7 +263,7 @@ Wir möchten Prompt-Sets bereitstellen, die die Qualitätsziele erfüllen, die w
 
 F: Wie schnell nach Herstellen der Verbindung mit Google Search Console werden von Google Search Console bezogene Prompts angezeigt?
 
-Prompts sind in der Regel **innerhalb weniger Stunden** nach Herstellen der Verbindung mit Google Search Console verfügbar. Die Pipeline ruft automatisch Ihre Suchdaten ab, verarbeitet sie durch die Generierungs- und Qualitätssicherungsschritte und liefert die endgültige Eingabeaufforderung an Adobe Brand Visibility.
+Prompts sind in der Regel **innerhalb weniger Stunden** nach Herstellen der Verbindung mit Google Search Console verfügbar. Die Pipeline ruft automatisch Ihre Suchdaten ab, führt die Generierungs- und Qualitätssicherungsschritte für sie durch und stellt Adobe Brand Visibility das endgültige Prompt-Set bereit.
 
 F: Wer kann eine Verbindung zu Google Search Console herstellen?
 
@@ -277,121 +277,121 @@ F: Wie schnell nach Hinzufügen von Prompts aus Google Search Console zu meiner 
 
 Markenpräsenzdaten für neu hinzugefügte Prompts werden bei der nächsten geplanten Datenaktualisierung angezeigt, die normalerweise zu Beginn jeder Woche ausgeführt wird. Je nachdem, wann Sie die Prompts hinzufügen, werden Ihnen innerhalb weniger Tage Ergebnisse angezeigt.
 
-## Eingabeaufforderungen basierend auf Zitatversuchen und Referral Traffic {#prompt-suggestions}
+## Prompt-Vorschläge basierend auf Zitierungsversuchen und Referral Traffic {#prompt-suggestions}
 
-Anstatt zu erraten, welche Eingabeaufforderungen wichtig sind **beginnen Sie** mit dem, auf was KI-Agenten und -Benutzer bereits auf Ihrer Site zugreifen oder auf was sie verwiesen werden.
+Anstatt zu raten, welche Prompts wichtig sind, gehen **Prompt-Vorschläge** von dem aus, was AI Agents und Benutzende auf Ihrer Site bereits aufrufen oder worüber sie dorthin gelangen.
 
-Adobe Brand Visibility analysiert Ihre CDN-Daten, um festzustellen, auf welche Seiten KI-Agenten bereits konsistent zugreifen (Zitierversuche) und Benutzer darauf verweisen (LLM-Referral Traffic). Danach werden automatisch Eingabeaufforderungsvorschläge basierend auf Lücken in der aktuellen Eingabeaufforderungsabdeckung generiert. Anstatt zu erraten, welche URLs priorisiert werden sollten und welche Aufforderungen zur Erstellung angezeigt werden, beginnt der Workflow mit echten Traffic-Signalen: Seiten, die Agenten bereits erreichen, und dann die Art der Benutzeraufforderungen definieren, die diese Seiten beantworten sollten.
+Adobe Brand Visibility analysiert Ihre CDN-Daten, um zu ermitteln, auf welche Seiten AI Agents bereits konsistent zugreifen (Zitierungsversuche) und an welche sie Benutzende weiterleiten (LLM Referral Traffic). Anschließend werden automatisch Prompt-Vorschläge generiert, die auf Lücken in Ihrer aktuellen Prompt-Abdeckung basieren. Anstatt zu raten, welche URLs priorisiert und welche Prompts erstellt werden sollten, geht der Workflow von echten Traffic-Signalen aus: Seiten, auf die Agents bereits zugreifen, definieren hierbei, welche Art von Benutzer-Prompts diese Seiten beantworten sollten.
 
-Wenn eine Seite bereits konsistent von KI-Agenten aufgerufen wird, lautet die Frage nicht, wie Agenten über die Seite informiert werden, sondern welche Fragen der Seiteninhalt beantworten könnte. Ohne Eingabeaufforderungen, die für diese Seiten konfiguriert sind, haben Sie keine Einsicht in die Darstellung Ihrer Marke in KI-Antworten zu Themen, die am wichtigsten sind. Eingabeaufforderungsvorschläge von Agent Traffic schließen diese Lücke, damit Sie das Markensichtbarkeit für die Seiten verfolgen und verbessern können, auf denen Agenten bereits am aktivsten sind.
+Wenn AI Agents bereits regelmäßig auf eine Seite zugreifen, geht es nicht mehr darum, wie man die Agents auf die Seite aufmerksam macht, sondern welche Fragen der Seiteninhalt beantworten könnte. Ohne konfigurierte Prompts für diese Seiten haben Sie keine Sichtbarkeit darüber, wie Ihre Marke in KI-Antworten zu Ihren wichtigsten Themen präsentiert wird. Prompt-Vorschläge auf Basis von Agent-basiertem Traffic schließen diese Lücke, sodass Sie die Markensichtbarkeit für die Seiten nachverfolgen und verbessern können, auf denen Agents bereits am aktivsten sind.
 
 >[!NOTE]
 >
-> Im [markenorientierten Erlebnis](/help/overview/quick-start.md#brand-centric-experience) werden im Abschnitt **Eingabeaufforderungsverwaltung** Eingabeaufforderungsvorschläge angezeigt.
+> Auf der [markenorientierten Oberfläche](/help/overview/quick-start.md#brand-centric-experience) werden Prompt-Vorschläge im Abschnitt **Prompt-Verwaltung** angezeigt.
 
 ### Funktionsweise {#prompt-suggestions-how-it-works}
 
-Der Workflow Vorschläge auffordern wird in vier Schritten ausgeführt, wodurch CDN-Traffic-Signale in konfigurationsbereite Eingabeaufforderungsvorschläge umgewandelt werden. Jeder Schritt baut auf dem vorherigen auf: von Seiten aus, auf denen die KI-Agentenaktivität bereits erwiesen ist, um zu verstehen, worum es bei diesen Seiten geht, zu überprüfen, was bereits abgedeckt ist, und um Eingabeaufforderungen zu generieren, die spezifisch, fundiert und zur Veröffentlichung bereit sind.
+Der Workflow für Prompt-Vorschläge umfasst vier Schritte und wandelt CDN-Traffic-Signale in konfigurierbare Prompt-Vorschläge um. Jeder Schritt baut auf dem vorherigen auf: Ausgehend von Seiten, auf denen die Aktivität von AI Agents bereits nachgewiesen ist, wird erfasst, worum es auf diesen Seiten geht, was davon bereits abgedeckt ist und welche spezifischen, fundierten und veröffentlichungsbereiten Prompts generiert werden können.
 
-![Eingabeaufforderungen aus dem Agenten-Traffic-Workflow](/help/dashboards/assets/prompt-suggestions-workflow.png)
+![Workflow für Prompt-Vorschläge aus Agent-basiertem Traffic](/help/dashboards/assets/prompt-suggestions-workflow.png)
 
-#### Schritt 1: Identifizieren von Seiten mit hohem Signalaufkommen im Agent-Traffic {#prompt-suggestions-step-1}
+#### Schritt 1: Identifizieren von hochrelevanten Seiten aus Agent-basiertem Traffic {#prompt-suggestions-step-1}
 
-Die Pipeline beginnt damit, Seiten auf Ihrer Site zu identifizieren, mit denen KI-Systeme bereits aktiv interagieren, und zwar mithilfe von zwei Signalen aus Ihren CDN-Daten: Wie häufig greifen KI-Systeme auf Ihre Seiten als Quelle zu, während sie echte Benutzerfragen beantworten, und ob diese Seiten bereits reale Benutzer von KI-generierten Antworten auf Ihre Site bringen.
+Die Pipeline beginnt mit der Identifizierung von Seiten auf Ihrer Site, mit denen KI-Systeme bereits aktiv interagieren, und zwar mithilfe von zwei Signalen aus Ihren CDN-Daten: wie häufig KI-Systeme bei der Beantwortung echter Benutzerfragen auf Ihre Seiten als Quelle zugreifen und ob diese Seiten bereits echte Benutzende über KI-generierte Antworten auf Ihre Site leiten.
 
-* **Zitierungsversuche** - Wie KI-Systeme beim Beantworten von Benutzerfragen auf eine Seite als potenzielle Quelle zugegriffen haben. Die Pipeline sucht nach Seiten, die Woche für Woche eine konsistente Aktivität des Zitatversuchs zeigen, was ein ganzheitlicheres Bild des Interesses als einen einzigen Zeitpunkt liefert.
-* **LLM Referral Traffic** - Instanzen, in denen ein Benutzer von einer KI-generierten Antwort angeklickt hat, um zur URL zu gelangen. Die Pipeline konzentriert sich auf die neuesten Verweisdaten und priorisiert Seiten mit dem höchsten Volumen an KI-gesteuerten Besuchen, um sicherzustellen, dass Vorschläge auf aktuellen und bewährten KI-Empfehlungsmustern basieren.
+* **Zitierungsversuche** – Wie KI-Systeme beim Beantworten von Benutzerfragen auf eine Seite als potenzielle Quelle zugegriffen haben. Die Pipeline sucht nach Seiten, die Woche für Woche eine konsistente Aktivität bei den Zitierungsversuchen aufweisen. Dies vermittelt ein ganzheitlicheres Bild des Interesses als ein einzelner Zeitpunkt.
+* **LLM Referral Traffic** – Instanzen, in denen Benutzende durch Klicken auf eine KI-generierte Antwort zur URL gelangen. Die Pipeline konzentriert sich auf die aktuellsten Referral-Daten und priorisiert Seiten mit dem höchsten Volumen an KI-gesteuerten Besuchen. Dies stellt sicher, dass die Vorschläge auf aktuellen und fundierten KI-Empfehlungsmustern basieren.
 
 | Signal | Bedeutung |
 |--------|---------------|
-| Nur Zitatversuche | Agenten greifen durchgängig als potenzielle Quelle auf diese Seite zu |
-| Nur LLM-Referral Traffic | Agenten senden Benutzer aktiv zu dieser Seite |
-| Beide | Agenten greifen darauf zu und Benutzer klicken durch - das Ziel mit der höchsten Konfidenz |
+| Nur Zitierungsversuche | Agents greifen regelmäßig auf diese Seite als potenzielle Quelle zu |
+| Nur LLM Referral Traffic | Agents leiten Benutzende aktiv auf diese Seite weiter |
+| Beide | Agents greifen darauf zu und Benutzende klicken weiter – das Ziel mit der höchsten Konfidenz |
 
-Eine Seite kann sich durch ein Signal oder beide qualifizieren. Seiten mit beiden Signalen stellen die Ziele mit der höchsten Konfidenz für die sofortige Generierung dar.
+Eine Seite kann sich über eines der beiden Signale oder über beide qualifizieren. Seiten, die beide Signale aufweisen, stellen die Ziele mit der höchsten Konfidenz für die Prompt-Generierung dar.
 
-#### Schritt 2: Analysieren des Seiteninhalts und des Seiteninhalts {#prompt-suggestions-step-2}
+#### Schritt 2: Analysieren des Seiteninhalts und der Absicht {#prompt-suggestions-step-2}
 
-Für jede qualifizierte Seite liest die Pipeline den Seiteninhalt und:
+Für jede qualifizierte Seite erfasst die Pipeline den Seiteninhalt und:
 
-* **Fasst** in einer knappen, faktengestützten Beschreibung zusammen, die die Grundlage für alles wird, was folgt.
-* **Klassifiziert** den Seitentyp, egal ob es sich um ein Produkt, eine Ressource, einen Support oder einen Hub handelt.
-* Identifiziert den **primären Journey-Intent** - die Art von Frage, die die Seite am besten beantworten kann, z. B. informativ, anweisend, vergleichend oder transaktionale Fragen.
+* **Fasst** ihn in einer prägnanten, faktenbasierten Beschreibung zusammen, die als Grundlage für alle folgenden Schritte dient.
+* **Klassifiziert** den Seitentyp: Produkt, Ressource, Support oder Hub.
+* Identifiziert die **primäre Absicht der Journey** – also die Art von Frage, die die Seite am besten beantworten kann, z. B. informativ, anleitend, vergleichend oder transaktional.
 
-Die beiden Klassifizierungen arbeiten zusammen. Beispielsweise sind Eingabeaufforderungen, die von einer Support-Seite wie einem Einrichtungshandbuch oder Tutorial generiert werden, wahrscheinlich eher für eine vorhandene Benutzerrolle relevant als für eine neue Zielgruppe.
+Die beiden Klassifizierungen arbeiten zusammen. Beispielsweise sind Prompts, die aus einer Support-Seite wie einem Einrichtungshandbuch oder einem Tutorial generiert werden, für aktuelle Benutzende relevanter als für eine neue Zielgruppe.
 
-#### Schritt 3: Überprüfen der bestehenden Eingabeaufforderungsabdeckung {#prompt-suggestions-step-3}
+#### Schritt 3: Überprüfen der bestehenden Prompt-Abdeckung {#prompt-suggestions-step-3}
 
-Bevor Sie neue Elemente generieren, prüft die Pipeline, ob jede qualifizierte Seite bereits von Eingabeaufforderungen abgedeckt ist, die in Ihrem Adobe Brand Visibility-Konto konfiguriert sind. Sie wird in zwei Durchgängen ausgeführt:
+Vor der Neugenerierung prüft die Pipeline in zwei Durchgängen, ob jede qualifizierte Seite bereits durch Prompts abgedeckt ist, die in Ihrem Adobe Brand Visibility-Konto konfiguriert sind:
 
-1. Ein semantischer Ähnlichkeitstest, der schnell mögliche Eingabeaufforderungen aus Ihrer vorhandenen Eingabeaufforderungsbibliothek identifiziert, die möglicherweise mit der Seite in Verbindung stehen.
-2. Eine LLM-gestützte Überprüfung, die bewertet, wie gut jede Eingabeaufforderung mit dem Seiteninhalt übereinstimmt - nicht nur, ob es sich um einen thematischen Zusammenhang handelt, sondern auch, ob er abdeckt, worum es auf der Seite geht.
+1. Eine semantische Ähnlichkeitssuche, die schnell mögliche relevante Prompts aus Ihrer bestehenden Prompt-Bibliothek identifiziert, die einen Bezug zur Seite aufweisen.
+2. Eine LLM-gestützte Überprüfung, die bewertet, wie gut jeder mögliche relevante Prompt mit dem Seiteninhalt übereinstimmt – nicht nur, ob er thematisch verwandt ist, sondern ob er die wesentlichen Inhalte der Seite abdeckt.
 
-Eine Seite gilt als abgedeckt, wenn mindestens eine vorhandene Eingabeaufforderung diesen Schwellenwert erreicht. Seiten ohne angemessene Übereinstimmung werden als Lücken identifiziert und mit Schritt 4 fortgefahren.
+Eine Seite gilt als abgedeckt, wenn mindestens ein vorhandener Prompt diesen Schwellenwert erreicht. Seiten ohne ausreichende Übereinstimmung werden als Lücken identifiziert und gehen zu Schritt 4 über.
 
-#### Schritt 4: Generieren, Qualitätsprüfung und Sortierung der Eingabeaufforderungen nach URL {#prompt-suggestions-step-4}
+#### Schritt 4: Generierung, Qualitätsprüfung und URL-basiertes Ranking von Prompts {#prompt-suggestions-step-4}
 
-![Schnelle Generierung und Qualitätsprüfung](/help/dashboards/assets/prompt-suggestions-generation.png)
+![Generierung und Qualitätskontrolle von Prompts](/help/dashboards/assets/prompt-suggestions-generation.png)
 
-Für jede Lückenseite generiert die Pipeline natürliche Eingabeaufforderungen, die darauf basieren, worum es bei dem Seiteninhalt geht. Es beginnt mit der Identifizierung relevanter Personen - jemand, der realistischerweise Fragen stellen würde, die auf dieser Seite beantwortet werden, und der ein realistisches Szenario um diese Rolle herum aufbaut, bevor er Eingabeaufforderungen für Kandidaten generiert.
+Für jede als Lücke identifizierte Seite erstellt die Pipeline natürlich klingende Prompts, die auf den Inhalten der jeweiligen Seite basieren. Der Prozess beginnt mit der Identifizierung relevanter Personen – also Personen, die realistischerweise Fragen stellen würden, die diese Seite beantwortet. Auf dieser Basis wird ein realistisches Szenario rund um diese Person erstellt, bevor mögliche relevante Prompts generiert werden.
 
-Jede Eingabeaufforderung durchläuft eine automatisierte Qualitätsüberprüfung in drei Dimensionen:
+Jeder Prompt durchläuft eine automatisierte Qualitätsprüfung über drei Dimensionen hinweg:
 
-* Ob sie **spezifisch** für diese Seite ist und nicht eine generische Frage, die für jede Seite in der Kategorie gelten könnte.
-* Ob sie **im** Inhalt der Seite begründet ist.
-* Ob es nach etwas klingt, **ein „echter Benutzer** in ein KI-Tool wie ChatGPT eingeben würde.
+* Ob er **spezifisch** für diese Seite ist und keine generische Frage darstellt, die auf jede beliebige Seite in der Kategorie zutreffen könnte.
+* Ob er auf den tatsächlichen Seiteninhalten **basiert**.
+* Ob er so klingt, wie ihn eine **echte Person** in ein KI-Tool wie ChatGPT eingeben würde.
 
-Eingabeaufforderungen, die diese Überprüfung nicht bestehen, werden mit spezifischem Feedback neu geschrieben und erneut überprüft. Wenn sie immer noch nicht bestehen, werden sie verworfen.
+Prompts, die diese Überprüfung nicht bestehen, werden anhand von spezifischem Feedback überarbeitet und erneut geprüft. Bestehen sie die Prüfung auch dann nicht, werden sie verworfen.
 
-Der letzte Schritt ist eine Diversitätsprüfung, bei der Eingabeaufforderungen für URLs, die einander zu ähnlich sind, aus der endgültigen Liste entfernt werden. Jede Eingabeaufforderung ist mit Ihrem vorkonfigurierten Thema und Ihrer vorkonfigurierten Kategorie versehen und enthält ein Feld zur Begründung, in dem erläutert wird, warum die Quell-URL aufgrund ihres Zitatversuchs und der Referral Traffic-Signale als Ziel ausgewählt wurde. Eingabeaufforderungen wird ebenfalls eine Prioritätsreihenfolge zugewiesen, sodass Sie wissen, bei welchen Vorschlägen Sie zuerst handeln müssen. Eine höhere Priorität bedeutet ein stärkeres kombiniertes KI-Signal von der Quell-URL. Eingabeaufforderungen können dann auf der Registerkarte **Eingabeaufforderungen** im Dashboard für die Kundenkonfiguration überprüft werden.
+Der letzte Schritt ist eine Diversitätsprüfung: Prompts über verschiedene URLs hinweg, die einander zu ähnlich sind, werden aus der endgültigen Liste entfernt. Jeder Prompt wird mit Ihren vorkonfigurierten Tags für Thema und Kategorie versehen und enthält ein Begründungsfeld, in dem erläutert wird, warum die Quell-URL auf Basis ihrer Zitierungsversuche und Referral-Traffic-Signale ausgewählt wurde. Den Prompts wird zudem eine Prioritätsrangfolge zugewiesen, damit Sie wissen, welche Vorschläge Sie zuerst umsetzen sollten. Eine höhere Priorität steht dabei für ein stärkeres kombiniertes KI-Signal der Quell-URL. Die Prompts können danach auf der Registerkarte **Prompt-Vorschläge** im Dashboard „Kundenkonfiguration“ überprüft werden.
 
 ### Informationen zur Verwendung {#prompt-suggestions-how-to-use}
 
-1. Öffnen Sie das Dashboard **Kundenkonfiguration** und navigieren Sie zur Registerkarte **Vorschläge auffordern**.
-1. Verwenden Sie den **Source**-Filter, um **Zitierungsversuch** auszuwählen, um Vorschläge anzuzeigen, die aus Agentendatenverkehr generiert wurden.
-1. Überprüfen Sie die Spalten **Argumentation** und **Priorität**, um jeden Vorschlag auszuwerten.
-1. Wählen Sie die Eingabeaufforderungen aus, die Sie hinzufügen möchten, und klicken Sie auf **Auswahl hinzufügen**, um sie zu Ihren konfigurierten Eingabeaufforderungen hinzuzufügen.
+1. Öffnen Sie das Dashboard **Kundenkonfiguration** und navigieren Sie zur Registerkarte **Prompt-Vorschläge**.
+1. Verwenden Sie den Filter **Quelle** und wählen Sie **Zitierungsversuch** aus, um Vorschläge anzuzeigen, die aus Agent-basiertem Traffic generiert wurden.
+1. Überprüfen Sie die Spalten **Begründung** und **Priorität**, um jeden Vorschlag zu bewerten.
+1. Wählen Sie die Prompts aus, die Sie hinzufügen möchten, und klicken Sie auf **Auswahl hinzufügen**, um sie zu Ihren konfigurierten Prompts hinzuzufügen.
 
-![Registerkarte „Vorschläge auffordern“ mit dem Quellfilter für Zitationsversuche](/help/dashboards/assets/prompt-suggestions-citation-attempt.png)
+![Registerkarte „Prompt-Vorschläge“ mit Quellfilter „Zitierungsversuch“](/help/dashboards/assets/prompt-suggestions-citation-attempt.png)
 
-![Ausgewählte Eingabeaufforderungsvorschläge hinzufügen](/help/dashboards/assets/prompt-suggestions-add-selection.png)
+![Hinzufügen ausgewählter Prompt-Vorschläge](/help/dashboards/assets/prompt-suggestions-add-selection.png)
 
 ### Häufig gestellte Fragen {#prompt-suggestions-faq}
 
-F.: Benötigt mein Unternehmen eine zusätzliche Konfiguration, um diese Funktion verwenden zu können?
+F: Benötigt unsere Organisation eine zusätzliche Konfiguration, um diese Funktion zu verwenden?
 
-Diese Funktion beruht auf CDN-Protokolldaten. Wenn Sie „CDN[Protokollweiterleitung“ bereits aktiviert &#x200B;](#cdn-configuration), ist keine zusätzliche Einrichtung erforderlich. Ohne CDN-Protokolle sind keine Daten zu Zitierversuchen oder Referral Traffic für die Analyse verfügbar.
+Diese Funktion basiert auf CDN-Protokolldaten. Wenn Sie die [CDN-Protokollweiterleitung](#cdn-configuration) bereits aktiviert haben, ist keine zusätzliche Einrichtung erforderlich. Ohne CDN-Protokolle stehen keine Daten zu Zitierungsversuchen oder Referral Traffic für die Analyse zur Verfügung.
 
-F: Warum wird in den Vorschlägen keine bestimmte URL angezeigt?
+F: Warum wird eine spezifische URL nicht in den Vorschlägen angezeigt?
 
-Es gibt einige gemeinsame Gründe. Die Seite weist möglicherweise noch keine konsistente KI-Abrufaktivität oder aussagekräftiges Referral Traffic auf. Ohne eines dieser Signale gelangt sie nicht in die Pipeline. Möglicherweise wird sie bereits von einer vorhandenen konfigurierten Eingabeaufforderung abgedeckt, da die Pipeline nur Vorschläge für echte Lücken generiert. Oder der Seitentyp ist möglicherweise nicht für die Eingabeaufforderungsgenerierung geeignet.
+Dafür gibt es einige häufige Gründe. Die Seite weist möglicherweise noch keine konsistente KI-Abrufaktivität oder keinen signifikanten Referral Traffic auf – ohne eines dieser Signale gelangt sie nicht in die Pipeline. Möglicherweise wird sie bereits durch einen vorhandenen konfigurierten Prompt abgedeckt, da die Pipeline nur Vorschläge für tatsächliche Lücken generiert. Möglicherweise ist der Seitentyp nicht für die Prompt-Generierung qualifiziert.
 
 F: Können sich die Vorschläge im Laufe der Zeit ändern?
 
-Ja. Die Pipeline wird regelmäßig ausgeführt, sobald neue CDN-Daten verfügbar werden. Im Zuge der Weiterentwicklung des Benutzer- und Agentenverhaltens (welche Seiten aufgerufen werden, wie oft und welche Referral Traffic verursachen) spiegeln die Vorschläge diese Änderungen wider. Seiten, die zuvor noch kein hohes Signal hatten, können sich in zukünftigen Läufen qualifizieren und bestehende Lücken, die behoben wurden, werden keine neuen Vorschläge mehr erzeugen.
+Ja. Die Pipeline wird regelmäßig ausgeführt, sobald neue CDN-Daten verfügbar sind. Da sich das Benutzungs- und Agent-Verhalten weiterentwickelt (welche Seiten aufgerufen werden, wie häufig dies geschieht und welche davon Referral Traffic generieren), spiegeln die Vorschläge diese Veränderungen wider. Seiten, die zuvor nicht besonders relevant waren, können sich in künftigen Durchläufen qualifizieren, und bereits behobene Lücken erzeugen keine neuen Vorschläge mehr.
 
-F: Warum sehe ich URLs, die ich nicht in den Vorschlägen erwartet hätte?
+F: Warum tauchen in den Vorschlägen unerwartete URLs auf?
 
-Die angezeigten URLs basieren ausschließlich auf beobachtetem agentischem Verhalten - Seiten, auf die KI-Systeme konsistent zugegriffen haben oder auf die Benutzer verwiesen wurden, unabhängig davon, wie prominent sie in Ihrer Inhaltsstrategie angezeigt werden. In einigen Fällen kann es sich um Seiten handeln, die Sie nie für wichtig gehalten haben, die aber wiederholt von KI erreicht wurden. Wenn eine URL in den Vorschlägen angezeigt wird, liegt dies daran, dass sie von den Daten unterstützt wird. Es steht Ihnen immer frei, Vorschläge zu ignorieren, die nicht zu Ihrer Strategie passen, aber die Daten hinter jedem Vorschlag basieren auf echter KI-Aktivität.
+Die angezeigten URLs basieren ausschließlich auf beobachtetem Agent-basiertem Verhalten – also auf Seiten, auf die KI-Systeme kontinuierlich zugegriffen oder an die sie Personen weitergeleitet haben, unabhängig von der Relevanz dieser Seiten in Ihrer Inhaltsstrategie. In einigen Fällen handelt es sich dabei möglicherweise um Seiten, die Sie nie für wichtig gehalten haben, auf die die KI jedoch wiederholt zugegriffen hat. Wenn eine URL in den Vorschlägen angezeigt wird, liegt das daran, dass die Daten dies belegen. Sie können Vorschläge, die nicht zu Ihrer Strategie passen, jederzeit ignorieren – die Daten hinter jedem Vorschlag basieren jedoch auf tatsächlicher KI-Aktivität.
 
-F: Was bedeutet das Feld der Argumentation?
+F: Was bedeutet das Feld „Begründung“?
 
-Jede Eingabeaufforderung enthält eine Erklärung, warum die Quell-URL als Vorschlag aufgeführt wurde. Bei Seiten, die sich durch Zitatversuche qualifizieren, wird gezeigt, wie die Seite basierend auf wöchentlichen Versuchen unter allen Seiten rangiert, auf die zugegriffen wird. Für Seiten, die sich durch Referral Traffic qualifizieren, wird dasselbe für Verweisseitenansichten angezeigt. Seiten mit beiden Signalen zeigen beides an. Auf diese Weise können Sie die Priorität verstehen und auswählen, welche Vorschläge zuerst veröffentlicht werden sollen.
+Jeder Prompt enthält eine Erklärung, warum die zugrunde liegende Quell-URL als Vorschlag aufgeführt wurde. Bei Seiten, die sich über Zitierungsversuche qualifizieren, wird angezeigt, welchen Rang die Seite unter allen aufgerufenen Seiten basierend auf den wöchentlichen Versuchen einnimmt. Bei Seiten, die sich über Referral Traffic qualifizieren, wird dasselbe für die Referral-Seitenaufrufe angezeigt. Bei Seiten mit beiden Signalen werden auch beide angezeigt. Dies hilft Ihnen, Prioritäten zu verstehen und auszuwählen, welche Vorschläge Sie zuerst veröffentlichen möchten.
 
-Für eine Seite mit beiden Signalen könnte die Begründung wie folgt aussehen: *Generiert für [Seiten-URL] — rangiert unter den besten 3 % nach dem Median der wöchentlichen Zitatversuche und unter den besten 1 % nach LLM-Referral Traffic.*
+Für eine Seite mit beiden Signalen könnte die Begründung wie folgt aussehen: *Generiert für [Seiten-URL] – gehört zu den besten 3 % nach dem Median der wöchentlichen Zitierungsversuche und zu den besten 1 % nach LLM Referral Traffic.*
 
 F: Wie wird die Priorität bestimmt?
 
-Die Priorität basiert auf einem kombinierten Score aus zwei Signalen: Wie eine Seite nach Zitierungsversuchen und wie sie nach LLM-Verweisseitenansichten unter allen Seiten rangiert. Beide werden als Perzentile ausgedrückt und addiert, sodass Seiten, die bei beiden Signalen stark punkten, auf natürliche Weise an die Spitze aufsteigen. Eine Seite, auf die KI konsistent zugreift und zu der Benutzer aktiv sendet, rangiert immer höher als eine Seite mit nur einem Signal.
+Die Priorität basiert auf einem kombinierten Wert aus zwei Signalen: dem Rang einer Seite unter allen Seiten nach Zitierungsversuchen und ihrem Rang unter allen Seiten nach LLM-Referral-Seitenaufrufen. Beide werden als Perzentile ausgedrückt und addiert, sodass Seiten, die bei beiden Signalen gut abschneiden, automatisch nach oben rücken. Wenn die KI kontinuierlich auf eine Seite zugreift und auch aktiv Personen auf sie leitet, rangiert diese Seite immer höher als eine Seite mit nur einem Signal.
 
-F.: Wie entscheidet die Pipeline anhand von Zitatversuchen, welche Seiten qualifiziert sind?
+F: Wie entscheidet die Pipeline, welche Seiten sich basierend auf Zitierungsversuchen qualifizieren?
 
-Die Pipeline sucht nach Seiten, die im Laufe der Zeit eine konsistente KI-Abrufaktivität aufweisen. Um qualifiziert zu sein, muss eine Seite zwei Bedingungen erfüllen: Sie muss in mindestens der Hälfte der Wochen eine aussagekräftige Aktivität in den verfügbaren Daten aufweisen, und ihre mediane Anzahl an agenten Treffern während dieser aktiven Wochen muss auf allen Seiten unter den besten 25 % rangieren. Beide Bedingungen müssen zutreffen - die Häufigkeit allein ist nicht ausreichend und das Treffervolumen allein ist ebenfalls nicht ausreichend.
+Die Pipeline sucht nach Seiten, die über einen längeren Zeitraum hinweg eine kontinuierliche KI-Abrufaktivität aufweisen. Für die Qualifizierung muss eine Seite zwei Bedingungen erfüllen: Sie muss in mindestens der Hälfte der Wochen im verfügbaren Zeitraum eine nennenswerte Aktivität aufweisen, und der Median ihrer Agent-basierten Treffer in diesen aktiven Wochen muss unter den besten 25 % aller Seiten liegen. Beide Bedingungen müssen erfüllt sein – die Häufigkeit allein reicht nicht aus und auch das Treffervolumen allein genügt nicht.
 
-F.: Wie entscheidet die Pipeline, welche Seiten basierend auf Referral Traffic qualifiziert sind?
+F: Wie entscheidet die Pipeline, welche Seiten sich basierend auf Referral Traffic qualifizieren?
 
-Eine Seite qualifiziert sich, wenn sie in den letzten drei Monaten unter den besten 10 % aller Seiten nach Gesamtzahl der LLM-Empfehlungsbesuche erscheint. Dadurch wird sichergestellt, dass Vorschläge auf Seiten basieren, die bereits echte, messbare Clickthroughs aus KI-Antworten generieren, die auf aktuellem Verhalten basieren.
+Eine Seite qualifiziert sich, wenn sie gemessen an den gesamten LLM-Referral-Besuchen der letzten drei Monate unter den besten 10 % aller Seiten liegt. Dadurch wird sichergestellt, dass nur Seiten vorgeschlagen werden, die basierend auf dem jüngsten Verhalten bereits echte, messbare Klickraten aus KI-Antworten generieren.
 
-F.: Sind Vorschläge in anderen Sprachen als Englisch verfügbar?
+F: Sind Prompt-Vorschläge auch in anderen Sprachen als Englisch verfügbar?
 
-Noch nicht. Die Pipeline generiert derzeit nur Eingabeaufforderungen in englischer Sprache. In einer zukünftigen Version wird Unterstützung für mehrere Sprachen hinzugefügt.
+Noch nicht. Die Pipeline generiert Prompts derzeit nur auf Englisch. Die Unterstützung für mehrere Sprachen wird in einer zukünftigen Version hinzugefügt.

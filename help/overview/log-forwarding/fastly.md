@@ -1,6 +1,6 @@
 ---
 title: Protokollweiterleitung – Fastly
-description: Erfahren Sie, wie Sie CDN-Protokolle zur Erfassung von agenten Traffic-Daten in Adobe Brand Visibility von Fastly an den S3-Bucket von Adobe weiterleiten.
+description: Erfahren Sie, wie Sie CDN-Protokolle von Fastly an den S3-Bucket von Adobe für die Erfassung von Daten zu Agent-basiertem Traffic in Adobe Brand Visibility weiterleiten können.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T17:51:11.580Z'
 TQID: 'https://experienceleague.adobe.com/HPUxzfbvA4DtdNmjgTMvVVv-WqtjPcAUeZmg8JdvL-s'
@@ -19,24 +19,24 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 390
-ht-degree: 72%
+ht-degree: 100%
 
 ---
 
 
 # Protokollweiterleitung: Fastly {#log-forwarding-fastly}
 
-Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von Fastly an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Adobe Brand Visibility CDN-Konfigurationsseite, um sich bei Adobe Brand Visibility einzuarbeiten. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte aus, um die Protokollweiterleitung in der Fastly-Web-Konsole zu konfigurieren.
+Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von Fastly an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Seite „CDN-Konfiguration“ von Adobe Brand Visibility für das Onboarding bei Adobe Brand Visibility. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte aus, um die Protokollweiterleitung in der Fastly-Web-Konsole zu konfigurieren.
 
-## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
+## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
 
 Auf der Adobe Brand Visibility-Seite [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Gehen Sie zu **Markenverwaltung**.
+1. Navigieren Sie zu **Markenverwaltung**.
 
-1. Klicken Sie auf die **CDN**-Bezeichnung.
+1. Klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -63,8 +63,8 @@ So erstellen Sie einen S3-Endpunkt im **Fastly Control Panel**:
 | **Platzierung** | Standard |
 | **Protokollformat** | Verwenden Sie die Protokollformatzeichenfolge im Abschnitt **Protokollformatzeichenfolge** unten. |
 | **Zeitstempelformat** | `%Y-%m-%dT%H:%M:%S.000` |
-| **Bucket-Name** | Kopieren Sie den **Behälternamen** aus der Adobe Brand Visibility-Konfigurationsseite. ![Bucket-Name](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
-| **Domain** | Kopieren Sie **Domain-**) von der Seite Adobe Brand Visibility-Konfiguration . ![Domain-Name](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
+| **Bucket-Name** | Kopieren Sie den **Bucket-Namen** von der Adobe Brand Visibility-Konfigurationsseite. ![Bucket-Name](/help/overview/assets/log-forwarding/fastly/fastly-bucket-name.png) |
+| **Domain** | Kopieren Sie den **Domain-Namen** von der Adobe Brand Visibility-Konfigurationseite. ![Domain-Name](/help/overview/assets/log-forwarding/fastly/fastly-domain-name.png) |
 | **Zugriffsmethode** | **Benutzeranmeldedaten** |
 | **Benutzeranmeldedaten** | Kopieren Sie den **Zugriffsschlüssel** und den **Geheimschlüssel** von der Adobe Brand Visibility-Konfigurationsseite. ![Zugriffsschlüssel](/help/overview/assets/log-forwarding/common/access-keys.png) |
 | **Zeitraum** | `300` |

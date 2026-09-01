@@ -16,16 +16,16 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 696
-ht-degree: 97%
+ht-degree: 100%
 
 ---
 
 
 # URL-Überwachung
 
-Mit der URL-Überwachung können Sie die Leistung bestimmter Seiten Ihrer Domain bei der KI-Suche analysieren. Sie kombiniert Sichtbarkeit, Agent-basierten Traffic und Referenzdaten auf URL-Ebene, um Ihnen einen granularen Überblick darüber zu geben, welche URLs zitiert werden und wie oft sie in Antworten enthalten sind. Navigieren Sie zu **URL-Inspektor** und wählen Sie die Site aus, für die Sie die Einblicke anzeigen möchten.
+Mit der URL-Überwachung können Sie die Leistung bestimmter Seiten Ihrer Domain bei der KI-Suche analysieren. Sie kombiniert Sichtbarkeit, Agent-basierten Traffic und Referenzdaten auf URL-Ebene, um Ihnen einen granularen Überblick darüber zu geben, welche URLs zitiert werden und wie oft sie in Antworten enthalten sind. Navigieren Sie zu **URL-Überwachung** und wählen Sie die Site aus, für die Sie die Erkenntnisse anzeigen möchten.
 
 ![URL-Überwachung](/help/dashboards/assets/url-insp.png)
 

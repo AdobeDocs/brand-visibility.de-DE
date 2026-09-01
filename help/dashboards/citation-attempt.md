@@ -1,67 +1,67 @@
 ---
 title: Zitierungsversuch
-description: Erfahren Sie, wie Vorschläge für Zitierversuche Ihnen dabei helfen, Lücken in der Eingabeaufforderungsbibliothek zu identifizieren, indem Sie Eingabeaufforderungen für Seiten empfehlen, die KI-Systeme bereits zitieren.
+description: Erfahren Sie, wie Vorschläge für Zitierungsversuche Ihnen dabei helfen, Lücken in der Prompt-Bibliothek zu identifizieren, indem Sie Prompts für Seiten empfehlen, die KI-Systeme bereits zitieren.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '433'
-ht-degree: 2%
+ht-degree: 100%
 
 ---
 
 
 # Zitierungsversuch
 
-Vorschläge für Zitationsversuche helfen Ihnen, Lücken in Ihrer Eingabeaufforderungsbibliothek zu identifizieren, indem Sie Aufforderungen für Seiten empfehlen, auf die KI-Systeme bereits als potenzielle Zitationsquellen zugreifen.
+Vorschläge für Zitierungsversuche helfen Ihnen, Lücken in Ihrer Prompt-Bibliothek zu identifizieren, indem Sie Prompts für Seiten empfehlen, auf die KI-Systeme bereits als potenzielle Zitierungsquellen zugreifen.
 
-Anstatt manuell zu entscheiden, welche Eingabeaufforderungen verfolgt werden sollen, analysiert Adobe Brand Visibility die Aktivität des Zitierversuchs über das Dashboard für den Agentenverkehr, um Seiten zu identifizieren, die bereits für KI-Systeme relevant sind. Anschließend werden Eingabeaufforderungsvorschläge generiert, die auf dem Inhalt dieser Seiten basieren. So können Sie Ihre Eingabeaufforderungsabdeckung dort erweitern, wo es am wichtigsten ist.
+Anstatt manuell zu entscheiden, welche Prompts verfolgt werden sollen, analysiert Adobe Brand Visibility die Aktivität des Zitierungsversuchs über das Dashboard „Agent-basierter Traffic“, um Seiten zu identifizieren, die bereits für KI-Systeme relevant sind. Anschließend werden Prompt-Vorschläge generiert, die auf dem Inhalt dieser Seiten basieren. So können Sie Ihre Prompt-Abdeckung dort erweitern, wo es am wichtigsten ist.
 
-## Funktionsweise von Vorschlägen für Zitierversuche {#how-it-works}
+## Funktionsweise von Vorschlägen für Zitierungsversuche {#how-it-works}
 
-Adobe Brand Visibility generiert mithilfe eines vierstufigen Workflows Vorschläge für Zitierversuche.
+Adobe Brand Visibility generiert mithilfe eines vierstufigen Workflows Vorschläge für Zitierungsversuche.
 
-### Identifizieren von Seiten mit hohem Signal {#identify-high-signal-pages}
+### Ermitteln von Seiten mit hohen Signalwerten {#identify-high-signal-pages}
 
-Adobe Brand Visibility analysiert die Aktivität des Zitierversuchs, um Seiten zu identifizieren, auf die KI-Systeme beim Generieren von Antworten durchgängig als potenzielle Quellen zugreifen.
+Adobe Brand Visibility analysiert die Aktivität des Zitierungsversuchs, um Seiten zu identifizieren, auf die KI-Systeme beim Generieren von Antworten durchgängig als potenzielle Quellen zugreifen.
 
-Anstatt sich die Aktivität von einem einzigen Zeitpunkt aus anzusehen, konzentriert sich die Analyse auf Seiten, die im Laufe der Zeit eine konsistente Zitataktivität zeigen, sodass sichergestellt ist, dass Vorschläge auf einer aussagekräftigen KI-Interaktion basieren.
+Anstatt die Aktivität von einem einzigen Zeitpunkt aus zu betrachten, konzentriert sich die Analyse auf Seiten, die im Laufe der Zeit eine konsistente Zitierungsaktivität zeigen, sodass sichergestellt ist, dass Vorschläge auf einer aussagekräftigen KI-Interaktion basieren.
 
 ### Analysieren des Seiteninhalts {#analyze-page-content}
 
 Für jede qualifizierte Seite analysiert Adobe Brand Visibility den Seiteninhalt, um Folgendes zu verstehen:
 
 * Worum es auf der Seite geht.
-* Der Typ des Inhalts, z. B. ein Produkt, eine Ressource, ein Support oder eine Hub-Seite.
-* Die Absicht des primären Benutzers, auf die die Seite antworten soll.
+* Den Typ des Inhalts, z. B. ein Produkt, eine Ressource, ein Support oder eine Hub-Seite.
+* Die primäre Absicht der Benutzenden, auf die die Seite eingehen soll.
 
-Diese Informationen helfen dabei, Eingabeaufforderungen zu generieren, die den Zweck und Inhalt der Seite genau widerspiegeln.
+Diese Informationen helfen dabei, Prompts zu generieren, die den Zweck und den Inhalt der Seite genau widerspiegeln.
 
-### Überprüfen der bestehenden Eingabeaufforderungsabdeckung {#check-existing-coverage}
+### Überprüfen der bestehenden Prompt-Abdeckung {#check-existing-coverage}
 
-Bevor Sie neue Vorschläge generieren, vergleicht Adobe Brand Visibility jede Seite mit Ihrer bestehenden Eingabeaufforderungsbibliothek.
+Bevor Sie neue Vorschläge generieren, vergleicht Adobe Brand Visibility jede Seite mit Ihrer bestehenden Prompt-Bibliothek.
 
-Wenn die Seite bereits durch eine oder mehrere konfigurierte Eingabeaufforderungen angemessen dargestellt wird, werden keine neuen Vorschläge generiert. Seiten, die nicht ausreichend abgedeckt sind, werden als Abdeckungslücken identifiziert und können für neue sofortige Vorschläge infrage kommen.
+Wenn die Seite bereits durch eine oder mehrere konfigurierte Prompts angemessen dargestellt wird, werden keine neuen Vorschläge generiert. Seiten, die nicht ausreichend abgedeckt sind, werden als Abdeckungslücken identifiziert und können für neue Prompt-Vorschläge infrage kommen.
 
-### Eingabeaufforderungsvorschläge generieren {#generate-prompt-suggestions}
+### Generieren von Prompt-Vorschlägen {#generate-prompt-suggestions}
 
-Für jede Abdeckungslücke generiert Adobe Brand Visibility Eingabeaufforderungen, die auf dem Inhalt der Seite und der vorgesehenen Zielgruppe basieren.
+Für jede Abdeckungslücke generiert Adobe Brand Visibility Prompts, die auf dem Inhalt der Seite und der vorgesehenen Zielgruppe basieren.
 
-Die generierten Eingabeaufforderungen sind:
+Für die generierten Prompts gilt Folgendes:
 
-* Im Seiteninhalt geerdet
-* Auf Qualität und Relevanz geprüft.
-* Kontrollkästchen aktiviert, um doppelte oder zu ähnliche Eingabeaufforderungen zu entfernen.
-* Mit der entsprechenden Kategorie und dem entsprechenden Thema oder der entsprechenden Unterkategorie versehen.
-* Zusammen mit einer Erläuterung, warum die Eingabeaufforderung empfohlen wurde.
+* Ihnen liegt der Inhalt der Seite zugrunde.
+* Sie wurden auf Qualität und Relevanz geprüft.
+* Sie wurden überprüft, um doppelte oder zu ähnliche Prompts zu entfernen.
+* Sie sind mit der entsprechenden Kategorie und dem Thema oder der Unterkategorie getaggt.
+* Sie werden von einer Erläuterung begleitet, in der beschrieben ist, warum der Prompt empfohlen wurde.
 
-## Vorschläge für Zitierversuche überprüfen {#review-suggestions}
+## Überprüfen von Vorschlägen für Zitierungsversuche {#review-suggestions}
 
-Navigieren Sie zu **Eingabeaufforderungsverwaltung** > **Eingabeaufforderungsstrategie** und wählen Sie den Filter **Zitierungsversuch** aus.
+Navigieren Sie zu **Prompt-Verwaltung** > **Prompt-Strategie** und wählen Sie den Filter **Zitierungsversuch** aus.
 
-Die Vorschläge sind nach Abdeckungslücke gruppiert und umfassen:
+Die Vorschläge sind nach Abdeckungslücke gruppiert und umfassen Folgendes:
 
 * Eine Zusammenfassung, die erklärt, warum die Empfehlung generiert wurde.
 * Die Ziel-URL.
-* Eine oder mehrere empfohlene Eingabeaufforderungen.
+* Einen oder mehrere vorgeschlagene Prompts.
 * Unterstützende Metadaten, einschließlich:
   * Kategorie
   * Thema
@@ -70,6 +70,6 @@ Die Vorschläge sind nach Abdeckungslücke gruppiert und umfassen:
   * Markenhinweis
   * Begründung
 
-Die Überlegung hilft zu erklären, warum Adobe Brand Visibility die Ziel-URL für die Erzeugung einer Eingabeaufforderung ausgewählt hat.
+Die Überlegung hilft bei der Erklärung, warum Adobe Brand Visibility die Ziel-URL für die Prompt-Generierung ausgewählt hat.
 
-![Warteschlange der Aufforderungsstrategie gefiltert nach Zitierungsversuch, mit einer Abdeckungslückenkarte mit Zielgruppen-URL und Argumentationsspalte](/help/dashboards/assets/citation-attempt-suggestions.png)
+![Warteschlange der Prompt-Strategie gefiltert nach Zitierungsversuch, mit einer Abdeckungslückenkarte mit Zielgruppen-URL und Begründungsspalte](/help/dashboards/assets/citation-attempt-suggestions.png)

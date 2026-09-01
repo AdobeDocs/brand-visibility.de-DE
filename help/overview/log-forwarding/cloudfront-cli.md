@@ -21,28 +21,28 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 381
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
 # Protokollweiterleitung: CloudFront (AWS-CLI) {#log-forwarding-cloudfront-cli}
 
-Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von CloudFront an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Adobe Brand Visibility CDN-Konfigurationsseite, um sich bei Adobe Brand Visibility einzuarbeiten. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte mit der [AWS-Befehlszeilenschnittstelle](https://aws.amazon.com/cli/) in [Schritt 2](#step-2-cli) aus.
+Auf dieser Seite wird erläutert, wie Sie CDN-Protokolle zur Erfassung von Daten zu Agent-basiertem Traffic von CloudFront an den S3-Bucket von Adobe weiterleiten. Sie verwenden die Seite „CDN-Konfiguration“ von Adobe Brand Visibility für das Onboarding bei Adobe Brand Visibility. Nachdem der Onboarding-Prozess abgeschlossen ist, führen Sie die auf dieser Seite aufgeführten Schritte mit der [AWS-Befehlszeilenschnittstelle](https://aws.amazon.com/cli/) in [Schritt 2](#step-2-cli) aus.
 
 >[!NOTE]
 >
 > In diesem Handbuch wird die Konfiguration der Protokollweiterleitung über die [AWS-Befehlszeilenschnittstelle](https://aws.amazon.com/cli/) erläutert. Weitere Informationen zur Konfiguration der Protokollweiterleitung mithilfe der **CloudFront-Benutzeroberfläche** finden Sie unter [Protokollweiterleitung: CloudFront](/help/overview/log-forwarding/cloudfront.md).
 
-## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
+## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
 
 Auf der Adobe Brand Visibility-Seite [https://abv.adobe.com/](https://abv.adobe.com/):
 
-1. Gehen Sie zu **Markenverwaltung**.
+1. Navigieren Sie zu **Markenverwaltung**.
 
-1. Klicken Sie auf die **CDN**-Bezeichnung.
+1. Klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -156,4 +156,4 @@ aws logs create-delivery \
   --record-fields 'date' 'time' 'x-edge-location' 'cs-method' 'cs(Host)' 'cs-uri-stem' 'sc-status' 'cs(Referer)' 'cs(User-Agent)' 'time-to-first-byte' 'sc-content-type' 'x-host-header'
 ```
 
-&lt;!—Richten Sie `--record-fields` und `--s3-delivery-configuration` an der Feldliste und dem Pfadsuffix aus, die auf Ihrer Adobe Brand Visibility CDN-Konfigurationsseite angezeigt werden, wenn sich die Dokumentation oder die Produktwerte ändern.—>
+&lt;!--Richten Sie `--record-fields` und `--s3-delivery-configuration` an der Feldliste und dem Pfadsuffix aus, die auf der Seite „CDN-Konfiguration“ in Adobe Brand Visibility angezeigt werden, wenn sich die Dokumentation oder die Produktwerte ändern.-->

@@ -1,6 +1,6 @@
 ---
 title: Wikipedia-Analyse
-description: Erfahren Sie, wie Adobe Brand Visibility die Wikipedia-Präsenz Ihres Unternehmens analysiert und Empfehlungen zur Verbesserung des Markensichtbarkeit in die KI-Suchen liefert.
+description: Erfahren Sie, wie Adobe Brand Visibility die Wikipedia-Präsenz Ihres Unternehmens analysiert und Empfehlungen zur Verbesserung der Markensichtbarkeit in KI-Suchergebnissen liefert.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:40.599Z'
 TQID: 'https://experienceleague.adobe.com/6hIopMgj9ZrnFAV3XqzS1XIotYtBZc4GTKlcLbl8uiU'
@@ -16,9 +16,9 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 984
-ht-degree: 88%
+ht-degree: 100%
 
 ---
 
@@ -41,7 +41,7 @@ Der Artikel wird hinsichtlich fünf Dimensionen analysiert:
 
 ## Funktionsweise
 
-Adobe Brand Visibility kratzt die Wikipedia-Seite Ihres Unternehmens und vergleicht sie mit einer Reihe von Branchenkonkurrenten, die automatisch anhand Ihrer Geschäftskategorie identifiziert werden. Für jede Dimension wird Ihre Lücke relativ zum Branchendurchschnitt berechnet und es werden konkrete, priorisierte Empfehlungen mit unterstützenden Datenquellen generiert.
+Adobe Brand Visibility erfasst die Wikipedia-Seite Ihres Unternehmens und vergleicht sie mit einer Reihe von Seiten der Branchenkonkurrenz, die automatisch anhand Ihrer Geschäftskategorie ermittelt werden. Für jede Dimension wird Ihre Lücke relativ zum Branchendurchschnitt berechnet und es werden konkrete, priorisierte Empfehlungen mit unterstützenden Datenquellen generiert.
 
 Die Ergebnisse werden auf drei Registerkarten angezeigt: **Empfehlungen und Anleitung**, **Marktvergleich** und **Ihr Artikel**.
 
@@ -125,11 +125,11 @@ Die Konkurrenz wird automatisch anhand der Branchenklassifizierung Ihres Unterne
 
 **Wie bearbeite ich meine Wikipedia-Seite?**
 
-Wikipedia-Bearbeitungen müssen direkt auf Wikipedia vorgenommen werden und den [redaktionellen Richtlinien](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy) entsprechen. Adobe Brand Visibility bietet die spezifischen Empfehlungen und Datenquellen, die Sie benötigen - die Bearbeitungen selbst werden auf Wikipedia vorgenommen. Wenn Ihr Artikel wegen Formulierungsproblemen markiert wurde, lesen Sie die [Richtlinie zum neutralen Standpunkt](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) von Wikipedia, bevor Sie Änderungen vornehmen.
+Wikipedia-Bearbeitungen müssen direkt auf Wikipedia vorgenommen werden und den [redaktionellen Richtlinien](https://en.wikipedia.org/wiki/Wikipedia:Editing_policy) entsprechen. Adobe Brand Visibility stellt die konkreten Empfehlungen und Datenquellen zur Verfügung, die Sie benötigen. Die Bearbeitungen selbst werden auf Wikipedia vorgenommen. Wenn Ihr Artikel wegen Formulierungsproblemen markiert wurde, lesen Sie die [Richtlinie zum neutralen Standpunkt](https://en.wikipedia.org/wiki/Wikipedia:Neutral_point_of_view) von Wikipedia, bevor Sie Änderungen vornehmen.
 
-**Kann ich Recommendations direkt von Adobe Brand Visibility anwenden?**
+**Kann ich Empfehlungen direkt von Adobe Brand Visibility aus anwenden?**
 
-Nicht direkt, Wikipedia-Bearbeitungen müssen in Wikipedia selbst vorgenommen werden. Adobe Brand Visibility zeigt Ihnen genau, was Sie beheben müssen, warum dies wichtig ist und wo Sie die unterstützenden Quellen finden können, um Ihre Änderungen zu sichern.
+Nicht direkt, Wikipedia-Bearbeitungen müssen in Wikipedia selbst vorgenommen werden. Adobe Brand Visibility zeigt Ihnen genau, was Sie korrigieren müssen, warum dies wichtig ist und wo Sie die unterstützenden Quellen finden können, um Ihre Änderungen zu sichern.
 
 **Wie oft wird die Analyse aktualisiert?**
 

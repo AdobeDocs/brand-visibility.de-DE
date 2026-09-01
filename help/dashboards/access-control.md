@@ -1,6 +1,6 @@
 ---
-title: Zugangssteuerung
-description: Erfahren Sie, wie sich produktzugewiesene und organisatorische Benutzende in Adobe Brand Visibility unterscheiden, was schreibgeschützte Benutzende in der Benutzeroberfläche sehen und wie Admins Zugriff in Adobe Admin Console zuweisen.
+title: Zugriffssteuerung
+description: Erfahren Sie, wie sich produktzugewiesene und Organisationsbenutzende in Adobe Brand Visibility unterscheiden, was schreibgeschützten Benutzenden in der Benutzeroberfläche angezeigt wird und wie Admins Zugriff in Adobe Admin Console zuweisen.
 feature: Customer Configuration
 autotag-review: '2026-07-15T16:44:26.227Z'
 TQID: 'https://experienceleague.adobe.com/km1BB-gqTl1U92LhHxbXtoH4MTA2tLXS3mPx5u9rEoQ'
@@ -17,16 +17,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 619
-ht-degree: 82%
+ht-degree: 100%
 
 ---
 
 
-# Zugangssteuerung
+# Zugriffssteuerung
 
-Adobe Brand Visibility unterstützt eine einfache Zugriffssteuerung basierend auf Benutzerrollen. Diese Funktion steht nur **zahlenden Kundschaften** zur Verfügung und wird auf Anfrage aktiviert. Sie ist nicht für Kundschaften mit der Testversion verfügbar.
+Adobe Brand Visibility unterstützt eine einfache Zugriffssteuerung basierend auf Benutzerpersonas. Diese Funktion steht nur **zahlenden Kundschaften** zur Verfügung und wird auf Anfrage aktiviert. Sie ist nicht für Kundschaften mit der Testversion verfügbar.
 
 >[!IMPORTANT]
 >
@@ -44,7 +44,7 @@ Wenn Sie dem Produkt zugewiesen sind, verfügen Sie zusätzlich zu den folgenden
 
 ## Organisationsbenutzende {#organizational-users}
 
-Organisationsbenutzende sind Standardbenutzende, die dem Produkt **nicht** zugewiesen sind. Wenn Sie ein Benutzer in einem Unternehmen sind, haben Sie **schreibgeschützten** Zugriff auf die [Adobe Brand Visibility-Dashboards](/help/dashboards/dashboards-overview.md) und die zugehörigen Ansichten. Folgende Einschränkungen gelten.
+Organisationsbenutzende sind Standardbenutzende, die dem Produkt **nicht** zugewiesen sind. Wenn Sie eine Organisationsbenutzerin bzw. ein Organisationsbenutzer sind, verfügen Sie über **schreibgeschützten** Zugriff auf die [Adobe Brand Visibility-Dashboards](/help/dashboards/dashboards-overview.md) und zugehörige Ansichten. Folgende Einschränkungen gelten.
 
 ### Kundenkonfiguration {#customer-configuration-restrictions}
 
@@ -115,10 +115,10 @@ Für diese Seiten:
 
 ## Zuweisen des Produkts an Benutzende oder eine Gruppe {#assign-product}
 
-Ein **Systemadministrator** für Ihr Unternehmen kann die [Adobe Admin Console](https://adminconsole.adobe.com/) verwenden, um Adobe Brand Visibility einem Benutzer oder einer Gruppe zuzuweisen.
+Eine bzw. ein **Systemadmin** Ihrer Organisation kann die [Adobe Admin Console](https://adminconsole.adobe.com/) verwenden, um Adobe Brand Visibility einzelnen Benutzenden oder einer Gruppe zuzuweisen.
 
 1. Melden Sie sich bei der [Adobe Admin Console](https://adminconsole.adobe.com/) mit einem Konto an, das über administrative Rechte für Ihre Organisation verfügt.
-1. Weisen Sie das Adobe Brand Visibility-Produktprofil (oder die entsprechende Produktberechtigung Ihres Unternehmens) dem Benutzer oder der Gruppe zu, der bzw. die produktzugewiesene Funktionen erhalten soll.
+1. Weisen Sie das Adobe Brand Visibility-Produktprofil (oder die entsprechende Produktberechtigung Ihrer Organisation) einzelnen Benutzenden oder der Gruppe zu, die produktzugewiesene Funktionen erhalten sollen.
 
 Ausführliche Anweisungen finden Sie unter [Verwalten von Produkten in der Admin Console](https://helpx.adobe.com/de/enterprise/using/manage-products.html) und [Verwalten von Benutzergruppen](https://helpx.adobe.com/de/enterprise/using/user-groups.html).
 

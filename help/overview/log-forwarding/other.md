@@ -1,6 +1,6 @@
 ---
 title: Protokollweiterleitung – Andere Anbieter (manueller Upload)
-description: Erfahren Sie, wie Sie bei Verwendung eines nicht unterstützten CDN-Anbieters CDN-Protokolle manuell in den S3-Bucket von Adobe für die agentische Traffic-Datenerfassung in Adobe Brand Visibility hochladen.
+description: Erfahren Sie, wie Sie CDN-Protokolle manuell in den S3-Bucket von Adobe für die Erfassung von Daten zu Agent-basiertem Traffic in Adobe Brand Visibility hochladen können, wenn Sie einen nicht unterstützten CDN-Anbieter verwenden.
 feature: Agentic Traffic
 autotag-review: '2026-07-15T18:08:55.588Z'
 TQID: 'https://experienceleague.adobe.com/tuB95AJnFbB4O0o2BYHiRP-W0RTxzMeMLNg-5OjF-8s'
@@ -21,16 +21,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 674
-ht-degree: 89%
+ht-degree: 100%
 
 ---
 
 
 # Protokollweiterleitung: Andere Anbieter (manueller Upload) {#log-forwarding-other}
 
-Die **Andere BYOCDN**-Bereitstellungsmethode ist eine Sammeloption für Kunden, die CDN-Protokolle an Adobe Brand Visibility bereitstellen möchten, wenn:
+Die Bereitstellungsmethode **Anderes BYOCDN** ist eine allgemeine Option für Nutzende, die CDN-Protokolle an Adobe Brand Visibility unter folgenden Bedingungen bereitstellen möchten:
 
 - **Manuelle Uploads** werden bevorzugt, z. B. exportieren operative Teams Protokolle und laden sie regelmäßig hoch.
 - **Automatisierte Ad-hoc-Prozesse** werden verwendet (einmalige Skripte, geplante Exporte, Server-lose Aufträge).
@@ -38,13 +38,13 @@ Die **Andere BYOCDN**-Bereitstellungsmethode ist eine Sammeloption für Kunden, 
 
 Diese Methode imitiert das Modell der „kontinuierlichen Weiterleitung“: Protokolle werden generiert, an den erwarteten S3-Speicherort hochgeladen und schließlich automatisch von den Aufnahme-Pipelines verarbeitet.
 
-## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
+## Schritt 1: Onboarding in Adobe Brand Visibility {#step-1}
 
-Auf [Adobe Brand Visibility](https://abv.adobe.com/):
+In [Adobe Brand Visibility](https://abv.adobe.com/):
 
 1. Gehen Sie zu **Markenverwaltung**.
 
-1. Klicken Sie auf die **CDN**-Bezeichnung.
+1. Klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 

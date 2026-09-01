@@ -1,6 +1,6 @@
 ---
 title: Relevante häufig gestellte Fragen hinzufügen
-description: Erfahren Sie, wie Adobe Brand Visibility Seiten mit hohem Traffic identifiziert, denen strukturierte Q&A-Inhalte für KI-Agenten fehlen, und wie Sie mit KI-generierte FAQs zu Optimize bei Edge überprüfen und bereitstellen können.
+description: Erfahren Sie, wie Adobe Brand Visibility Seiten mit hohem Traffic identifiziert, denen strukturierte Inhalte zu Fragen und Antworten für AI Agents fehlen, und wie Sie KI-generierte häufig gestellte Fragen mit „Optimize at Edge“ überprüfen und bereitstellen können.
 feature: Opportunities
 autotag-review: '2026-07-15T16:47:24.291Z'
 TQID: 'https://experienceleague.adobe.com/ObmJKEvR9-ovzugCtAsRkcUBemcsMw6cNwizkuKYPcc'
@@ -17,88 +17,88 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
 source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 746
-ht-degree: 10%
+ht-degree: 100%
 
 ---
 
 
 # Relevante häufig gestellte Fragen hinzufügen
 
-Die Gelegenheit „Relevante FAQ hinzufügen“ identifiziert Seiten mit hohem Traffic, denen strukturierte Q&amp;A-Inhalte fehlen, auf die KI-Agenten bei der Generierung von Antworten häufig angewiesen sind. Es werden relevante, **häufig gestellte Fragen (Intent-Alignment** vorgestellt, die auf vorhandenem Seitenmaterial basieren. Auf diese Weise können Agenten Benutzerfragen direkter mit Ihren Inhalten abgleichen.
+Die Möglichkeit zum Hinzufügen relevanter häufig gestellter Fragen identifiziert Seiten mit hohem Traffic, denen strukturierte Inhalte zu Fragen und Antworten fehlen, auf die sich AI Agents bei der Generierung von Antworten häufig stützen. Es werden relevante, **absichtsbasierte Inhalte zu häufig gestellten Fragen** eingeführt, die auf Ihrem vorhandenen Seitenmaterial basieren. Dies hilft Agents dabei, Benutzerfragen direkter mit Ihren Inhalten abzugleichen.
 
-Für jede betroffene URL können Sie KI-generierte FAQ-Vorschläge überprüfen und dann mit [Optimieren bei Edge](/help/dashboards/optimize-at-edge/overview.md) bereitstellen, sodass der Agent-Traffic einen klareren Q&amp;A-Kontext erhält, ohne dass Änderungen am Content Management System (CMS) erforderlich sind.
+Für jede betroffene URL können Sie KI-generierte Vorschläge zu häufig gestellten Fragen überprüfen und diese dann mit [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) bereitstellen, sodass Agent-basierter Traffic klareren Kontext zu Fragen und Antworten erhält, ohne dass Änderungen am Content-Management-System (CMS) erforderlich sind.
 
-## So wird das Problem behoben
+## Wie das Problem dadurch gelöst wird
 
-Fehlerbehebungen werden mit [Optimieren in Edge](/help/dashboards/optimize-at-edge/overview.md) angewendet, die:
+Fehlerbehebungen werden mithilfe von [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) angewendet, was:
 
-- Bereitstellung eines vorab gerenderten HTML-Snapshots für KI-Agenten.
-- Reiht die Seite mit FAQ-Inhalten in der abgerufenen HTML an.
-- Funktioniert auf CDN-Ebene (keine CMS-Änderungen).
-- Ist nur KI - keine Auswirkungen auf menschliche Besucher oder SEO-Bots.
-- Wird innerhalb von Minuten bereitgestellt und kann **der Benutzeroberfläche** Adobe Brand Visibility vollständig rückgängig gemacht werden.
+- Eine vorgerenderte HTML-Momentaufnahme für AI Agents bereitstellt.
+- Die Seite in dem von ihnen abgerufenen HTML mit Inhalten zu häufig gestellten Fragen anreichert.
+- Auf CDN-Ebene funktioniert (keine Änderungen am CMS).
+- Ausschließlich für KI gilt – ohne Auswirkungen auf menschliche Kundschaft oder SEO-Bots.
+- In wenigen Minuten bereitgestellt wird und über die Benutzeroberfläche von Adobe Brand Visibility **vollständig reversibel** ist.
 
 ## Funktionsweise
 
-Adobe Brand Visibility identifiziert Seiten mit hohem Traffic, auf denen Fragen und Antworten fehlen oder mager sind. Dies erfolgt anhand der Eingabeaufforderung Ihrer Marke. Betroffene URLs werden in der Tabelle **URLs mit Vorschlägen** auf der Registerkarte **Aktuelle**&quot; angezeigt, wo Sie eine Zeile erweitern können, um jede Empfehlung zu überprüfen.
+Adobe Brand Visibility identifiziert auf der Grundlage des Prompt-Sets Ihrer Marke Seiten mit hohem Traffic, auf denen Inhalte zu Fragen und Antworten fehlen oder nur spärlich vorhanden sind. Betroffene URLs werden in der Tabelle **URLs mit Vorschlägen** auf der Registerkarte **Aktuelle Vorschläge** angezeigt, wo Sie eine Zeile erweitern können, um jede Empfehlung zu überprüfen.
 
-![URLs mit Vorschlägen zu aktuellen Vorschlägen, erweiterte Zeile mit FAQ-Eingabeaufforderungen und KI-generierten Antworten](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
+![URLs mit Vorschlägen auf der Registerkarte „Aktuelle Vorschläge“, erweiterte Zeile mit Prompts zu häufig gestellten Fragen und KI-generierten Antworten](/help/dashboards/opportunities/assets/add-relevant-faqs-expand.png)
 
-Die Tabelle **URLs mit**&quot; listet Seiten auf, auf denen häufig gestellte Fragen zur KI-gesteuerten Erkennung beitragen würden. Die Vorschläge sind in **Aktuelle Vorschläge**, **Feste Vorschläge** und **Ignorierte Vorschläge** unterteilt. Für jede URL haben Sie folgende Möglichkeiten:
+Die Tabelle **URLs mit Vorschlägen** listet Seiten auf, bei denen häufig gestellte Fragen die KI-gestützte Auffindbarkeit verbessern würden. Vorschläge sind unterteilt in **Aktuelle Vorschläge**, **Korrigierte Vorschläge** und **Ignorierte Vorschläge**. Für jede URL haben Sie folgende Möglichkeiten:
 
-- **Erweitern Sie die Zeile**, um den vorgeschlagenen FAQ-Inhalt für diese Seite anzuzeigen.
-- **Vorschau** des Vorher-Nachher-Vergleichs für agenten Traffic.
-- **Als behoben markieren** wenn Sie die Opportunity außerhalb von Adobe Brand Visibility angesprochen haben.
+- **Erweitern Sie die Zeile**, um die vorgeschlagenen Inhalte zu häufig gestellten Fragen für diese Seite anzuzeigen.
+- **Zeigen Sie die Vorschau** für den Vorher-Nachher-Vergleich für Agent-basierten Traffic an.
+- Wählen Sie **Als korrigiert markieren** aus, wenn Sie die Möglichkeit außerhalb von Adobe Brand Visibility umgesetzt haben.
 - **Ignorieren** Sie nicht relevante Vorschläge.
 
-In jedem erweiterten Eintrag sind die mit **Seite verknüpften FAQ**, **KI-generierte** empfohlenen Antworten, kurzen **Begründungen** **Quellen** aufgeführt. Die Tabelle zeigt auch, wie viele FAQs pro URL und **Agent-Traffic (4 Wochen) vorgeschlagen werden** damit Sie Prioritäten setzen können.
+Jeder erweiterte Eintrag führt die **Prompts** zu häufig gestellten Fragen, **KI-generierten** Antwortvorschläge, eine kurze **Begründung** und mit der Seite verknüpfte **Quellen** auf. Die Tabelle zeigt außerdem an, wie viele häufig gestellte Fragen pro URL vorgeschlagen werden, sowie den **Agent-basierten Traffic (4 Wochen)**, um Sie bei der Priorisierung zu unterstützen.
 
-Klicken Sie **Vorschau** auf eine Zeile, um die Optimierungsvorschau zu öffnen. Es wird verglichen, wie Ihre Seite jetzt nach agentem Traffic aussieht, mit der Ansicht nach der Optimierung (z. B. der neue **FAQs**-Block).
+Klicken Sie in einer Zeile auf **Vorschau**, um die Vorschau der Optimierung zu öffnen. Dabei wird verglichen, wie Ihre Seite derzeit für Agent-basierten Traffic aussieht, mit der Ansicht nach der Optimierung (z. B. dem neuen Block zu **häufig gestellten Fragen**).
 
-![Optimierungsvorschau beim Vergleich der aktuellen Agentenansicht mit der Agentenansicht nach der Optimierung mit häufig gestellten Fragen](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-01.png)
+![Vorschau der Optimierungen beim Vergleich der aktuellen und der optimierten Agent-Ansicht mit häufig gestellten Fragen](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-01.png)
 
-Wählen Sie die FAQ-Vorschläge, die Sie versenden möchten, mithilfe der Zeilenkontrollkästchen aus. Die Fußzeile zeigt an, wie viele ausgewählt sind, und bietet **Als behoben markieren**, **Vorschläge ignorieren** und **Optimierungen bereitstellen**.
+Wählen Sie die Vorschläge zu häufig gestellten Fragen, die Sie bereitstellen möchten, über die Kontrollkästchen in der jeweiligen Zeile aus. Die Fußzeile zeigt an, wie viele Elemente ausgewählt sind, und bietet die Optionen **Als korrigiert markieren**, **Vorschläge ignorieren** und **Optimierungen bereitstellen**.
 
-![Ausgewählte FAQ-Vorschläge zu aktuellen Vorschlägen mit Bereitstellungsoptimierungen](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-02.png)
+![Ausgewählte Vorschläge zu häufig gestellten Fragen auf der Registerkarte „Aktuelle Vorschläge“ mit der Option „Optimierungen bereitstellen“](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-02.png)
 
 ### Bereitstellen der Optimierung
 
-Wenn Sie bereit sind, am Edge zu veröffentlichen, klicken Sie auf **Optimierungen bereitstellen**. In **Dialogfeld „Für Edge bereitstellen** werden die URLs, Fragen und Antworten aufgelistet, die Sie per Push übertragen möchten. Überprüfen Sie die Liste und wählen Sie dann entweder **Bereitstellen** oder **Abbrechen**.
+Wenn Sie bereit sind, die Änderungen in Edge zu veröffentlichen, klicken Sie auf **Optimierungen bereitstellen**. Im Dialogfeld **In Edge bereitstellen** werden die URLs sowie die Fragen und Antworten aufgeführt, die Sie veröffentlichen möchten. Überprüfen Sie die Liste und wählen Sie dann entweder **Bereitstellen** oder **Abbrechen** aus.
 
 ![Dialogfeld „In Edge bereitstellen“](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-03.png)
 
-Nach erfolgreicher Bereitstellung wird mit **Bereitstellung abgeschlossen** bestätigt, wie viele Optimierungen live gingen. Schließen Sie das Dialogfeld und öffnen Sie **Behobene Vorschläge**, um den Status zu überprüfen.
+Nach einer erfolgreichen Bereitstellung bestätigt **Bereitstellung abgeschlossen**, wie viele Optimierungen live geschaltet wurden. Schließen Sie das Dialogfeld und öffnen Sie **Korrigierte Vorschläge**, um den Status zu überprüfen.
 
-![Bestätigung des Bereitstellungsabschlusses](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-04.png)
+![Bestätigung „Bereitstellung abgeschlossen“](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-04.png)
 
 >[!NOTE]
 >
 >Das Bereitstellen von Optimierungen erfordert den Abschluss des Onboarding-Prozesses „Optimize at Edge“. Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klicken auf **Optimierungen bereitstellen** zum Onboarding-Prozess. Ausführliche Informationen zur Funktionsweise von „Optimize at Edge“, zu den unterstützten CDN-Anbietern und zum Onboarding-Prozess finden Sie auf der Seite [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).
 
-### Behobene Vorschläge und Live-Ansicht
+### Korrigierte Vorschläge und Live anzeigen
 
-Bei **Behobenen**) werden bereitgestellte URLs in **Statusspalte** Optimiert“ angezeigt. Erweitern Sie eine Zeile, um den Inhalt der häufig gestellten Fragen zu überprüfen, verwenden Sie **Details** für Analysen oder klicken Sie **Live anzeigen**, um eine schreibgeschützte Ansicht des **aktuellen Seiteninhalts** zu öffnen, der zur Überprüfung bereitgestellt wird (einschließlich des eingefügten Abschnitts **FAQs**).
+Auf der Registerkarte **Korrigierte Vorschläge** wird für bereitgestellte URLs in der Spalte „Status“ **Optimiert** angezeigt. Erweitern Sie eine Zeile, um die Live-Inhalte zu häufig gestellten Fragen zu überprüfen, verwenden Sie **Details** für Analysen oder klicken Sie auf **Live anzeigen**, um eine schreibgeschützte Ansicht des **aktuellen Seiteninhalts** zur Überprüfung zu öffnen (einschließlich des eingefügten Abschnitts **Häufig gestellte Fragen**).
 
-![Es wurden Vorschläge mit dem Status „Optimiert“, „Live anzeigen“ und „Rollback“ korrigiert](/help/dashboards/opportunities/assets/add-relevant-faqs-fixed.png)
+![Korrigierte Vorschläge mit dem Status „Optimiert“, „Live anzeigen“ und „Rollback“](/help/dashboards/opportunities/assets/add-relevant-faqs-fixed.png)
 
-Das Fenster **Live anzeigen** zeigt die Seitenstruktur und die Kopie der häufig gestellten Fragen an, wie in dieser Prüfung dargestellt.
+Das Fenster **Live anzeigen** zeigt die Seitenstruktur und die Texte zu häufig gestellten Fragen so an, wie sie bei dieser Überprüfung vorgefunden wurden.
 
-![Live anzeigen - aktueller Seiteninhalt einschließlich häufig gestellter Fragen](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-05.png)
+![Live anzeigen – Inhalt der aktuellen Seite einschließlich häufig gestellter Fragen](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-05.png)
 
 ## Rollback
 
-Wenn Sie es sich anders überlegen, können Sie jede bereitgestellte Optimierung zurücksetzen. In der **Feste**&quot; können Sie die optimierten Zeilen auswählen, die Sie zurücksetzen möchten, und dann in der Kopfzeile auf **Rollback** klicken.
+Falls Sie Ihre Meinung ändern, können Sie eine bereitgestellte Optimierung wieder rückgängig machen. Wählen Sie in der Ansicht **Korrigierte Vorschläge** die optimierten Zeilen aus, die Sie zurücksetzen möchten, und klicken Sie anschließend in der Kopfzeile auf **Rollback**.
 
-Im Dialogfeld **Rollback** werden die Vorschläge aufgelistet, für die ein Rollback durchgeführt wird, mit einer kurzen Warnung, dass bereitgestellte Optimierungen zurückgesetzt werden. Bestätigen Sie die Liste und klicken Sie dann auf **Rollback** oder **Abbrechen**.
+Im Dialogfeld **Rollback** werden die Vorschläge aufgeführt, die zurückgesetzt werden, zusammen mit einer kurzen Warnung, dass bereitgestellte Optimierungen zurückgesetzt werden. Bestätigen Sie die Liste und klicken Sie anschließend auf **Rollback** oder **Abbrechen**.
 
 ![Dialogfeld „Rollback“ mit Vorschlägen zum Zurücksetzen](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-07.png)
 
-Nach Abschluss des Vorgangs wird eine Zusammenfassung **Erfolgreich zurückgesetzt** angezeigt. Schließen Sie sie, um zum Dashboard zurückzukehren.
+Nach Abschluss des Vorgangs wird eine Zusammenfassung **Rollback erfolgreich durchgeführt** angezeigt. Schließen Sie sie, um zum Dashboard zurückzukehren.
 
-![Rollback abgeschlossen - Rollback erfolgreich durchgeführt](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-08.png)
+![Rollback abgeschlossen – Rollback erfolgreich durchgeführt](/help/dashboards/opportunities/assets/add-relevant-faqs-ui-08.png)
 
 ## Ausprobieren in der Demo
 
-Erkunden Sie den Workflow zum Hinzufügen relevanter FAQs in der [Frescopa-Demo](https://play.bv.now/org/demo-org).
+Erfahren Sie in der [Frescopa-Demo](https://play.bv.now/org/demo-org) mehr über den Workflow zum Hinzufügen relevanter häufig gestellter Fragen.
