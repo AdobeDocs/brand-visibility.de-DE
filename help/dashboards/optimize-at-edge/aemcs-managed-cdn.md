@@ -1,30 +1,18 @@
 ---
 title: Optimize at Edge – Von AEM Cloud Service verwaltetes CDN (Fastly)
-description: Erfahren Sie, wie Sie das von AEM Cloud Service verwaltete CDN (Fastly) für „Optimize“ bei Edge in Adobe Brand Visibility konfigurieren.
+description: Erfahren Sie, wie Sie das von AEM Cloud Service verwaltete CDN (Fastly) für „Optimize at Edge“ in Adobe Brand Visibility konfigurieren.
 feature: Opportunities
 autotag-review: '2026-07-15T16:49:32.275Z'
 TQID: 'https://experienceleague.adobe.com/2-IzfF1iTEzW-gpqPA-t3mffRuhMxaKi1Dp0A62IZ9U'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: c1579802-ddd4-4214-8a91-97b2066abe11id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: dd83de79991549ea4a5be48c1804b64b0e76140e
 workflow-type: tm+mt
 source-wordcount: 843
-ht-degree: 84%
+ht-degree: 100%
 
 ---
 
@@ -49,7 +37,7 @@ Zugreifen auf diese Funktion:
 
 Weiterleiten von Agent-basiertem Traffic an Edge Optimize:
 
-1. Gehen Sie zu **Markenverwaltung** und klicken Sie auf die **CDN**-Kennzeichnung.
+1. Navigieren Sie zu **Markenverwaltung** und klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -81,9 +69,9 @@ Wenn beim Aktivieren oder Deaktivieren des Routings ein Fehler auftritt, wird di
 
 Verwenden Sie die folgende Liste zum Identifizieren des Fehlers und befolgen Sie die Anweisungen.
 
-1. **Der Benutzer hat keinen Produktzugriff für Adobe Brand Visibility**
+1. **Benutzerin bzw. Benutzer hat keinen Adobe Brand Visibility-Produktzugriff**
 
-   **Ursache:** Das Benutzerkonto hat den Adobe Brand Visibility-Produktkontext nicht in Ihrem Adobe IMS-Profil. Dies ist für zahlende Kundschaften erforderlich, um CDN-Routing zu konfigurieren.
+   **Ursache:** Das Benutzerkonto verfügt nicht über den Adobe Brand Visibility-Produktkontext in Ihrem Adobe IMS-Profil. Dies ist für zahlende Kundschaften erforderlich, um CDN-Routing zu konfigurieren.
 
    **Empfehlung:** Stellen Sie sicher, dass Ihnen das Produktprofil **Adobe LLM Optimizer-Benutzende** in Adobe Admin Console von Ihrer bzw. Ihrem Organisationsadmin zugewiesen wurde.
 
@@ -109,7 +97,7 @@ Verwenden Sie die folgende Liste zum Identifizieren des Fehlers und befolgen Sie
 
    **Ursache:** Die Site hat beim Testen während der Einrichtung einen unerwarteten HTTP-Status (nicht 2xx oder 301) zurückgegeben.
 
-   **Empfehlung:** Überprüfen Sie, ob Ihre Site eine erfolgreiche Antwort (2xx) für die in Adobe Brand Visibility registrierte Basis-URL zurückgibt, und versuchen Sie es dann erneut.
+   **Empfehlung:** Stellen Sie sicher, dass Ihre Site eine erfolgreiche Antwort (2xx) für die in Adobe Brand Visibility registrierte Basis-URL zurückgibt, und versuchen Sie es dann erneut.
 
 6. **Die Authentifizierung beim Upstream-IMS-Service ist fehlgeschlagen**
 
@@ -157,9 +145,9 @@ Stellen Sie nach Abschluss der Einrichtung sicher, dass Bot-Traffic an Edge Opti
    | `x-edgeoptimize-request-id` | Vorhanden – enthält eine eindeutige Anfrage-ID | Abwesend |
    | `x-edgeoptimize-fo` | Nur vorhanden, wenn Failover stattgefunden hat (Wert: `1`) | Abwesend |
 
-4. **Routing-Status in Adobe Brand Visibility überprüfen**
+4. **Überprüfen des Routing-Status in Adobe Brand Visibility**
 
-   Sie können das Routing auch in der Benutzeroberfläche von Adobe Brand Visibility bestätigen. Gehen Sie zu **Markenverwaltung** und klicken Sie auf die **CDN**-Kennzeichnung. Wenn das Routing aktiv ist, wird im Abschnitt **Optimierungen für AI Agents bereitstellen** **Abgeschlossen** angezeigt.
+   Sie können das Routing auch in der Benutzeroberfläche von Adobe Brand Visibility bestätigen. Navigieren Sie zu **Markenverwaltung** und klicken Sie auf das Label **CDN**. Wenn das Routing aktiv ist, wird im Abschnitt **Optimierungen für AI Agents bereitstellen** **Abgeschlossen** angezeigt.
 
    ![Optimierungen für AI Agents bereitstellen – abgeschlossen](/help/assets/optimize-at-edge/cs-fastly-disable-button.png)
 

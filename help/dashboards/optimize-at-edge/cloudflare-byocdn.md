@@ -1,29 +1,18 @@
 ---
 title: Optimize at Edge – Cloudflare (BYOCDN)
-description: Erfahren Sie, wie Sie Cloudflare BYOCDN for Optimize bei Edge in Adobe Brand Visibility konfigurieren.
+description: Erfahren Sie, wie Sie Cloudflare BYOCDN für „Optimize at Edge“ in Adobe Brand Visibility konfigurieren können.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:02.378Z'
 TQID: 'https://experienceleague.adobe.com/ZgOX0yC8qyb13Y7YNCg3Y1A6Q3TSk9-mUQ8gthzQvLM'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e0828736-236a-487b-a478-5a635455eadc
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: d095671a-1355-40aa-8b5f-06c33c68080b
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e0828736-236a-487b-a478-5a635455eadcid: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: d095671a-1355-40aa-8b5f-06c33c68080bid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
 workflow-type: tm+mt
 source-wordcount: 1738
-ht-degree: 78%
+ht-degree: 99%
 
 ---
 
@@ -38,7 +27,7 @@ Stellen Sie vor dem Einrichten der Cloudflare Worker-Routing-Regeln sicher, dass
 
 * Ein Cloudflare-Konto mit für Ihre Domain aktiviertem Workers.
 * Zugriff auf die DNS-Einstellungen Ihrer Domain in Cloudflare.
-* Einen Edge Optimize-API-Schlüssel, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Einen API-Schlüssel für Edge Optimize, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) Weitere Informationen zum Staging-Routing finden Sie unter [Staging-API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Funktionsweise von Routing
@@ -57,7 +46,7 @@ curl -svo /dev/null https://live.edgeoptimize.net/page.html \
   -H 'x-edgeoptimize-config: LLMCLIENT=TRUE;'
 ```
 
-### Erforderliche Kopfzeilen
+### Erforderliche Header
 
 Bei Anfragen an das Backend von Edge Optimize müssen die folgenden Header festgelegt werden:
 
@@ -70,35 +59,35 @@ Bei Anfragen an das Backend von Edge Optimize müssen die folgenden Header festg
 
 ## Einrichtungsoptionen
 
-Es gibt zwei Möglichkeiten, Cloudflare für „Optimieren“ bei Edge zu konfigurieren:
+Es gibt zwei Möglichkeiten, Cloudflare für „Optimize at Edge“ zu konfigurieren:
 
-* [**Option 1: Geführte Einrichtung in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility) - Verwendet Adobe Brand Visibility zum Bereitstellen des Sekundärs, Hinzufügen der Route und Überprüfen der Konfiguration.
-* [**Option 2: Manuelles Setup**](#option-2-manual-setup) - Bietet schrittweise Anweisungen zum Erstellen und Konfigurieren des Sekundärs selbst. Verwenden Sie diese Option, wenn Sie bereits über einen Cloudflare-Worker für die Domain verfügen und den Edge Optimize-Code zusammenführen müssen oder wenn Sie die vollständige Kontrolle über die Bereitstellung bevorzugen.
+* [**Option 1: Geführtes Setup in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility) – Verwendet Adobe Brand Visibility, um den Worker bereitzustellen, die Route hinzuzufügen und die Konfiguration zu überprüfen.
+* [**Option 2: Manuelles Setup**](#option-2-manual-setup) – Bietet detaillierte Anleitungen zum manuellen Erstellen und Konfigurieren des Workers. Verwenden Sie diese Option, wenn Sie bereits über einen Cloudflare Worker für die Domain verfügen und den Edge Optimize-Code damit zusammenführen müssen oder wenn Sie es bevorzugen, die vollständige Kontrolle über die Bereitstellung zu haben.
 
 Für die manuelle Einrichtung müssen Sie den Worker manuell mit Ihrer Domain verknüpfen. Siehe [Hinzufügen einer Route zu Ihrer Domain](#add-a-route-to-your-domain).
 
-## Option 1: Geführte Einrichtung in Adobe Brand Visibility
+## Option 1: Geführtes Setup in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502231/?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
 
-1. Öffnen Sie **CDN-**) für die URL, die Sie konfigurieren möchten.
-2. Wählen **unter „Optimierungen für KI** Agenten bereitstellen bei **die Option** Aktivieren“ aus.
+1. Öffnen Sie die **CDN-Konfiguration** für die URL, die Sie konfigurieren möchten.
+2. Wählen Sie unter **Optimierungen für AI Agents bereitstellen** bei Bedarf die Option **Aktivieren** aus.
 3. Wählen Sie **Routing in Cloudflare bereitstellen** aus.
-4. Wählen Sie **Verbindung mit Cloudflare OAuth herstellen** aus. Melden Sie sich mit einem Cloudflare-Benutzer an, der Worker- und Worker-Routen verwalten und dann den Zugriff auf das richtige Konto und die richtige Zone genehmigen kann. Sie müssen in Adobe Brand Visibility kein API-Token eingeben.
+4. Wählen Sie **Mit Cloudflare OAuth verbinden** aus. Melden Sie sich mit einem Cloudflare-Benutzer an, der Worker- und Worker-Routen verwalten und dann den Zugriff auf das richtige Konto und die richtige Zone genehmigen kann. Sie müssen in Adobe Brand Visibility kein API-Token eingeben.
 5. Wählen Sie die Cloudflare-Zone für die Site aus. Stellen Sie sicher, dass der Ziel-Host-Name über einen Proxy-DNS-Eintrag verfügt und nicht von einem vorhandenen benutzerdefinierten Worker oder sich überschneidenden Worker-Routen verarbeitet wird.
-6. Befolgen Sie die Anweisungen zum Bereitstellen des dedizierten Sekundärs, Hinzufügen der Route und Überprüfen der Konfiguration.
+6. Befolgen Sie die Anweisungen zum Bereitstellen des dedizierten Workers, fügen Sie die Route hinzu und überprüfen Sie die Konfiguration.
 
-![Routing in Cloudflare von Adobe Brand Visibility bereitstellen](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
+![Bereitstellen des Routings in Cloudflare über Adobe Brand Visibility](/help/assets/optimize-at-edge/cloudflare-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
-## Option 2: Manuelle Einrichtung
+## Option 2: Manuelles Setup
 
 Führen Sie diese Schritte aus, um den Worker manuell zu erstellen und zu konfigurieren.
 
-### Schritt 1: Erstellen des Cloudflare-Sekundärs
+### Schritt 1: Erstellen des Cloudflare Worker
 
 1. Melden Sie sich bei Ihrem Cloudflare-Dashboard an.
 2. Navigieren Sie in der Seitenleiste zu **Workers &amp; Pages**.
@@ -108,13 +97,13 @@ Führen Sie diese Schritte aus, um den Worker manuell zu erstellen und zu konfig
 
 ![Dashboard für Cloudflare Workers](/help/assets/optimize-at-edge/cloudflare-workers-dashboard.png)
 
-### Schritt 2: Worker-Code hinzufügen
+### Schritt 2: Hinzufügen des Worker-Codes
 
 Nachdem Sie den Worker erstellt haben, klicken Sie auf **Code bearbeiten** und ersetzen Sie den Standard-Code durch den Code von [worker.js](https://github.com/adobe/llmo-code-samples/blob/main/optimize-at-edge/cloudflare/automation/src/worker.js). Wenn Sie bereits über einen Cloudflare-Worker verfügen, führen Sie den unten stehenden Code mit Ihrem bestehenden Worker-Code zusammen, anstatt ihn vollständig zu ersetzen.
 
-Klicken Sie auf **Save and deploy** (Speichern und bereitstellen), um den Worker zu veröffentlichen.
+Klicken Sie auf **Speichern und bereitstellen**, um den Worker zu veröffentlichen.
 
-### Schritt 3: Konfigurieren von Umgebungsvariablen und Geheimnissen
+### Schritt 3: Konfigurieren von Umgebungsvariablen und Geheimschlüsseln
 
 Umgebungsvariablen speichern vertrauliche Konfigurationen wie Ihren API-Schlüssel auf sichere Weise.
 
@@ -134,7 +123,7 @@ Umgebungsvariablen speichern vertrauliche Konfigurationen wie Ihren API-Schlüss
 
 ## Hinzufügen einer Route zu Ihrer Domain {#add-a-route-to-your-domain}
 
-Wenn Sie die manuelle Einrichtung verwendet haben, verknüpfen Sie den Worker manuell mit Ihrer Domain. Dieser Schritt aktiviert den Worker in Ihrem Traffic.
+Wenn Sie das manuelle Setup verwendet haben, verknüpfen Sie den Worker manuell mit Ihrer Domain. Dieser Schritt aktiviert den Worker in Ihrem Traffic.
 
 1. Navigieren Sie zu **Settings** (Einstellungen) > **Triggers** (Auslöser) für Ihren Worker.
 2. Klicken Sie unter **Routes** (Routen) auf **Add route** (Route hinzufügen).
@@ -161,7 +150,7 @@ Wenn Edge Optimize nicht verfügbar ist oder einen Fehler zurückgibt, führt de
 
 Sie können Failover-Ereignisse in den Cloudflare Workers-Protokollen überwachen, um Probleme zu beheben.
 
-### Verstehen der Worker-Logik
+### Grundlegendes zur Worker-Logik
 
 Der Cloudflare Worker implementiert die folgende Logik:
 
@@ -187,7 +176,7 @@ Der Cloudflare Worker implementiert die folgende Logik:
 
 Sie können das Worker-Verhalten anpassen, indem Sie die Konfigurationskonstanten oben im Code ändern:
 
-### Agent-Bot-Liste
+### Liste Agent-basierter Bots
 
 Ändern Sie das Array `AGENTIC_BOTS`, um Benutzer-Agents hinzuzufügen oder zu entfernen:
 
@@ -236,7 +225,7 @@ const FAILOVER_ON_4XX = false;
 const FAILOVER_ON_5XX = false;
 ```
 
-### Wichtige Überlegungen
+### Wichtige Aspekte
 
 * **Failover-Verhalten:** Der Worker führt automatisch ein Failover zu Ihrem Ursprung durch, wenn Edge Optimize einen Fehler zurückgibt (4XX- oder 5XX-Status-Code) oder wenn die Anfrage aufgrund eines Netzwerkfehlers fehlschlägt. Bei einem Failover wird `EDGE_OPTIMIZE_TARGET_HOST` als Ursprungs-Domain verwendet (ähnlich wie bei `F_Default_Origin` von Fastly oder `Default_Origin` von CloudFront). Failover-Antworten enthalten den `x-edgeoptimize-fo: 1`-Header, den Sie für Monitoring und Debugging verwenden können.
 
@@ -305,8 +294,8 @@ Die Antwort sollte **nicht** den `x-edgeoptimize-request-id`-Header enthalten. D
 | `x-edgeoptimize-request-id` | Vorhanden – enthält eine eindeutige Anfrage-ID | Abwesend |
 | `x-edgeoptimize-fo` | Nur vorhanden, wenn Failover stattgefunden hat (Wert: `1`) | Abwesend |
 
-Der Status des Traffic-Routings kann auch in der Adobe Brand Visibility-Benutzeroberfläche überprüft werden. Navigieren Sie zu **Kundenkonfiguration** und wählen Sie die Registerkarte **CDN-Konfiguration** aus.
+Der Status des Traffic-Routing kann auch auf der Benutzeroberfläche von Adobe Brand Visibility überprüft werden. Navigieren Sie zu **Kundenkonfiguration** und wählen Sie die Registerkarte **CDN-Konfiguration** aus.
 
-![Optimierungen für AI Agents bereitstellen – abgeschlossen](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
+![Bereitstellen von Optimierungen für AI Agents – abgeschlossen](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudflare.png)
 
 {{return-to-overview}}

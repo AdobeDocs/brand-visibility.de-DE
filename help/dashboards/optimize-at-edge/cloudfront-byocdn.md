@@ -1,28 +1,18 @@
 ---
 title: Optimize at Edge – CloudFront (BYOCDN)
-description: Erfahren Sie, wie Sie CloudFront BYOCDN für „Optimieren“ bei Edge in Adobe Brand Visibility konfigurieren.
+description: Erfahren Sie, wie Sie CloudFront BYOCDN für „Optimize at Edge“ in Adobe Brand Visibility konfigurieren.
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 2589
-ht-degree: 86%
+ht-degree: 98%
 
 ---
 
@@ -37,39 +27,39 @@ Stellen Sie vor dem Einrichten der CloudFront-Konfiguration sicher, dass Sie üb
 
 * Eine vorhandene CloudFront-Verteilung für Ihre Website.
 * AWS-IAM-Berechtigungen zum Erstellen von Lambda-Funktionen, IAM-Rollen, CloudFront-Verteilungen und Cache-Richtlinien.
-* Einen Edge Optimize-API-Schlüssel, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
+* Einen API-Schlüssel für Edge Optimize, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) Weitere Informationen zum Staging-Routing finden Sie unter [Staging-API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
 ## Einrichtungsoptionen
 
-Es gibt zwei Möglichkeiten, CloudFront für „Optimieren“ bei Edge zu konfigurieren:
+Es gibt zwei Möglichkeiten, CloudFront für „Optimize at Edge“ zu konfigurieren:
 
 * [**Option 1: Geführte Einrichtung in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility) - Verwenden Sie Adobe Brand Visibility, um die Routing-Konfiguration bereitzustellen.
 * [**Option 2: Manuelles Setup**](#option-2-manual-setup) - Konfigurieren des Routings in der AWS-Konsole.
 
-## Option 1: Geführte Einrichtung in Adobe Brand Visibility
+## Option 1: Geführtes Setup in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502240/?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
-1. Öffnen Sie **CDN-**) für die URL, die Sie konfigurieren möchten.
-2. Wählen **unter „Optimierungen für KI** Agenten bereitstellen bei **die Option** Aktivieren“ aus.
-3. Wählen Sie **Routing in CloudFront (Beta) bereitstellen**.
+1. Öffnen Sie die **CDN-Konfiguration** für die URL, die Sie konfigurieren möchten.
+2. Wählen Sie unter **Optimierungen für AI Agents bereitstellen** bei Bedarf die Option **Aktivieren** aus.
+3. Wählen Sie **Routing in CloudFront bereitstellen (Beta)** aus.
 4. Geben Sie die 12-stellige AWS-Konto-ID ein, die die CloudFront-Verteilung enthält.
-5. Verwenden Sie den von Adobe Brand Visibility generierten Link, um die Connector-Rolle zu erstellen. Wenn Sie kein AWS-Administrator sind, kopieren Sie den Link und teilen Sie ihn mit einer Person, die die Rolle erstellen kann.
+5. Verwenden Sie den von Adobe Brand Visibility generierten Link, um die Connector-Rolle zu erstellen. Wenn Sie kein bzw. keine AWS-Admin sind, kopieren Sie den Link und teilen Sie ihn mit einer Person, die die Rolle erstellen kann.
 6. Wählen Sie die CloudFront-Verteilung, den vorhandenen Ursprung und das Cache-Verhalten aus, die Sie konfigurieren möchten.
-7. Überprüfen Sie die vorgeschlagenen Änderungen und führen Sie dann die geführten Schritte zur Bereitstellung und Überprüfung der Konfiguration aus.
+7. Überprüfen Sie die vorgeschlagenen Änderungen und befolgen Sie dann die geführten Schritte zur Bereitstellung und Überprüfung der Konfiguration.
 
-![Routing in CloudFront von Adobe Brand Visibility bereitstellen](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
+![Routing in CloudFront über Adobe Brand Visibility bereitstellen](/help/assets/optimize-at-edge/cloudfront-llmo-ui-deploy-via-automation.png)
 
 >[!NOTE]
 >
->Geführte Setups sind als EARLY ACCESS-Funktion für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
-## Option 2: Manuelle Einrichtung
+## Option 2: Manuelles Setup
 
 Führen Sie die folgenden Schritte aus, um CloudFront manuell zu konfigurieren.
 
-### &#x200B;1. Schritt: Edge Optimize Origin erstellen
+### Schritt 1: Erstellen des Edge Optimize-Ursprungs
 
 **Navigation:** AWS Console > CloudFront > Verteilungen > [Ihre Verteilung] > Registerkarte „Ursprünge“
 
@@ -95,7 +85,7 @@ Führen Sie die folgenden Schritte aus, um CloudFront manuell zu konfigurieren.
 
 ![Erstellung des CloudFront-Ursprungs](/help/assets/optimize-at-edge/cloudfront-origin-creation.png)
 
-### Schritt 2: Viewer-Anfragefunktion erstellen
+### Schritt 2: Erstellen der Viewer-Anforderungsfunktion
 
 **Navigation:** AWS Console > CloudFront > Funktionen
 
@@ -117,7 +107,7 @@ Führen Sie die folgenden Schritte aus, um CloudFront manuell zu konfigurieren.
 ![Erstellung einer CloudFront-Funktion](/help/assets/optimize-at-edge/cloudfront-function-creation.png)
 
 
-### Schritt 3: Cache-Richtlinie konfigurieren
+### Schritt 3: Konfigurieren der Cache-Richtlinie
 
 **Navigation:** AWS Console > CloudFront > Verteilungen > [Ihre Verteilung] > Verhalten
 
@@ -127,7 +117,7 @@ Führen Sie die folgenden Schritte aus, um CloudFront manuell zu konfigurieren.
 * **Szenario B (benutzerdefinierte Richtlinie):** **Cache-Richtlinie** ist ausgewählt und ein von Ihnen oder Ihrem Team erstellter Richtlinienname wird angezeigt (keine von AWS bereitgestellte Richtlinie).
 * **Szenario C (verwaltete Richtlinie):** **Cache-Richtlinie** ist ausgewählt und ein von AWS bereitgestellter Name wie `CachingOptimized`, `CachingDisabled` oder `CachingOptimizedForUncompressedObjects` wird angezeigt (diese können nicht bearbeitet werden).
 
-#### Szenario A: Alte Cache-Einstellungen
+#### Szenario A: Veraltete Cache-Einstellungen
 
 Wenn für Ihr Verhalten veraltete Cache-Einstellungen verwendet werden:
 
@@ -148,7 +138,7 @@ Wenn für Ihr Verhalten veraltete Cache-Einstellungen verwendet werden:
 
 4. Klicken Sie auf **Änderungen speichern**.
 
-#### Szenario B: Nicht veraltet mit einer benutzerdefinierten Cache-Richtlinie
+#### Szenario B: Nicht veraltet mit einer benutzerdefinierten Cache-Richtlinie
 
 Wenn für Ihr Verhalten bereits eine benutzerdefinierte Cache-Richtlinie verwendet wird (eine von Ihnen erstellte und keine von AWS verwaltete Richtlinie):
 
@@ -166,7 +156,7 @@ Wenn für Ihr Verhalten bereits eine benutzerdefinierte Cache-Richtlinie verwend
 
 5. Klicken Sie auf **Änderungen speichern**.
 
-#### Szenario C: Nicht veraltete mit einer verwalteten Cache-Richtlinie (AWS)
+#### Szenario C: Nicht veraltet mit einer verwalteten Cache-Richtlinie (AWS)
 
 Wenn für Ihr Verhalten eine von AWS verwaltete Cache-Richtlinie verwendet wird (z. B. `CachingOptimized`), können Sie sie nicht bearbeiten. Sie müssen eine neue benutzerdefinierte Cache-Richtlinie erstellen, die die vorhandenen verwalteten Richtlinieneinstellungen repliziert und die Edge Optimize-Header oben hinzufügt.
 
@@ -214,7 +204,7 @@ Wenn für Ihr Verhalten eine von AWS verwaltete Cache-Richtlinie verwendet wird 
    3. Wählen Sie `edgeoptimize-cache` aus dem Dropdown-Menü aus.
    4. Klicken Sie auf **Änderungen speichern**.
 
-### Schritt 4: Erstellen der Funktion Lambda@Edge (Ursprungsanfrage und -antwort)
+### Schritt 4: Erstellen der Lambda@Edge-Funktion (Ursprungsanfrage und -antwort)
 
 >[!IMPORTANT]
 >Lambda@Edge-Funktionen **müssen in der Region `us-east-1` (N. Virginia)** erstellt werden. Dies ist eine AWS-Anforderung. Obwohl die Funktion in `us-east-1` erstellt wurde, repliziert AWS sie automatisch an allen CloudFront-Edge-Speicherorten weltweit, sodass sie am nächsten Edge-Speicherort für den Viewer ausgeführt wird. Vergewissern Sie sich, dass Sie sich in der AWS-Konsole in der Region `us-east-1` befinden, bevor Sie fortfahren.
@@ -271,7 +261,7 @@ Die automatisch erstellte Rolle verfügt über eine`AWSLambdaBasicExecutionRole`
 >[!WARNING]
 >Die Region im ARN muss `*` lauten. Lambda@Edge wird am nächstgelegenen Edge-Standort zum Viewer ausgeführt, daher werden die Protokolle in der Region des Edge-Standorts (z. B.`ap-south-1`, `eu-west-1`) in CloudWatch geschrieben und nicht unbedingt in `us-east-1`. Die Protokollgruppe verwendet einen Namen mit dem Präfix der Region: `/aws/lambda/us-east-1.FUNCTION_NAME`, wobei `us-east-1` immer die Heimatregion der Funktion ist.
 
-#### Korrigieren des Links CloudWatch-Protokolle
+#### Korrigieren des Links zu den CloudWatch-Protokollen
 
 Standardmäßig verweist der Tastaturbefehl **CloudWatch-Protokolle anzeigen** in der Lambda-Konsole auf `/aws/lambda/FUNCTION_NAME` in `us-east-1` – die falsche Protokollgruppe für Lambda@Edge. Konfigurieren Sie eine benutzerdefinierte Protokollgruppe, damit der Link auf den korrekten Pfad verweist.
 
@@ -292,7 +282,7 @@ Standardmäßig verweist der Tastaturbefehl **CloudWatch-Protokolle anzeigen** i
 >[!NOTE]
 >Selbst nach dieser Korrektur öffnet der Link **CloudWatch-Protokolle anzeigen** zwar den richtigen Namen der Protokollgruppe, zeigt aber möglicherweise keine Daten an, wenn Sie sich in der falschen Region befinden. Lambda@Edge-Protokolle werden in der Edge-Region geschrieben, die die Anfrage bedient hat (z. B. `eu-west-1`, `ap-south-1`), und nicht in `us-east-1`. Sie müssen weiterhin zur korrekten Region in CloudWatch wechseln, um die Protokolle zu sehen.
 
-#### Version veröffentlichen
+#### Veröffentlichen einer Version
 
 1. Klicken Sie auf der Funktionsseite auf **Aktionen** (oben rechts) > **Neue Version veröffentlichen**.
 
@@ -304,7 +294,7 @@ Standardmäßig verweist der Tastaturbefehl **CloudWatch-Protokolle anzeigen** i
 4. Notieren Sie sich den **Funktions-ARN**. Sie benötigen diesen im nächsten Schritt.
    ![Lambda-ARN](/help/assets/optimize-at-edge/cloudfront-lambda-arn.png)
 
-### Schritt 5: Verknüpfen Sie die Funktionen und die Cache-Richtlinie mit dem Verhalten
+### Schritt 5: Verknüpfen von Funktionen und der Cache-Richtlinie mit Verhalten
 
 **Navigation:** AWS Console > CloudFront > Verteilungen >[Ihre Verteilung] > Verhalten
 
@@ -327,7 +317,7 @@ Standardmäßig verweist der Tastaturbefehl **CloudWatch-Protokolle anzeigen** i
 
 {{waf-allowlist-setup}}
 
-### Schritt 6: Testen der Konfiguration
+### Schritt 6: Testen der Konfiguration
 
 **1. Testen des Bot-Traffics (sollte optimiert werden)**
 
@@ -365,9 +355,9 @@ Die Antwort sollte **nicht** den `x-edgeoptimize-request-id`-Header enthalten. D
 | `x-edgeoptimize-request-id` | Vorhanden – enthält eine eindeutige Anfrage-ID | Abwesend |
 | `x-edgeoptimize-fo` | Nur vorhanden, wenn Failover stattgefunden hat (Wert: `1`) | Abwesend |
 
-Der Status des Traffic-Routings kann auch in der Adobe Brand Visibility-Benutzeroberfläche überprüft werden. Navigieren Sie zu **Kundenkonfiguration** und wählen Sie die Registerkarte **CDN-Konfiguration** aus.
+Der Status des Traffic-Routing kann auch auf der Benutzeroberfläche von Adobe Brand Visibility überprüft werden. Navigieren Sie zu **Kundenkonfiguration** und wählen Sie die Registerkarte **CDN-Konfiguration** aus.
 
-![Optimierungen für AI Agents bereitstellen – abgeschlossen](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudfront.png)
+![Bereitstellen von Optimierungen für AI Agents – abgeschlossen](/help/assets/optimize-at-edge/byocdn-CDN-traffic-routed-tick-cloudfront.png)
 
 **4. Überprüfen des korrekten Protokollflusses**
 
@@ -413,16 +403,16 @@ Wenn die Protokollgruppe nicht vorhanden ist, überprüfen Sie, ob die IAM-Berec
 | Cache berücksichtigt `cache-control: no-store` nicht | Der Mindest-TTL-Wert ist möglicherweise zu hoch | Setzen Sie in Ihrer Cache-Richtlinie den Mindest-TTL-Wert auf `0` (Schritt 3). Wenn Ihre Mindest-TTL bereits sehr kurz ist, liegt das Problem möglicherweise nicht daran. |
 | Regulärer Datenverkehr (nicht Agent-basiert) wird nach der Einrichtung unterbrochen | Fehlkonfiguration der Cache-Richtlinie | Wenn Sie eine neue Cache-Richtlinie erstellt haben (Szenario C), stellen Sie sicher, dass Sie alle Einstellungen aus der ursprünglichen verwalteten Richtlinie repliziert haben. |
 
-## Deaktivieren und erneutes Aktivieren von Optimieren in Edge
+## Deaktivieren und erneutes Aktivieren von „Optimize at Edge“
 
 Die Lambda@Edge-Funktion (`edgeoptimize-origin`) ist mit den Ursprungsanfrage- und Ursprungsantwortereignissen Ihres CloudFront-Verhaltens verknüpft. Da sie bei jeder durch dieses Verhalten laufenden Anfrage (sowohl menschlich als auch Agent-basiert) inline ausgeführt wird, beeinträchtigt ein Lambda@Edge-Ausfall den gesamten Live-Traffic, nicht nur Agent-basierte Anfragen. Wenn Sie einen Lambda@Edge-Ausfall feststellen, entfernen Sie umgehend die Funktionszuordnungen, um den normalen Traffic-Fluss zu Ihrem Standardursprung wiederherzustellen.
 
-### So erkennen Sie einen Lambda@Edge-Ausfall
+### Erkennen eines Lambda@Edge-Ausfalls
 
 * **Dashboard „AWS Service Health“**: Überprüfen Sie das Dashboard [AWS Service Health](https://health.aws.amazon.com/health/status) auf aktive Vorfälle, die **Amazon CloudFront** oder **AWS Lambda** betreffen. Ein hier gemeldeter globaler oder regionaler Ausfall ist der schnellste Weg, um zu bestätigen, dass das Problem mit der AWS-Infrastrukturseite und nicht mit Ihrer Konfiguration zusammenhängt.
 * **Lambda@Edge-Fehler**: Navigieren Sie zu **AWS Console > CloudFront > Monitoring > [Ihre Verteilung]**. Öffnen Sie die Registerkarte **Lambda@Edge-Fehler** und überprüfen Sie das Diagramm **Ausführungsfehler** auf Ausführungsfehler. Wenn diese Werte hoch sind, könnte Lambda@Edge ausgefallen sein.
 
-### Trennen der Funktion Lambda@Edge
+### Trennen der Lambda@Edge-Funktion
 
 **Navigation:** AWS Console > CloudFront > Verteilungen >[Ihre Verteilung] > Verhalten
 
@@ -446,7 +436,7 @@ Die Lambda@Edge-Funktion (`edgeoptimize-origin`) ist mit den Ursprungsanfrage- u
 
 Nach der Bereitstellung werden alle Traffic-Routen direkt zu Ihrem Standardursprung geleitet. Es wird keine Konfiguration gelöscht. Die Lambda-Funktion und ihre Zuordnungen können jederzeit wiederhergestellt werden.
 
-### Erneutes Anhängen der Funktion Lambda@Edge
+### Erneutes Anhängen der Lambda@Edge-Funktion
 
 **Navigation:** AWS Console > CloudFront > Verteilungen >[Ihre Verteilung] > Verhalten
 

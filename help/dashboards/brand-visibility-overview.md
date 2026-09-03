@@ -1,96 +1,96 @@
 ---
-title: Markensichtbarkeit-Übersicht
-description: Erfahren Sie, wie das Markensichtbarkeit die KI-Sichtbarkeit Ihres Unternehmens anhand der von Ihnen konfigurierten Prompt-Strategie misst.
+title: Überblick über Brand Visibility
+description: Erfahren Sie, wie Brand Visibility die KI-Sichtbarkeit Ihrer Organisation anhand der von Ihnen konfigurierten Prompt-Strategie misst.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
 workflow-type: tm+mt
 source-wordcount: '771'
-ht-degree: 1%
+ht-degree: 96%
 
 ---
 
 
-# Markensichtbarkeit-Übersicht
+# Überblick über Brand Visibility
 
-Markensichtbarkeit hilft Ihnen zu verstehen, wie Ihre Marke in den KI-Gesprächen dargestellt wird, die für Ihr Unternehmen am wichtigsten sind.
+Brand Visibility hilft Ihnen, zu verstehen, wie Ihre Marke in den KI-Dialogen dargestellt wird, die für Ihr Unternehmen am wichtigsten sind.
 
-Im Gegensatz zur KI-Sichtbarkeit, die mithilfe der KI-Eingabeaufforderungsdatenbank des Semrush Enterprise AIO umfassende Markteinblicke bietet, misst Markensichtbarkeit die Leistung Ihres Unternehmens anhand der von Ihnen konfigurierten Eingabeaufforderungsstrategie. Es bietet fortlaufende Sichtbarkeitsmessungen für die Eingabeaufforderungen, die Sie aktiv überwachen, sodass Sie die Leistung bewerten, Trends identifizieren und verstehen können, wie KI-Systeme Ihre Marke im Laufe der Zeit darstellen.
+Im Gegensatz zur KI-Sichtbarkeit, die mithilfe der KI-Prompt-Datenbank von Semrush Enterprise AIO umfassende Markterkenntnisse bietet, misst Brand Visibility die Leistung Ihrer Organisation anhand der von Ihnen konfigurierten Prompt-Strategie. Es bietet fortlaufende Sichtbarkeitsmessungen für die Prompts, die Sie aktiv überwachen, sodass Sie die Leistung bewerten, Trends identifizieren und verstehen können, wie KI-Systeme Ihre Marke im Laufe der Zeit darstellen.
 
-Markensichtbarkeit umfasst die folgenden Funktionen:
+Brand Visibility umfasst die folgenden Funktionen:
 
-* **Markenpräsenz** - Überwachen Sie die Sichtbarkeit Ihrer Marke in Ihrer konfigurierten Eingabeaufforderungsstrategie.
+* **Markenpräsenz** – Überwachen Sie die Sichtbarkeit Ihrer Marke im Rahmen Ihrer konfigurierten Prompt-Strategie.
 
-Verwenden Sie Markensichtbarkeit für Folgendes:
+Verwenden Sie Brand Visibility für Folgendes:
 
-* Überwachen Sie die Sichtbarkeit der Eingabeaufforderungen, die für Ihr Unternehmen am wichtigsten sind.
-* Verfolgen Sie Veränderungen der Sichtbarkeit im Laufe der Zeit.
-* verstehen, wie KI-Systeme Ihre Marke darstellen.
-* Bewertung der Auswirkungen von Optimierungsmaßnahmen.
-* Identifizieren Sie Möglichkeiten zur Verbesserung der Markendarstellung.
+* Überwachen der Sichtbarkeit für die Prompts, die für Ihr Unternehmen am wichtigsten sind.
+* Verfolgen der Veränderungen der Sichtbarkeit im Laufe der Zeit.
+* Verstehen, wie KI-Systeme Ihre Marke darstellen.
+* Bewerten der Auswirkungen von Optimierungsmaßnahmen.
+* Ermitteln von Möglichkeiten zur Verbesserung der Markendarstellung.
 
 ## Markenpräsenz {#brand-presence}
 
-Markenpräsenz bietet eine kontinuierliche Messung der KI-Sichtbarkeit Ihres Unternehmens, während KI-Sichtbarkeit Ihnen hilft, Chancen in der gesamten Datenlandschaft zu entdecken.
+Die Markenpräsenz ermöglicht eine kontinuierliche Messung der KI-Sichtbarkeit Ihrer Organisation, während die KI-Sichtbarkeit Ihnen hilft, Möglichkeiten in der gesamten KI-Suchlandschaft zu entdecken.
 
-Markenpräsenz misst anhand der Eingabeaufforderungen in der Eingabeaufforderungsbibliothek kontinuierlich die Sichtbarkeit Ihres Unternehmens. Diese Eingabeaufforderungen werden wiederkehrend auf allen unterstützten KI-Plattformen ausgeführt, sodass Sie Veränderungen der Sichtbarkeit im Laufe der Zeit überwachen, mit Wettbewerbern vergleichen und die Auswirkungen Ihrer Optimierungsbemühungen bewerten können.
+Die Markenpräsenz misst mithilfe der Prompts in der Prompt-Bibliothek kontinuierlich die Sichtbarkeit Ihrer Organisation. Diese Prompts werden auf wiederkehrender Basis auf allen unterstützten KI-Plattformen ausgeführt, sodass Sie Veränderungen der Sichtbarkeit im Laufe der Zeit überwachen, mit Konkurrenten vergleichen und die Auswirkungen Ihrer Optimierungsbemühungen bewerten können.
 
-Verwenden Sie Markenpräsenz für Folgendes:
+Verwenden Sie die Markenpräsenz für Folgendes:
 
-* Überwachen der Sichtbarkeit aller Eingabeaufforderungen in der Eingabeaufforderungsbibliothek.
-* Verfolgen Sie Sichtbarkeitstrends im Zeitverlauf.
-* Analysieren Sie Erwähnungen, Zitate und Sichtbarkeitsmetriken.
-* Leistung über KI-Plattformen und -Märkte hinweg vergleichen.
-* Messung der Wirkung von Optimierungsbemühungen.
+* Überwachen der Sichtbarkeit aller Prompts in Ihrer Prompt-Bibliothek.
+* Verfolgen der Sichtbarkeitstrends im Zeitverlauf.
+* Analysieren von Erwähnungen, Zitierungen und Sichtbarkeitsmetriken.
+* Vergleichen der Leistung über KI-Plattformen und -Märkte hinweg.
+* Messung der Auswirkung von Optimierungsbemühungen.
 
-Markenpräsenz ist am effektivsten, wenn es zusammen mit der Eingabeaufforderungsstrategie und der Eingabeaufforderungsbibliothek verwendet wird. Wenn Sie Ihre Prompt-Strategie verfeinern und die Prompt-Abdeckung erweitern, bietet Markenpräsenz einen immer umfassenderen Überblick über die KI-Sichtbarkeit Ihres Unternehmens.
+Die Markenpräsenz ist am effektivsten, wenn die Option zusammen mit der Prompt-Strategie und der Prompt-Bibliothek verwendet wird. Wenn Sie Ihre Prompt-Strategie verfeinern und die Prompt-Abdeckung ausdehnen, bietet die Markenpräsenz einen immer umfassenderen Überblick über die KI-Sichtbarkeit Ihrer Organisation.
 
-### Funktionsweise von Markenpräsenz {#how-brand-presence-works}
+### Funktionsweise der Markenpräsenz {#how-brand-presence-works}
 
-Beim Markenpräsenz wird die Sichtbarkeit anhand der in der Eingabeaufforderungsbibliothek konfigurierten Eingabeaufforderungen kontinuierlich gemessen.
+Die Markenpräsenz misst kontinuierlich die Sichtbarkeit mithilfe der in Ihrer Prompt-Bibliothek konfigurierten Prompts.
 
-Jede Eingabeaufforderung wird wiederholt auf allen unterstützten KI-Plattformen ausgeführt, sodass Adobe Brand Visibility überwachen kann, wie Ihre Marke in KI-generierten Antworten erscheint und wie sich diese Leistung im Laufe der Zeit verändert.
+Jeder Prompt wird wiederholt auf allen unterstützten KI-Plattformen ausgeführt, sodass Adobe Brand Visibility überwachen kann, wie Ihre Marke in KI-generierten Antworten angezeigt wird und wie sich diese Leistung im Laufe der Zeit verändert.
 
-Mit der Weiterentwicklung Ihrer Prompt Library bindet Markenpräsenz automatisch neu verarbeitete Eingabeaufforderungen in Ihre laufenden Sichtbarkeitsmessungen ein und bietet so einen immer umfassenderen Überblick über die KI-Sichtbarkeit Ihres Unternehmens.
+Mit der Weiterentwicklung Ihrer Prompt-Bibliothek bindet die Markenpräsenz automatisch neu verarbeitete Prompts in Ihre laufenden Sichtbarkeitsmessungen ein und bietet so einen immer umfassenderen Überblick über die KI-Sichtbarkeit Ihrer Organisation.
 
-Für optimale Ergebnisse:
+Für die bestmöglichen Ergebnisse:
 
-1. Verwenden Sie **KI-Sichtbarkeit** um die Datenlandschaft zu verstehen und Chancen zu identifizieren.
-1. Verwenden Sie **Prompt-Strategie** um die für Ihr Unternehmen wichtigsten Unterhaltungen zu ermitteln.
-1. Fügen Sie diese Eingabeaufforderungen zu Ihrer **Eingabeaufforderungsbibliothek“**.
-1. Verwenden Sie **Markenpräsenz**, um die Sichtbarkeit und Benchmark-Leistung kontinuierlich zu überwachen.
+1. Nutzen Sie die **KI-Sichtbarkeit**, um die KI-Suchlandschaft zu verstehen und Möglichkeiten zu identifizieren.
+1. Verwenden Sie die **Prompt-Strategie**, um die für Ihr Unternehmen wichtigsten Dialoge zu ermitteln.
+1. Fügen Sie diese Prompts Ihrer **Prompt-Bibliothek** hinzu.
+1. Verwenden Sie die **Markenpräsenz**, um die Sichtbarkeit und die Benchmark-Leistung kontinuierlich zu überwachen.
 
-### Markenpräsenz-Erlebnisse {#brand-presence-experiences}
+### Erlebnisse der Markenpräsenz {#brand-presence-experiences}
 
-Das Markenpräsenz-Erlebnis variiert je nach Adobe Brand Visibility-Edition. Siehe [Markenpräsenz (unterstützt von Semrush)](/help/dashboards/brand-presence-semrush.md) und [Markenpräsenz (Testversion)](/help/dashboards/brand-presence-trial.md).
+Das Markenpräsenz-Erlebnis variiert je nach Adobe Brand Visibility-Edition. Siehe [Markenpräsenz (bereitgestellt von Semrush)](/help/dashboards/brand-presence-semrush.md) und [Markenpräsenz (Testversion)](/help/dashboards/brand-presence-trial.md).
 
-### Wechsel von Testversion zu Enhanced {#transitioning-trial-to-enhanced}
+### Wechsel von der Testversion zur erweiterten Version {#transitioning-trial-to-enhanced}
 
-Das erweiterte Markenpräsenz-Erlebnis basiert auf Semrush und bietet ein neu gestaltetes Dashboard, eine erweiterte KI-Plattformabdeckung, umfassendere Benchmarks und zusätzliche Einblicke.
+Das erweiterte Markenpräsenz-Erlebnis basiert auf Semrush und bietet ein neu gestaltetes Dashboard, erweiterte KI-Plattformabdeckung, umfassendere Benchmarks und zusätzliche Erkenntnisse.
 
-Beim Übergang von der Testversion werden Sie Aktualisierungen am Dashboard, Metriknamen und in der Eingabeaufforderung der Organisation bemerken. Diese Änderungen werden erwartet und bieten einen umfassenderen Überblick über die Leistung Ihrer Marke in allen KI-generierten Antworten.
+Beim Übergang von der Testversion werden Sie Aktualisierungen beim Dashboard, bei Metriknamen und bei der Prompt-Organisation bemerken. Diese Änderungen werden erwartet und bieten einen umfassenderen Überblick über die Leistung Ihrer Marke in allen KI-generierten Antworten.
 
-#### Markenpräsenz von Metrikänderungen {#metric-changes}
+#### Änderungen bei den Metriken der Markenpräsenz {#metric-changes}
 
-Die folgende Tabelle fasst zusammen, wie sich die Markenpräsenz-Metriken im erweiterten Erlebnis geändert haben.
+Die folgende Tabelle fasst zusammen, wie sich die Metriken der Markenpräsenz im erweiterten Erlebnis geändert haben.
 
-| Testversion | Erweitert | Anmerkungen |
+| Testversion | Erweiterte Version | Anmerkungen |
 |---|---|---|
-| **Sichtbarkeitsbewertung** | **Markensichtbarkeit** | Umbenannt. Markensichtbarkeit misst den Prozentsatz der Eingabeaufforderungen, in denen Ihre Marke erwähnt wird. |
-| **Markenerwähnung** | **Erwähnungen** | Umbenannt. Wird nach derselben Methode wie die Testerfahrung berechnet - jede Antwort wird einmal gezählt, wenn Ihre Marke erwähnt wird. |
-| **Zitate** | **Zitate** | Umbenannt. Wird nach derselben Methode wie die Testerfahrung berechnet - jede Antwort wird einmal gezählt, wenn Ihre Website zitiert wird. |
-| - | **Sichtbarkeit von Source** | **Neu.** Misst, wie oft Ihre Website als Quelle in KI-generierten Antworten verwendet wird. |
-| **Beliebtheit** | **Themenband** | Ersetzt durch das tatsächliche Suchvolumen für ein Thema anstelle einer hohen, Medium- oder niedrigen Klassifizierung. |
-| **Share of Voice** | **Share of Voice** | Aktualisierte Methodik, die die Suchnachfrage und die Position des Rankings berücksichtigt, um ein repräsentativeres Maß für die Sichtbarkeit Ihrer Marke zu bieten. |
-| **Sentiment** | **Sentiment** | Die Sentiment-Analyse wurde für jeden Aspekt Ihrer Marke aktualisiert, der in einer KI-Antwort erwähnt wird, und bietet eine differenziertere Sicht der Markenwahrnehmung. |
+| **Sichtbarkeitsbewertung** | **Markensichtbarkeit** | Umbenannt. Die Markensichtbarkeit misst den Prozentsatz der Prompts, in denen Ihre Marke erwähnt wird. |
+| **Markenerwähnungen** | **Erwähnungen** | Umbenannt. Wird nach derselben Methode wie das Testerlebnis berechnet – jede Antwort wird einmal gezählt, wenn Ihre Marke erwähnt wird. |
+| **Zitierungen** | **Zitierungen** | Umbenannt. Wird nach derselben Methode wie das Testerlebnis berechnet – jede Antwort wird einmal gezählt, wenn Ihre Website zitiert wird. |
+| - | **Quellen-Sichtbarkeit** | **Neu.** Misst, wie oft Ihre Website als Quelle in KI-generierten Antworten verwendet wird. |
+| **Beliebtheit** | **Themenvolumen** | Ersetzt durch das tatsächliche Suchvolumen für ein Thema anstelle einer hohen, mittleren oder niedrigen Klassifizierung. |
+| **Share of Voice** | **Share of Voice** | Aktualisierte Methodik, die die Suchnachfrage und die Rangfolgeposition berücksichtigt, um ein repräsentativeres Maß für die Sichtbarkeit Ihrer Marke zu bieten. |
+| **Sentiment** | **Sentiment** | Die Sentiment-Analyse wurde für jeden Aspekt Ihrer Marke, der in einer KI-Antwort erwähnt wird, aktualisiert und bietet eine differenziertere Sicht der Markenwahrnehmung. |
 
-#### Organisationsänderungen auffordern {#prompt-organization-changes}
+#### Änderungen bei der Prompt-Organisation {#prompt-organization-changes}
 
-Die Eingabeaufforderungs-Organisation wurde auch in der erweiterten Benutzeroberfläche aktualisiert.
+Die Prompt-Organisation wurde auch in der erweiterten Benutzeroberfläche aktualisiert.
 
-| Testversion | Erweitert | Anmerkungen |
+| Testversion | Erweiterte Version | Anmerkungen |
 |---|---|---|
-| **Kategorien** | **Kategorien** | Die Eingabeaufforderungsbibliothek wird weiterhin von Kategorien organisiert. |
+| **Kategorien** | **Kategorien** | Die Prompt-Bibliothek wird weiterhin in Kategorien organisiert. |
 | **Themen** | **Unterkategorien** | Vorhandene von Benutzenden erstellte Themen werden zu Unterkategorien innerhalb ihrer zugehörigen Kategorie. |
 
 >[!NOTE]
 >
->Einige Metriken in der erweiterten -Version verwenden aktualisierte Methoden und zusätzliche Datenquellen. Daher können die Werte von denen abweichen, die während der Testphase angezeigt werden. Verwenden Sie beim Vergleich der historischen Leistung **Erwähnungen** und **Zitate** für den engsten Vergleich mit den Testmetriken und konzentrieren Sie sich auf die Gesamttrends anstatt auf direkte Eins-zu-eins-Metrikvergleiche.
+>Einige Metriken in der erweiterten Benutzeroberfläche verwenden aktualisierte Methoden und zusätzliche Datenquellen. Daher können die Werte von denen abweichen, die während der Testphase angezeigt werden. Verwenden Sie beim Vergleich der historischen Leistung **Erwähnungen** und **Zitate** für den engsten Vergleich mit den Testmetriken und konzentrieren Sie sich auf die Gesamttrends anstatt auf direkte Eins-zu-eins-Metrikvergleiche.
