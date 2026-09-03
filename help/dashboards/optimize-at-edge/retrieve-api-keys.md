@@ -1,6 +1,6 @@
 ---
 title: Abrufen Ihrer API-Schlüssel
-description: Abrufen der Produktions- und Staging-API-Schlüssel von Edge Optimize aus Adobe Brand Visibility.
+description: So rufen Sie Ihre Edge Optimize-API-Schlüssel für Produktion und Staging von Adobe Brand Visibility ab.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:12.505Z'
 TQID: 'https://experienceleague.adobe.com/X3vIzxrlaqJ5Mx3K8rOpX2QqgGyxT6p8qfdLzTWC1gQ'
@@ -20,18 +20,18 @@ topic_v2:
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
 workflow-type: tm+mt
 source-wordcount: 332
-ht-degree: 85%
+ht-degree: 100%
 
 ---
 
 
 # Abrufen Ihrer API-Schlüssel
 
-Rufen Sie vor dem Konfigurieren Ihres CDN Ihre Edge Optimize-API-Schlüssel von der Adobe Brand Visibility-Benutzeroberfläche ab. Für den Live-Traffic benötigen Sie einen **Produktions**-API-Schlüssel. Optional können Sie auch einen **Staging**-API-Schlüssel abrufen, um das Routing zunächst auf einem Staging-Hostnamen zu testen.
+Bevor Sie Ihr CDN konfigurieren, rufen Sie Ihre Edge Optimize-API-Schlüssel über die Adobe Brand Visibility-Benutzeroberfläche ab. Für den Live-Traffic benötigen Sie einen **Produktions**-API-Schlüssel. Optional können Sie auch einen **Staging**-API-Schlüssel abrufen, um das Routing zunächst auf einem Staging-Hostnamen zu testen.
 
 ## Produktions-API-Schlüssel
 
-1. Gehen Sie zu **Markenverwaltung** und klicken Sie auf die **CDN**-Kennzeichnung.
+1. Navigieren Sie zu **Markenverwaltung** und klicken Sie auf das Label **CDN**.
 
    ![Markenverwaltung – CDN-Protokollweiterleitung](/help/assets/brand-centric-experience/brands-management-cdn.png)
 
@@ -63,7 +63,7 @@ Um das Routing in einer Testumgebung zu validieren, bevor das Produktions-Routin
 
 **Schritte**
 
-1. Gehen Sie zu **Markenverwaltung** und klicken Sie auf die **CDN**-Kennzeichnung.
+1. Navigieren Sie zu **Markenverwaltung** und klicken Sie auf das Label **CDN**.
 2. Wählen Sie unter **Optimierungen für AI Agents bereitstellen** **Staging-Domain hinzufügen** (oder **Staging-Domain**, falls bereits eine Staging-Domain konfiguriert ist).
 3. Geben Sie die vollständige Staging-URL einschließlich `https://` ein und wählen Sie **Domain festlegen**.
 4. Kopieren Sie den **Staging**-API-Schlüssel aus dem Bestätigungsdialogfeld.
