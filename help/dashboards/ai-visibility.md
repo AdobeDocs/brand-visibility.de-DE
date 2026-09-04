@@ -1,9 +1,14 @@
 ---
 title: KI-Sichtbarkeit
 description: Lernen Sie in Adobe Brand Visibility (früher LLM Optimizer), wie Sie mit dem Dashboard für KI-Sichtbarkeit ein Benchmark für das Erscheinungsbild Ihrer Marke in KI-gestützten Such- und Erkennungserlebnissen basierend auf Semrush Enterprise AIO durchführen.
-source-git-commit: 193065aab85f970c9627476b2b9be92db06dba8d
-workflow-type: ht
-source-wordcount: '2476'
+autotag-review: '2026-09-04T18:56:45.224Z'
+TQID: 'https://experienceleague.adobe.com/hkyfOtcPOAd4O3JZ5skQoaPPgx-HRVqUWFi9ihiI0t4'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: a080bb92-ba2a-4e53-ba60-f5184d1a9e9a
+topic_v2: id: aa2f3246-cb95-4b30-8899-fdf7d73550ccid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
+source-wordcount: 2476
 ht-degree: 100%
 
 ---
@@ -47,7 +52,7 @@ Die Kategorie „KI-Sichtbarkeit“ umfasst drei Abschnitte:
 
 Der Überblick über die Sichtbarkeit bietet Ihnen eine allgemeine Übersicht darüber, wie Marken in KI-gestützten Sucherlebnissen dargestellt werden.
 
-Verwenden Sie den Überblick über die Sichtbarkeit, um die allgemeine KI-Sichtbarkeit, Erwähnungen, die monatliche Zielgruppe und die zitierten Seiten – sowie deren Entwicklung im Zeitverlauf – für Ihre Marke und andere Marktteilnehmende zu vergleichen.Die Prompts hinter dem Überblick über die Sichtbarkeit stammen aus der Prompt-Datenbank von Semrush. Daher erhalten Sie sofortige Erkenntnisse, ohne darauf zu warten, dass ein benutzerdefiniertes Prompt-Set erstellt oder ausgeführt wird.
+Verwenden Sie den Überblick über die Sichtbarkeit, um die allgemeine KI-Sichtbarkeit, Erwähnungen, die monatliche Zielgruppe und die zitierten Seiten – sowie deren Entwicklung im Zeitverlauf – für Ihre Marke und andere Marktteilnehmende zu vergleichen. Die Prompts hinter dem Überblick über die Sichtbarkeit stammen aus der Prompt-Datenbank von Semrush. Daher erhalten Sie sofortige Erkenntnisse, ohne darauf zu warten, dass ein benutzerdefiniertes Prompt-Set erstellt oder ausgeführt wird.
 
 ![Überblick über die Sichtbarkeit mit Schlüsselmetriken, Erwähnungen nach Modell und Erwähnungen nach Markt](/help/dashboards/assets/ai-visibility-overview-full.png)
 
@@ -73,7 +78,7 @@ Eine Filterleiste am oberen Seitenrand steuert die gesamte Ansicht:
 
 ### Schlüsselmetriken {#visibility-overview-key-metrics}
 
-Die vier Karten oben geben einen Überblick über die Entwicklung der ausgewählten Domain, des Markts und des Zeitraums.Jede Karte enthält eine kleine Trendlinie, die die Veränderung im Zeitverlauf zeigt.
+Die vier Karten oben geben einen Überblick über die Entwicklung der ausgewählten Domain, des Markts und des Zeitraums. Jede Karte enthält eine kleine Trendlinie, die die Veränderung im Zeitverlauf zeigt.
 
 | Metrik | Was Ihnen das sagt |
 |---|---|
@@ -227,7 +232,7 @@ Die Marken werden in zwei Ansichten nebeneinander dargestellt:
 
 ### Lücken finden {#market-comparison-gaps}
 
-Unter dem Vergleich zeigt eine Lückenanalyse genau, wo andere Marken in KI-Antworten vorkommen und wo Ihre Marke vertreten ist oder fehlt.Sie können Lücken nach **Themen** oder nach **Quell-Domains** anzeigen und jeweils nach Lückentyp filtern:
+Unter dem Vergleich zeigt eine Lückenanalyse genau, wo andere Marken in KI-Antworten vorkommen und wo Ihre Marke vertreten ist oder fehlt. Sie können Lücken nach **Themen** oder nach **Quell-Domains** anzeigen und jeweils nach Lückentyp filtern:
 
 | Lückentyp | Was dies zeigt |
 |---|---|
@@ -236,7 +241,7 @@ Unter dem Vergleich zeigt eine Lückenanalyse genau, wo andere Marken in KI-Antw
 | **Freigegeben** | Sowohl Ihre Marke als auch die anderen Marken werden angezeigt. |
 | **Eindeutig** | Nur Ihre Marke erscheint – dort, wo Sie allein herausstehen. |
 
-Unter **Themen** ist jedes Thema mit seinem **Suchvolumen**, der **Sichtbarkeit** und den **Erwähnungen** Ihrer Marke, der **Schwierigkeit**, den **Erwähnungen von Konkurrenten insgesamt** und einer Aufschlüsselung der **Erwähnungen nach Marke** aufgeführt, woraus hervorgeht, wie oft jede Marke für dieses Thema erwähnt wird (Ihre Marke ist hervorgehoben).Erweitern Sie jedes Thema, um die einzelnen Prompts dahinter zu sehen – einschließlich der KI-Engine, der Anzahl der erwähnten Marken und der zitierten Quellen.
+Unter **Themen** ist jedes Thema mit seinem **Suchvolumen**, der **Sichtbarkeit** und den **Erwähnungen** Ihrer Marke, der **Schwierigkeit**, den **Erwähnungen von Konkurrenten insgesamt** und einer Aufschlüsselung der **Erwähnungen nach Marke** aufgeführt, woraus hervorgeht, wie oft jede Marke für dieses Thema erwähnt wird (Ihre Marke ist hervorgehoben). Erweitern Sie jedes Thema, um die einzelnen Prompts dahinter zu sehen – einschließlich der KI-Engine, der Anzahl der erwähnten Marken und der zitierten Quellen.
 
 Unter **Quell-Domains** sind die in KI-Antworten zitierten Websites von Drittanbietern aufgelistet, mit der Anzahl der zitierten **Seiten**, den **Antworten**, in denen sie zitiert wurden, **Ihren Erwähnungen**, als diese Website zitiert wurde, und dem geschätzten **organischen Traffic** der Website.
 

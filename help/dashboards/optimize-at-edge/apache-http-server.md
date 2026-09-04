@@ -2,14 +2,14 @@
 title: Optimize at Edge – Apache HTTP Server
 description: Erfahren Sie, wie Sie Apache HTTP Server (selbst gehosteter Reverse-Proxy) BYOCDN für „Optimize at Edge“ in Adobe Brand Visibility konfigurieren können.
 feature: Opportunities
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
+autotag-review: '2026-09-04T18:58:13.878Z'
+TQID: 'https://experienceleague.adobe.com/aLGE49Om5xzB82qKeyhnRJADw5uCiKpV2ZQgPXH4Rqg'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+topic_v2: id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+workflow-type: tm+mt
 source-wordcount: 588
 ht-degree: 100%
 
@@ -18,7 +18,7 @@ ht-degree: 100%
 
 # Apache HTTP Server
 
-Diese Konfiguration gilt, wenn Apache HTTP Server als Reverse-Proxy vor Ihrem Ursprung fungiert (ein selbst gehostetes Setup, **ohne** AEM Dispatcher). Sie leitet den Agent-basierten Traffic (Anfragen von KI-Bots und LLM-Benutzer-Agents) an den Backend-Service von Edge Optimize (`live.edgeoptimize.net`) weiter.Menschliche Besuchende und SEO-Bots werden weiterhin wie gewohnt von Ihrem Ursprung aus unterstützt. Um die Konfiguration zu testen, suchen Sie nach Abschluss der Einrichtung in der Antwort nach dem `x-edgeoptimize-request-id`-Header.
+Diese Konfiguration gilt, wenn Apache HTTP Server als Reverse-Proxy vor Ihrem Ursprung fungiert (ein selbst gehostetes Setup, **ohne** AEM Dispatcher). Sie leitet den Agent-basierten Traffic (Anfragen von KI-Bots und LLM-Benutzer-Agents) an den Backend-Service von Edge Optimize (`live.edgeoptimize.net`) weiter. Menschliche Besuchende und SEO-Bots werden weiterhin wie gewohnt von Ihrem Ursprung aus unterstützt. Um die Konfiguration zu testen, suchen Sie nach Abschluss der Einrichtung in der Antwort nach dem `x-edgeoptimize-request-id`-Header.
 
 Bei der Integration handelt es sich um einen Satz nativer Apache-`Include`-Dateien, für die kein Code oder Worker bereitgestellt werden muss. Sie laden drei Dateien herunter, legen Ihren API-Schlüssel fest und fügen Ihrem virtuellen Host zwei `Include`-Zeilen hinzu.
 

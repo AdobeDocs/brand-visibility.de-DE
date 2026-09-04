@@ -1,9 +1,14 @@
 ---
 title: Versionshinweise
 description: Lesen Sie die Versionshinweise für Adobe Brand Visibility, einschließlich neuer Funktionen, Verbesserungen und Fehlerbehebungen für jede Version.
-source-git-commit: 9ef6b50a0aec5f525f739c384a9d18257e569a4b
+autotag-review: '2026-09-04T18:57:21.759Z'
+TQID: 'https://experienceleague.adobe.com/Is6-9GeRsgT-OURiwEVBQw7dktz0DpBGgs4OIrWbUKc'
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: c898dfb2-0885-42fb-b2af-b2d756752646id: ce425a62-d677-4226-bccd-fea5dcf04388id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+topic_v2: id: c2be0313-b3ae-45e0-b454-d20bf54b23f2id: cc72dcf1-72e1-48cc-b434-e7c27d62d67cid: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
+source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: '2044'
+source-wordcount: 2044
 ht-degree: 3%
 
 ---
@@ -58,7 +63,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 **Neue Funktionen:**
 
-* **[Google Analytics-Integration](/help/dashboards/google-analytics-integration.md)** - Jetzt allgemein für zahlende Kunden verfügbar, um [Referral Traffic zu &#x200B;](/help/dashboards/referral-traffic.md).
+* **[Google Analytics-Integration](/help/dashboards/google-analytics-integration.md)** - Jetzt allgemein für zahlende Kunden verfügbar, um [Referral Traffic zu ](/help/dashboards/referral-traffic.md).
 * **[Markenpräsenz](/help/dashboards/brand-visibility-overview.md) Verbesserungen** - Sentiment Movers enthält jetzt eine Spalte „Region“, Insights-Tabellen werden nach Metrikwert neu angeordnet, die Marktlandschaft-Legende wird gefiltert und Datenausfallperioden werden visualisiert.
 * **[Opportunitys](/help/dashboards/opportunities-overview.md): CSV-Export** - Exportieren Sie Daten zu Fehlerchancen im Format 4xx/5xx/403 gruppiert nach URL und Benutzeragent.
 
@@ -117,12 +122,12 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **LLMO University** - Eine kuratierte Videobibliothek zum Kennenlernen von Adobe Brand Visibility-Funktionen und GEO-Best-Practices. Siehe [Best Practices](/help/tutorials/best-practices.md).
-* **Citation Readability Banner** - Auf der Übersichtsseite wird jetzt die Lesbarkeit von Inhalten für KI-Modelle angezeigt, mit einer [Wiederherstellungs-Content-Sichtbarkeit &#x200B;](/help/dashboards/opportunities/recover-content-visibility.md) call-to-action.
+* **Citation Readability Banner** - Auf der Übersichtsseite wird jetzt die Lesbarkeit von Inhalten für KI-Modelle angezeigt, mit einer [Wiederherstellungs-Content-Sichtbarkeit ](/help/dashboards/opportunities/recover-content-visibility.md) call-to-action.
 * **Verbesserungen bei Opportunity** - Konsistente Zusammenfassungsreihenfolge, auswählbare FAQ-Vorschläge, korrigierte Wikipedia-Warnungen und ein optimiertes Häkchen, das den Zitierbarkeitswert ersetzt. Siehe [Chancen - Übersicht](/help/dashboards/opportunities-overview.md).
 
 **Fehlerbehebungen:**
 
-* Es wurde ein Problem behoben[&#x200B; bei dem die Spalte &#x200B;](/help/dashboards/url-inspector.md)URL-Inspektor“ Markt verschwindet, wenn ein Filter angewendet wird.
+* Es wurde ein Problem behoben[ bei dem die Spalte ](/help/dashboards/url-inspector.md)URL-Inspektor“ Markt verschwindet, wenn ein Filter angewendet wird.
 * Fehlerkorrektur: Eine unendliche Aktualisierungsschleife in [Referral Traffic](/help/dashboards/referral-traffic.md) wurde bei 110 % Browser-Zoom behoben.
 * Fehlerkorrektur - Beim Laden tritt im Bedienfeld CDN-Konfiguration kein visueller Blitz mehr auf. Siehe [BYOCDN-Protokollweiterleitung - Übersicht](/help/overview/log-forwarding/log-forwarding-overview.md).
 
@@ -139,7 +144,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 * Die Anwendung [URL-Inspektor](/help/dashboards/url-inspector.md) nach den angegebenen Domain-Daten gefiltert.
 * [Markenpräsenz](/help/dashboards/brand-visibility-overview.md) Markt-Abzeichen-Abbruch in Flex-Containern behoben.
-* Fehlerkorrektur - Bei großen Markenpräsenz-Datensätzen tritt jetzt kein [&#x200B; mehr auf &#x200B;](/help/dashboards/dashboards-overview.md) Seite „Übersicht“ auf.
+* Fehlerkorrektur - Bei großen Markenpräsenz-Datensätzen tritt jetzt kein [ mehr auf ](/help/dashboards/dashboards-overview.md) Seite „Übersicht“ auf.
 
 ## 2026-02-07
 
@@ -187,7 +192,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **Citation Attempts insight** - Verfügbar für eigene URLs, die zeigen, wenn LLMs Seiten als potenzielle Quellen abrufen; schließt Traffic von Trainings-Bots aus. Siehe [Zitierversuch](/help/dashboards/citation-attempt.md).
-* **Agent-Traffic-Filterung** - Sie können jetzt in „Agent-Traffic[&#x200B; nach Medienabrufern und Aktionsagenten &#x200B;](/help/dashboards/agentic-traffic.md). Aktionsagenten-Treffer zeigen Aufgabenversuche an und Medienabrufe rufen visuelle Assets ab.
+* **Agent-Traffic-Filterung** - Sie können jetzt in „Agent-Traffic[ nach Medienabrufern und Aktionsagenten ](/help/dashboards/agentic-traffic.md). Aktionsagenten-Treffer zeigen Aufgabenversuche an und Medienabrufe rufen visuelle Assets ab.
 * **Aufforderungsausführungen insgesamt** - Wird im Dialogfeld [URL-Inspektor](/help/dashboards/url-inspector.md) angezeigt, wobei die aggregierten Ausführungszahlen auf Themenebene angezeigt werden.
 
 ## 2025-12-01
@@ -197,7 +202,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **[Kundenkonfiguration](/help/dashboards/customer-configuration.md) Audit-** - Vollständige Zeitstempel und Benutzerzuordnung für alle Einträge.
 * **Bearbeiten von Kategorie- und Markenalias** - Bearbeiten Sie vorhandene Kategorien und Markenalias, um die Flexibilität bei der [Kundenkonfiguration](/help/dashboards/customer-configuration.md) zu erhöhen.
 * **Visuelle Änderungsindikatoren** - Blaue Punkte markieren neu hinzugefügte oder geänderte Eingabeaufforderungen, Kategorien, Markenalias und andere Marken.
-* **Verbesserung des Marktvergleichsdiagramms** - Andere in der [Kundenkonfiguration“ konfigurierte Marken &#x200B;](/help/dashboards/customer-configuration.md) jetzt im Marktvergleichsdiagramm ausgewählt werden können.
+* **Verbesserung des Marktvergleichsdiagramms** - Andere in der [Kundenkonfiguration“ konfigurierte Marken ](/help/dashboards/customer-configuration.md) jetzt im Marktvergleichsdiagramm ausgewählt werden können.
 * **LLM-Lesbarkeitsspalte** - Zur URL-Leistungsanalyse in der Ansicht [Agentenverkehr](/help/dashboards/agentic-traffic.md) hinzugefügt, um Bots die Content-Sichtbarkeit der Seite anzuzeigen.
 
 ## 2025-11-24
