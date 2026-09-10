@@ -20,9 +20,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2589
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -40,12 +40,12 @@ Stellen Sie vor dem Einrichten der CloudFront-Konfiguration sicher, dass Sie üb
 * Einen API-Schlüssel für Edge Optimize, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) Weitere Informationen zum Staging-Routing finden Sie unter [Staging-API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Einrichtungsoptionen
+## Setup-Optionen
 
 Es gibt zwei Möglichkeiten, CloudFront für „Optimize at Edge“ zu konfigurieren:
 
-* [**Option 1: Geführte Einrichtung in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility) - Verwenden Sie Adobe Brand Visibility, um die Routing-Konfiguration bereitzustellen.
-* [**Option 2: Manuelles Setup**](#option-2-manual-setup) - Konfigurieren des Routings in der AWS-Konsole.
+* [**Option 1 – Geführtes Setup in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility): Verwenden Sie Adobe Brand Visibility, um die Routing-Konfiguration bereitzustellen.
+* [**Option 2 – Manuelles Setup**](#option-2-manual-setup): Konfigurieren Sie das Routing in der AWS-Konsole.
 
 ## Option 1: Geführtes Setup in Adobe Brand Visibility
 
@@ -63,7 +63,7 @@ Es gibt zwei Möglichkeiten, CloudFront für „Optimize at Edge“ zu konfiguri
 
 >[!NOTE]
 >
->Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie bei Ihrem Adobe-Account-Team oder per E-Mail an [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2: Manuelles Setup
 

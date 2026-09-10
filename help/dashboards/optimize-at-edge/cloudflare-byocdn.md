@@ -21,9 +21,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: be8055daa845f59d08726a067200614b5e1656cd
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1738
-ht-degree: 99%
+ht-degree: 100%
 
 ---
 
@@ -68,7 +68,7 @@ Bei Anfragen an das Backend von Edge Optimize müssen die folgenden Header festg
 | `x-edgeoptimize-api-key` | Der von Adobe für Ihre Domain bereitgestellte API-Schlüssel. | `your-api-key-here` |
 | `x-edgeoptimize-config` | Konfigurationszeichenfolge zur Unterscheidung von Cache-Schlüsseln. | `LLMCLIENT=TRUE;` |
 
-## Einrichtungsoptionen
+## Setup-Optionen
 
 Es gibt zwei Möglichkeiten, Cloudflare für „Optimize at Edge“ zu konfigurieren:
 
@@ -92,7 +92,7 @@ Für die manuelle Einrichtung müssen Sie den Worker manuell mit Ihrer Domain ve
 
 >[!NOTE]
 >
->Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie bei Ihrem Adobe-Account-Team oder per E-Mail an [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2: Manuelles Setup
 

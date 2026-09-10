@@ -19,9 +19,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 0ddc796d1683e40259ac967afd6ea53969eb3faa
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 1252
-ht-degree: 95%
+ht-degree: 100%
 
 ---
 
@@ -38,7 +38,7 @@ Stellen Sie vor dem Einrichten der Akamai Property Manager-Regeln sicher, dass S
 * Einen API-Schlüssel für Edge Optimize, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) Weitere Informationen zum Staging-Routing finden Sie unter [Staging-API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Einrichtungsoptionen
+## Setup-Optionen
 
 Es gibt zwei Möglichkeiten, Akamai für „Optimize at Edge“ zu konfigurieren:
 
@@ -80,7 +80,7 @@ Wenn Sie noch keinen geeigneten API-Client haben, erstellen Sie einen im Akamai 
 
 >[!NOTE]
 >
->Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie bei Ihrem Adobe-Account-Team oder per E-Mail an [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2: Manuelles Setup
 
@@ -135,7 +135,7 @@ Festlegen der Cache-Schlüsselvariablen `PMUSER_EDGE_OPTIMIZE_CACHE_KEY` auf `LL
 ### &#x200B;5. Ändern der eingehenden Anfrage-Header
 
 Legen Sie folgende eingehende Anfrage-Header fest:
-`x-edgeoptimize-api-key` zum von Adobe Brand Visibility abgerufenen API-Schlüssel
+`x-edgeoptimize-api-key` auf den von Adobe Brand Visibility abgerufenen API-Schlüssel
 `x-edgeoptimize-config` in `LLMCLIENT=TRUE;`
 `x-edgeoptimize-url` auf `{{builtin.AK_URL}}`
 
@@ -145,7 +145,7 @@ Legen Sie folgende eingehende Anfrage-Header fest:
 
 {{waf-allowlist-setup}}
 
-![Festlegen des x-edgeoptimize-fetcher-key-Headers im Property Manager](/help/assets/optimize-at-edge/akamai-step10-fetcher-key.png)
+![Festlegen des Headers „x-edgeoptimize-fetcher-key“ im Property Manager](/help/assets/optimize-at-edge/akamai-step10-fetcher-key.png)
 
 >[!NOTE]
 >
@@ -169,7 +169,7 @@ Festlegen des `x-forwarded-host`-Headers auf `{{builtin.AK_HOST}}`
 
 Die Site-Failover-Konfiguration besteht aus zwei Teilen: dem Failover-Verhalten (konfiguriert innerhalb der Haupt-Routing-Regel von „optimize-at-edge“) und einer separaten Header-Regel für den Failover-Test.
 
-#### 9 a. Site-Failover-Verhalten (innerhalb der Haupt-Routingregel „optimieren an Edge„)
+#### 9 a. Verhalten bei Site-Failover (innerhalb der Haupt-Routing-Regel von „optimize-at-edge“)
 
 Erstellen Sie innerhalb der Haupt-Routing-Regel von „Optimize at Edge“ eine untergeordnete Regel mit dem Namen **Failover-Verhalten der Site**. Setzen Sie diese Regel auf **Beliebige Übereinstimmung** und fügen Sie die folgenden Kriterien hinzu:
 
@@ -198,7 +198,7 @@ Fügen Sie den Anfrage-Header `x-edgeoptimize-request` mit dem Wert `fo` über A
 
 ![Failover-Verhalten](/help/assets/optimize-at-edge/akamai-step9-failover-behaviors.png)
 
-#### 9 b. Failovertest-Header-Regel (gleichrangige Regel)
+#### 9 b. Regel für Failover-Test-Header (gleichrangige Regel)
 
 >[!IMPORTANT]
 >

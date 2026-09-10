@@ -2,9 +2,9 @@
 title: Überblick über Brand Visibility
 description: Erfahren Sie, wie Brand Visibility die KI-Sichtbarkeit Ihrer Organisation anhand der von Ihnen konfigurierten Prompt-Strategie misst.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '771'
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -93,4 +93,4 @@ Die Prompt-Organisation wurde auch in der erweiterten Benutzeroberfläche aktual
 
 >[!NOTE]
 >
->Einige Metriken in der erweiterten Benutzeroberfläche verwenden aktualisierte Methoden und zusätzliche Datenquellen. Daher können die Werte von denen abweichen, die während der Testphase angezeigt werden. Verwenden Sie beim Vergleich der historischen Leistung **Erwähnungen** und **Zitate** für den engsten Vergleich mit den Testmetriken und konzentrieren Sie sich auf die Gesamttrends anstatt auf direkte Eins-zu-eins-Metrikvergleiche.
+>Einige Metriken in der erweiterten Benutzeroberfläche verwenden aktualisierte Methoden und zusätzliche Datenquellen. Daher können die Werte von denen abweichen, die während der Testphase angezeigt werden. Verwenden Sie beim Vergleich der historischen Leistung **Erwähnungen** und **Zitierungen** für möglichst genaue Vergleiche mit den Testmetriken und konzentrieren Sie sich auf allgemeine Trends statt auf direkte 1:1-Vergleiche von Metriken.

@@ -25,9 +25,9 @@ topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -243,12 +243,12 @@ Wenn Sie auf **Optimierungen bereitstellen** klicken, bevor Sie die erforderlich
 
 F: Was passiert, wenn der Inhalt an der Quelle aktualisiert wird?
 
-Wir stellen die optimierte Version Ihrer Seite aus dem Cache bereit, solange sich die zugrunde liegende Quellseite nicht geändert hat. Wenn sich die Quelle für **Content-Sichtbarkeit wiederherstellen** jedoch ändert, führt unser System automatisch eine Aktualisierung durch, sodass AI Agents stets den aktuellen Inhalt erhalten. Dies liegt daran, dass wir niedrige Werte für die Cache-TTL (Time To Live) verwenden (in der Größenordnung von Minuten) und innerhalb dieses Zeitfensters jede Inhaltsaktualisierung auf Ihrer Site eine neue Optimierung auslöst. Bei Inhaltsmöglichkeiten wie **Hinzufügen LLM-freundlicher Zusammenfassungen** überwacht Adobe Brand Visibility die Quellseite auf Änderungen. Wenn eine Änderung erkannt wird, unterbrechen wir die Optimierung und kennzeichnen sie für eine menschliche Überprüfung, um Abweichungen beim Inhalt zwischen der für den Agent sichtbaren Seite und der für Menschen sichtbaren Seite zu verhindern. Um Aktualisierungen zu erkennen, verwendet Adobe Brand Visibility den `Last-Modified` HTTP-Antwort-Header der Quellseite. Jedes Mal, wenn eine Optimierung für eine Seite bereitgestellt wird, wird diese Kopfzeile überprüft, um festzustellen, ob sich der Quellinhalt seit der Bereitstellung des Vorschlags geändert hat. Wenn der `Last-Modified`-Header fehlt, wird die Optimierung übersprungen, da es kein zuverlässiges Signal gibt, um festzustellen, dass die Seite aktualisiert wurde.
+Wir stellen die optimierte Version Ihrer Seite aus dem Cache bereit, solange sich die zugrunde liegende Quellseite nicht geändert hat. Wenn sich die Quelle für **Content-Sichtbarkeit wiederherstellen** jedoch ändert, führt unser System automatisch eine Aktualisierung durch, sodass AI Agents stets den aktuellen Inhalt erhalten. Dies liegt daran, dass wir niedrige Werte für die Cache-TTL (Time To Live) verwenden (in der Größenordnung von Minuten) und innerhalb dieses Zeitfensters jede Inhaltsaktualisierung auf Ihrer Site eine neue Optimierung auslöst. Bei Inhaltsmöglichkeiten wie **Hinzufügen LLM-freundlicher Zusammenfassungen** überwacht Adobe Brand Visibility die Quellseite auf Änderungen. Wenn eine Änderung erkannt wird, unterbrechen wir die Optimierung und kennzeichnen sie für eine menschliche Überprüfung, um Abweichungen beim Inhalt zwischen der für den Agent sichtbaren Seite und der für Menschen sichtbaren Seite zu verhindern. Um Aktualisierungen zu erkennen, verwendet Adobe Brand Visibility den `Last-Modified` HTTP-Antwort-Header der Quellseite. Jedes Mal, wenn eine Optimierung für eine Seite bereitgestellt wird, wird dieser Header überprüft, um festzustellen, ob sich der Quellinhalt seit der Bereitstellung des Vorschlags geändert hat. Wenn der `Last-Modified`-Header fehlt, wird die Optimierung übersprungen, da es kein zuverlässiges Signal gibt, um festzustellen, dass die Seite aktualisiert wurde.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 F.: Muss ich meinen CDN-Cache bereinigen, um Optimierungen zu ermöglichen?
 
-Im Allgemeinen nein. Die Bereinigung ist nur erforderlich, wenn eine Cache-Richtlinie auf CDN-Ebene die Bereitstellung veralteter Inhalte erzwingt, wobei der Service „Optimieren bei Edge&quot; umgangen wird. Bereinigen Sie in diesem Fall nach der Bereitstellung des Vorschlags den CDN-Cache nur für LLM-Traffic.
+Im Allgemeinen nicht. Die Bereinigung ist nur erforderlich, wenn eine Cache-Richtlinie auf CDN-Ebene die Bereitstellung veralteter Inhalte erzwingt, wobei der Service „Optimize at Edge“ umgangen wird. Bereinigen Sie in diesem Fall nach der Bereitstellung des Vorschlags den CDN-Cache nur für LLM-Traffic.
 
 F. Ist „Optimize at Edge“ nur für Sites gedacht, die Adobe Edge Delivery Service (EDS) verwenden?
 
