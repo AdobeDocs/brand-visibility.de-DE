@@ -25,7 +25,7 @@ ht-degree: 100%
   + [Dashboards – Überblick](/help/dashboards/dashboards-overview.md)
   + [KI-Sichtbarkeit](/help/dashboards/ai-visibility.md)
   + [Prompt-Verwaltung](/help/dashboards/prompt-management.md)
-  + Markensichtbarkeit{#brand-visibility}
+  + Brand Visibility{#brand-visibility}
     + [Überblick über Brand Visibility](/help/dashboards/brand-visibility-overview.md)
     + [Markenpräsenz (bereitgestellt von Semrush)](/help/dashboards/brand-presence-semrush.md)
     + [Markenpräsenz (Testversion)](/help/dashboards/brand-presence-trial.md)
