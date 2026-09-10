@@ -49,7 +49,7 @@ Es gibt zwei Möglichkeiten, CloudFront für „Optimize at Edge“ zu konfiguri
 
 ## Option 1: Geführtes Setup in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502240/?captions=ger&quality=12&learn=on){transcript=true}
 
 1. Öffnen Sie die **CDN-Konfiguration** für die URL, die Sie konfigurieren möchten.
 2. Wählen Sie unter **Optimierungen für AI Agents bereitstellen** bei Bedarf die Option **Aktivieren** aus.

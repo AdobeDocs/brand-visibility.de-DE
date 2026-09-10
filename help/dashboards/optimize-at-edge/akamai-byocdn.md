@@ -47,7 +47,7 @@ Es gibt zwei Möglichkeiten, Akamai für „Optimize at Edge“ zu konfigurieren
 
 ## Option 1: Geführtes Setup in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3497578/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3497594/?captions=ger&quality=12&learn=on){transcript=true}
 
 Für das geführte Setup ist ein Akamai EdgeGrid-API-Client in Ihrem eigenen Akamai-Konto erforderlich, mit Zugriff des Typs **Property Manager (PAPI) – READ-WRITE** auf die Gruppe und den Vertrag der Zieleigenschaft sowie die Berechtigung zum Aktivieren von Eigenschaftsversionen in Akamai-Staging und -Produktion. Adobe Brand Visibility verwendet diese Anmeldedaten nur für das Setup und speichert sie nicht.
 
