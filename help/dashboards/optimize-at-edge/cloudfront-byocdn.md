@@ -4,25 +4,15 @@ description: Erfahren Sie, wie Sie CloudFront BYOCDN für „Optimize at Edge“
 feature: Opportunities
 autotag-review: '2026-07-15T17:46:25.674Z'
 TQID: 'https://experienceleague.adobe.com/yIEUTzlnvOX-WBf276KQcAN8sGYDpZNVibJt024VMWU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-  - id: e0828736-236a-487b-a478-5a635455eadc
-subfeature_v2:
-  - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
-  - id: e06fae5f-830b-4222-a469-b5e148d36465
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-topic_v2:
-  - id: c1579802-ddd4-4214-8a91-97b2066abe11
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3aid: e0828736-236a-487b-a478-5a635455eadc
+subfeature_v2: id: d23587d6-14d6-4e3f-9ee1-cc18623832e1id: e06fae5f-830b-4222-a469-b5e148d36465
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+topic_v2: id: c1579802-ddd4-4214-8a91-97b2066abe11id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 2589
-ht-degree: 98%
+ht-degree: 100%
 
 ---
 
@@ -40,16 +30,16 @@ Stellen Sie vor dem Einrichten der CloudFront-Konfiguration sicher, dass Sie üb
 * Einen API-Schlüssel für Edge Optimize, der von der Adobe Brand Visibility-Benutzeroberfläche abgerufen wurde. Die einzelnen Schritte finden Sie unter [Abrufen Ihrer API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#production-api-key).
 * (Optional) Weitere Informationen zum Staging-Routing finden Sie unter [Staging-API-Schlüssel](/help/dashboards/optimize-at-edge/retrieve-api-keys.md#staging-api-key-optional).
 
-## Einrichtungsoptionen
+## Setup-Optionen
 
 Es gibt zwei Möglichkeiten, CloudFront für „Optimize at Edge“ zu konfigurieren:
 
-* [**Option 1: Geführte Einrichtung in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility) - Verwenden Sie Adobe Brand Visibility, um die Routing-Konfiguration bereitzustellen.
-* [**Option 2: Manuelles Setup**](#option-2-manual-setup) - Konfigurieren des Routings in der AWS-Konsole.
+* [**Option 1 – Geführtes Setup in Adobe Brand Visibility (empfohlen)**](#option-1-guided-setup-in-adobe-brand-visibility): Verwenden Sie Adobe Brand Visibility, um die Routing-Konfiguration bereitzustellen.
+* [**Option 2 – Manuelles Setup**](#option-2-manual-setup): Konfigurieren Sie das Routing in der AWS-Konsole.
 
 ## Option 1: Geführtes Setup in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502240/?captions=ger&quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502224/?quality=12&learn=on){transcript=true}
 
 1. Öffnen Sie die **CDN-Konfiguration** für die URL, die Sie konfigurieren möchten.
 2. Wählen Sie unter **Optimierungen für AI Agents bereitstellen** bei Bedarf die Option **Aktivieren** aus.
@@ -63,7 +53,7 @@ Es gibt zwei Möglichkeiten, CloudFront für „Optimize at Edge“ zu konfiguri
 
 >[!NOTE]
 >
->Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie von Ihrem Adobe-Account-Team oder per E-Mail [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
+>Geführtes Setup ist als Funktion mit frühzeitigem Zugriff für geeignete Konten verfügbar. Unterstützung beim Onboarding erhalten Sie bei Ihrem Adobe-Account-Team oder per E-Mail an [abv-at-edge@adobe.com](mailto:abv-at-edge@adobe.com).
 
 ## Option 2: Manuelles Setup
 

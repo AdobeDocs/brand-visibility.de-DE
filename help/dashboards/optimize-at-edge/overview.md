@@ -4,30 +4,15 @@ description: Erfahren Sie, wie Sie in Adobe Brand Visibility Optimierungen in CD
 feature: Opportunities
 autotag-review: '2026-07-15T18:10:00.249Z'
 TQID: 'https://experienceleague.adobe.com/nRq5punuSnNb4XXIJzkO1NGF66tsyN1rdt-O9dd8tmU'
-product_v2:
-  - id: d830747e-f8f3-4fce-8eff-d53b333b1639
-feature_v2:
-  - id: d1956731-2adb-4bb7-8301-2b239254ac72
-  - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
-  - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
-subfeature_v2:
-  - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
-  - id: a6256a78-8814-462c-9627-86699b39cee1
-  - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
-  - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-  - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-topic_v2:
-  - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
-  - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-  - id: e9001ce2-5245-4a8e-8601-dd958009072f
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+product_v2: id: d830747e-f8f3-4fce-8eff-d53b333b1639
+feature_v2: id: d1956731-2adb-4bb7-8301-2b239254ac72id: e1b649f0-0a61-46e4-9082-64d5cb2576c6id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+subfeature_v2: id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021id: a6256a78-8814-462c-9627-86699b39cee1id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64fid: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+role_v2: id: c66ffd68-0f65-42bb-aa23-b4020f12e0bdid: f8a45b24-4be7-4f1b-909b-60d06b483a20id: b69b2659-1057-424e-8fc5-ed9e016dc554
+topic_v2: id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1id: e1e0219c-f879-479f-8427-888ed2a6e9c2id: e9001ce2-5245-4a8e-8601-dd958009072fid: eddd9b14-83bd-4ff4-9072-54a4a484abb7
 source-git-commit: 5fccad27de627c8685a0cfe51de3ce78205ab8e2
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: 3288
-ht-degree: 96%
+ht-degree: 100%
 
 ---
 
@@ -125,7 +110,7 @@ In der folgenden Tabelle sind Möglichkeiten aufgeführt, die das Agent-basierte
 
 Die Browser-Erweiterung [Content Visibility Checker](https://chromewebstore.google.com/detail/ai-content-visibility-che/jbjngahjjdgonbeinjlepfamjdmdcbcc) zeigt, auf wie viele Inhalte Ihrer Web-Seiten LLMs zugreifen können und was verborgen bleibt. Dieses Tool wurde als kostenloses und eigenständiges Diagnose-Tool entwickelt und erfordert keine Produktlizenz oder Einrichtung.
 
-Mit einem einzigen Klick können Sie die Maschinenlesbarkeit jeder Site bewerten. Sie können direkt vergleichen, was AI Agents bzw. menschliche Benutzende sehen, und abschätzen, wie viel Inhalt mithilfe von Adobe Brand Visibility sichtbar gemacht werden könnte. Auf der Seite [Kann KI Ihre Website lesen?](https://business.adobe.com/de/blog/introducing-the-llm-optimizer-chrome-extension) finden Sie für weitere Informationen.
+Mit einem einzigen Klick können Sie die Maschinenlesbarkeit jeder Site bewerten. Sie können direkt vergleichen, was AI Agents bzw. menschliche Benutzende sehen, und abschätzen, wie viel Inhalt mithilfe von Adobe Brand Visibility sichtbar gemacht werden könnte. Auf der Seite [Kann KI Ihre Website lesen?](https://business.adobe.com/blog/introducing-the-llm-optimizer-chrome-extension) finden Sie für weitere Informationen.
 
 ## Details zu einzelnen Möglichkeiten
 
@@ -243,12 +228,12 @@ Wenn Sie auf **Optimierungen bereitstellen** klicken, bevor Sie die erforderlich
 
 F: Was passiert, wenn der Inhalt an der Quelle aktualisiert wird?
 
-Wir stellen die optimierte Version Ihrer Seite aus dem Cache bereit, solange sich die zugrunde liegende Quellseite nicht geändert hat. Wenn sich die Quelle für **Content-Sichtbarkeit wiederherstellen** jedoch ändert, führt unser System automatisch eine Aktualisierung durch, sodass AI Agents stets den aktuellen Inhalt erhalten. Dies liegt daran, dass wir niedrige Werte für die Cache-TTL (Time To Live) verwenden (in der Größenordnung von Minuten) und innerhalb dieses Zeitfensters jede Inhaltsaktualisierung auf Ihrer Site eine neue Optimierung auslöst. Bei Inhaltsmöglichkeiten wie **Hinzufügen LLM-freundlicher Zusammenfassungen** überwacht Adobe Brand Visibility die Quellseite auf Änderungen. Wenn eine Änderung erkannt wird, unterbrechen wir die Optimierung und kennzeichnen sie für eine menschliche Überprüfung, um Abweichungen beim Inhalt zwischen der für den Agent sichtbaren Seite und der für Menschen sichtbaren Seite zu verhindern. Um Aktualisierungen zu erkennen, verwendet Adobe Brand Visibility den `Last-Modified` HTTP-Antwort-Header der Quellseite. Jedes Mal, wenn eine Optimierung für eine Seite bereitgestellt wird, wird diese Kopfzeile überprüft, um festzustellen, ob sich der Quellinhalt seit der Bereitstellung des Vorschlags geändert hat. Wenn der `Last-Modified`-Header fehlt, wird die Optimierung übersprungen, da es kein zuverlässiges Signal gibt, um festzustellen, dass die Seite aktualisiert wurde.
+Wir stellen die optimierte Version Ihrer Seite aus dem Cache bereit, solange sich die zugrunde liegende Quellseite nicht geändert hat. Wenn sich die Quelle für **Content-Sichtbarkeit wiederherstellen** jedoch ändert, führt unser System automatisch eine Aktualisierung durch, sodass AI Agents stets den aktuellen Inhalt erhalten. Dies liegt daran, dass wir niedrige Werte für die Cache-TTL (Time To Live) verwenden (in der Größenordnung von Minuten) und innerhalb dieses Zeitfensters jede Inhaltsaktualisierung auf Ihrer Site eine neue Optimierung auslöst. Bei Inhaltsmöglichkeiten wie **Hinzufügen LLM-freundlicher Zusammenfassungen** überwacht Adobe Brand Visibility die Quellseite auf Änderungen. Wenn eine Änderung erkannt wird, unterbrechen wir die Optimierung und kennzeichnen sie für eine menschliche Überprüfung, um Abweichungen beim Inhalt zwischen der für den Agent sichtbaren Seite und der für Menschen sichtbaren Seite zu verhindern. Um Aktualisierungen zu erkennen, verwendet Adobe Brand Visibility den `Last-Modified` HTTP-Antwort-Header der Quellseite. Jedes Mal, wenn eine Optimierung für eine Seite bereitgestellt wird, wird dieser Header überprüft, um festzustellen, ob sich der Quellinhalt seit der Bereitstellung des Vorschlags geändert hat. Wenn der `Last-Modified`-Header fehlt, wird die Optimierung übersprungen, da es kein zuverlässiges Signal gibt, um festzustellen, dass die Seite aktualisiert wurde.
 <!--As there is no universal TTL that fits every site, we can configure this TTL based on your cache invalidation rules to ensure both systems stay in sync.-->
 
 F.: Muss ich meinen CDN-Cache bereinigen, um Optimierungen zu ermöglichen?
 
-Im Allgemeinen nein. Die Bereinigung ist nur erforderlich, wenn eine Cache-Richtlinie auf CDN-Ebene die Bereitstellung veralteter Inhalte erzwingt, wobei der Service „Optimieren bei Edge&quot; umgangen wird. Bereinigen Sie in diesem Fall nach der Bereitstellung des Vorschlags den CDN-Cache nur für LLM-Traffic.
+Im Allgemeinen nicht. Die Bereinigung ist nur erforderlich, wenn eine Cache-Richtlinie auf CDN-Ebene die Bereitstellung veralteter Inhalte erzwingt, wobei der Service „Optimize at Edge“ umgangen wird. Bereinigen Sie in diesem Fall nach der Bereitstellung des Vorschlags den CDN-Cache nur für LLM-Traffic.
 
 F. Ist „Optimize at Edge“ nur für Sites gedacht, die Adobe Edge Delivery Service (EDS) verwenden?
 
