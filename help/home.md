@@ -283,4 +283,4 @@ CARDS
 
 ## Zusätzliche Ressourcen
 
-Kurze, praxisnahe Video-Tutorials zu KI-Suche und zum Markensichtbarkeit in KI-Antworten finden Sie unter [Adobe Brand Visibility University](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/overview).
+Kurze, praxisnahe Video-Tutorials zu KI-Suche und zum Markensichtbarkeit in KI-Antworten finden Sie unter [Adobe Brand Visibility University](https://experienceleague.adobe.com/de/docs/brand-visibility-learn/tutorials/overview).
