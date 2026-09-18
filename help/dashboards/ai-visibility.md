@@ -715,8 +715,8 @@
 <target xml:lang="en-XX"><ph id="1" ctype="x-STRONG_EMPHASIS">**</ph>Verfolgen<ph id="2" ctype="x-STRONG_EMPHASIS">**</ph> – Fügt ein Thema (alle zugehörigen Prompts) oder einen einzelnen Prompt zu den Prompts hinzu, die Sie in LLM Optimizer aktiv überwachen, wodurch eine Wettbewerbslücke in einen Teil Ihrer laufenden Prompt-Strategie einbezogen wird.</target>
 </trans-unit>
 <trans-unit id="tu178" xml:space="preserve">
-<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">[</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
-<target xml:lang="en-XX">Weitere Informationen zur zugrunde liegenden Methodik für die KI-Sichtbarkeit und zu Datenquellen finden Sie unter <ph id="1" ctype="x-LINK">[</ph>Produktüberblick – Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
+<source xml:lang="en-US">For additional information about the underlying AI visibility methodology and data sources, see the <ph id="1" ctype="x-LINK">&lbrack;</ph>Semrush Enterprise AIO product overview<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</source>
+<target xml:lang="en-XX">Weitere Informationen zur zugrunde liegenden Methodik für die KI-Sichtbarkeit und zu Datenquellen finden Sie unter <ph id="1" ctype="x-LINK">&lbrack;</ph>Produktüberblick – Semrush Enterprise AIO<ph id="2" ctype="x-LINK">[#$tu179]</ph>.</target>
 </trans-unit>
 </body>
 </file>
