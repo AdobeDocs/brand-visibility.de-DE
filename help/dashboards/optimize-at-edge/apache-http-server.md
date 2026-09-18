@@ -6,19 +6,21 @@ autotag-review: '2026-09-04T18:58:13.878Z'
 TQID: 'https://experienceleague.adobe.com/aLGE49Om5xzB82qKeyhnRJADw5uCiKpV2ZQgPXH4Rqg'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: d1956731-2adb-4bb7-8301-2b239254ac72
+    internal-label: Administration
 subfeature_v2:
   - id: d23587d6-14d6-4e3f-9ee1-cc18623832e1
+    internal-label: CDN log forwarding
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
 workflow-type: tm+mt
-source-wordcount: 588
+source-wordcount: '588'
 ht-degree: 100%
-
 ---
-
 
 # Apache HTTP Server
 
@@ -41,7 +43,7 @@ Stellen Sie vor dem Einrichten der Apache-Routing-Regeln sicher, dass Sie über 
 
 Laden Sie die drei enthaltenen Edge Optimize-Dateien aus dem [Respository mit Optimize at Edge-Code-Beispielen](https://github.com/adobe/llmo-code-samples/tree/main/optimize-at-edge/apache) herunter und legen Sie sie in einem Verzeichnis auf Ihrem Apache-Server ab (z. B. `conf/oae/`):
 
-| Datei | Zweck |
+| File | Zweck |
 |------|---------|
 | `oae-routing.conf` | Erkennt KI-Bots, fügt die Edge Optimize-Header ein, leitet HTML-Seitenanfragen an das Backend weiter und richtet die Cache-Isolierung und das Failover ein. |
 | `oae-failover.conf` | Gibt die ursprüngliche Anfrage an Ihren Ursprung zurück, wenn Edge Optimize einen Fehler zurückgibt. |
