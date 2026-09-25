@@ -1,33 +1,37 @@
 ---
-title: YouTube-Sentiment-Analyse
+title: 'In: YouTube Visibility & Reputation Analysis'
 description: Erfahren Sie, wie Adobe Brand Visibility YouTube-Videos und Kommentare analysiert, um Empfehlungen zu generieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in KI-Suchergebnissen verbessern.
 feature: Opportunities
 autotag-review: '2026-07-15T18:00:20.630Z'
 TQID: 'https://experienceleague.adobe.com/qWlMzK13noSQULxakuUKHlDGZ-307yJjGJ4vsru2W6M'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1257
-ht-degree: 100%
-
+    internal-label: Content strategy
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1251'
+ht-degree: 85%
 ---
 
-
-# YouTube-Sentiment-Analyse
+# In: YouTube Visibility &amp; Reputation Analysis
 
 YouTube ist eine der einflussreichsten Plattformen zur Prägung der Wahrnehmung von Privatkundschaften und des Rufs von Marken. Wenn KI-Systeme auf Prompts zu Ihrer Marke reagieren, greifen sie immer häufiger auf YouTube-Videos als Quellen zurück, sodass die Art und Weise, wie Ihre Marke in diesen Inhalten thematisiert wird, direkte Auswirkungen auf die KI-generierten Antworten hat.
 
-Die Möglichkeit „YouTube-Sentiment-Analyse“ ist verfügbar, wenn YouTube-Videos als Zitierquelle für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Diese zitierten Videos und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Anschließend werden priorisierte Empfehlungen angezeigt, um die Wahrnehmung und Darstellung Ihrer Marke in KI-generierten Antworten zu verbessern.
+Die zitierte YouTube-Sichtbarkeits- und Reputationsanalyse wird angezeigt, wenn YouTube-Videos als Zitate für Eingabeaufforderungen in der Eingabeaufforderung im Markenpräsenz-Dashboard erkannt werden. Diese zitierten Videos und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Anschließend werden priorisierte Empfehlungen angezeigt, um die Wahrnehmung und Darstellung Ihrer Marke in KI-generierten Antworten zu verbessern.
 
 Ihre Marke wird hinsichtlich sechs Dimensionen analysiert:
 
@@ -38,14 +42,11 @@ Ihre Marke wird hinsichtlich sechs Dimensionen analysiert:
 - **Allgemeines Sentiment (Videos)**: Das allgemeine Sentiment zu Ihrer Marke im gesamten Videoinhalt.
 - **Gesamt-Sentiment (Kommentare)**: Das allgemeine Sentiment zu Ihrer Marke in allen Kommentaren.
 
->[!NOTE]
->Die YouTube-Sentiment-Analyse befindet sich derzeit in der Beta-Phase. Funktionen und Verfügbarkeit können sich im Zuge der Weiterentwicklung der Funktionalität ändern.
-
-![Dashboard der YouTube-Sentiment-Analyse](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
+![Cited YouTube Visibility &amp; Reputation Analysis Dashboard](/help/dashboards/opportunities/assets/youtube-sentiment-overview.png)
 
 ## Funktionsweise
 
-Adobe Brand Visibility überwacht YouTube-Videos, die von KI-Systemen für Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ zitiert werden. Wenn zitierte Videos erkannt werden, werden diese Videos und ihre Kommentare hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der Konkurrenz am Markt und der zugehörigen Marken verglichen, wiederkehrende Themen mit Auswirkungen auf das Sentiment werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken werden generiert.
+Adobe Brand Visibility überwacht YouTube-Videos, die von KI-Systemen für Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ zitiert werden. Wenn zitierte Videos erkannt werden, werden diese Videos und ihre Kommentare hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Es vergleicht die Performance Ihrer Marke mit anderen Marken auf dem Markt und den zugehörigen Marken, identifiziert wiederkehrende Themen, die das Sentiment fördern, und generiert Empfehlungen, um Wahrnehmungslücken zu schließen.
 
 Wenn für die Prompts in Ihrem Prompt-Set keine YouTube-Videos zitiert werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 
@@ -74,7 +75,6 @@ Die Tabelle **Quellen** zeigt die YouTube-Videos an, auf denen der Vorschlag bas
 
 - **Video**: Titel des YouTube-Videos und Link dorthin.
 - **Kanal**: Der YouTube-Kanal, auf dem das Video veröffentlicht wurde.
-- **Interaktion**: Interaktionsstufe (niedrig, mittel, hoch).
 - **Markenerwähnungen**: Anzahl der Erwähnungen Ihrer Marke im Vergleich zur Gesamtanzahl der Erwähnungen im Video.
 - **Share of Voice**: Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Video.
@@ -87,15 +87,15 @@ Die Registerkarte **Leistung** bietet eine detaillierte Aufschlüsselung der Lei
 
 ### Marktsituation
 
-Vergleicht die Leistung Ihrer Marke mit zugehörigen Marken und der Konkurrenz am Markt auf der Grundlage von Erwähnungen.
+Marktlandschaft: Vergleich mit anderen Marken auf dem Markt basierend auf Erwähnungen
 
 ![Marktsituation](/help/dashboards/opportunities/assets/youtube-sentiment-market-landscape.png)
 
 Folgendes wird angezeigt:
 
-- **Markenerwähnungen in Videos**: Ihr Share of Voice im Vergleich zu zugehörigen Marken und der Konkurrenz am Markt.
+- **Markenerwähnung in Videos** - Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken auf dem Markt.
 - **Markenerwähnungen in Kommentaren**: Gleicher Vergleich in Kommentarinhalten.
-- **Markt-Tracking**: Ein filterbares Diagramm, in dem Sie bis zu fünf Marken der Konkurrenz auswählen können, um Share of Voice über Videos und Kommentare hinweg zu vergleichen.
+- **Market Tracking** - Ein filterbares Diagramm, in dem Sie bis zu fünf andere Marken auswählen können, um Share of Voice über Videos und Kommentare hinweg zu vergleichen.
 
 ### Sentiment-Analyse
 
@@ -109,7 +109,6 @@ Eine detaillierte Tabelle der analysierten YouTube-Videos mit den folgenden Spal
 
 - **Video**: Titel des YouTube-Videos und Link dorthin.
 - **Kanal**: Der YouTube-Kanal, auf dem das Video veröffentlicht wurde.
-- **Interaktion**: Interaktionsstufe (niedrig, mittel, hoch).
 - **Markenerwähnungen**: Anzahl der Erwähnungen Ihrer Marke im Vergleich zur Gesamtanzahl der Erwähnungen im Video.
 - **Share of Voice**: Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Video.
@@ -136,9 +135,9 @@ Die Tabelle **Themen** wird in der gleichen Leistungsansicht wie die Tabelle „
 
 ## Ausprobieren in der Demo
 
-Probieren Sie die Möglichkeit „YouTube-Sentiment-Analyse“ in der Frescopa-Demoumgebung aus.
+Sehen Sie sich die zitierte Opportunity der Sichtbarkeits- und Reputationsanalyse von YouTube in Aktion an, indem Sie die Demo-Umgebung von Frescopa verwenden.
 
-[„YouTube-Sentiment-Analyse“ in der Frescopa-Demo ansehen](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
+[Entworfene YouTube-Sichtbarkeits- und Reputationsanalyse in der Frescopa-Demo anzeigen](https://play.bv.now/org/demo-org/opportunities/youtube-analysis/971280f5-6a07-4506-85bf-d7419dca9803?siteId=frescopa-demo)
 
 ## Häufig gestellte Fragen
 
@@ -162,9 +161,9 @@ Share of Voice ist der prozentuale Anteil der Marke an der Gesamtanzahl der Mark
 
 KI-Zitierungen zeigen, wie viele KI-Antworten ein bestimmtes Video zitierten. Höhere KI-Zitierungszahlen zeigen an, dass das Video von KI-Systemen aktiv verwendet wird, wenn Antworten zu verwandten Themen generiert werden. Das bedeutet, dass das Sentiment in diesen Videos für die KI-Darstellung Ihrer Marke besonders wichtig ist.
 
-**Wie wird die Konkurrenz am Markt identifiziert?**
+**Wie werden andere Marken auf dem Markt identifiziert?**
 
-Die Konkurrenz wird automatisch anhand der Branche Ihrer Marke und der in den analysierten Inhalten am häufigsten erwähnten Marken identifiziert. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
+Andere Marken auf dem Markt werden automatisch anhand der Branche Ihrer Marke und der Marken identifiziert, die im analysierten Inhalt am häufigsten erwähnt werden. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
 
 **Wie oft wird die Analyse aktualisiert?**
 

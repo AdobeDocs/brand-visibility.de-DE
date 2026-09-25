@@ -6,26 +6,34 @@ autotag-review: '2026-07-15T18:08:26.657Z'
 TQID: 'https://experienceleague.adobe.com/nEVOXJiQZIqfs2Q-tpA3DeiBNwpZAjhMSyIVuNlACdM'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ef4e63f5-cb4d-462d-bf9a-1f617edf2a3a
+    internal-label: Optimize at edge
 subfeature_v2:
   - id: bbfc1b77-44c5-4fe8-b65f-ec160fe0d021
+    internal-label: Content optimization
   - id: a6256a78-8814-462c-9627-86699b39cee1
+    internal-label: Commerce
   - id: e0ec491f-fe51-42b6-801c-1c0dfcc0e64f
+    internal-label: Technical GEO
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1270
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1343'
+ht-degree: 77%
 ---
-
 
 # Optimierungsmöglichkeiten
 
@@ -56,15 +64,16 @@ Nachfolgend finden Sie eine Tabelle der derzeit unterstützten Möglichkeiten:
 | [Content-Sichtbarkeit wiederherstellen](/help/dashboards/opportunities/recover-content-visibility.md) | Technische GEO | Kennzeichnet Seiten, auf denen kritische Inhalte vor AI Agents verborgen sind. Zeigt betroffene URLs und erwartete Inhalte an, die sichtbar gemacht werden können. | Rendern Sie die Seiten mit „Optimize at Edge“ auf der CDN-Ebene vorab, damit mehr Inhalt für AI Agents ohne JavaScript-Ausführung verfügbar ist. |
 | [Hinzufügen von Inhaltsverzeichnissen](/help/dashboards/opportunities/add-table-of-contents.md) | Technische GEO | Erkennt Seiten, denen eine klare strukturelle Organisation oder Orientierung bietende Überschriften fehlen, was es AI Agents erschwert, Inhalte zu analysieren und Benutzeranfragen zuzuordnen. Zeigt betroffene URLs an und wo ein strukturiertes Inhaltsverzeichnis empfohlen wird. | Überprüfen Sie das vorgeschlagene strukturierte Inhaltsverzeichnis mit über Anker verknüpften Überschriften, die die Hauptabschnitte der Seite widerspiegeln, und stellen Sie es mit „Optimize at Edge“ am CDN-Edge bereit, sodass ein Inhaltsverzeichnis in das HTML eingefügt wird. Dies verbessert die Seitenstruktur, damit Modelle relevante Abschnitte einfacher extrahieren, zuordnen und zitieren können. |
 | [Wikipedia-Analyse](/help/dashboards/opportunities/wikipedia-analysis.md) | Offsite | Analysiert die Wikipedia-Seite Ihres Unternehmens im Vergleich zur Branchenkonkurrenz hinsichtlich Referenzen, Abschnitten, Inhaltslänge, Bildern und Vollständigkeit der Infobox. Ermittelt konkrete Lücken, bei denen Ihre Seite unter Branchen-Benchmarks fällt. | Lesen Sie die KI-generierten strategischen Empfehlungen, um Ihre Wikipedia-Präsenz zu verbessern, unter anderem durch Hinzufügen von Referenzen, Anreichern der Infobox, Erweitern von Abschnitten und Verbessern der Artikelqualität. |
-| [YouTube-Sentiment-Analyse (Beta)](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | Offsite, Social Media und Community | Analysiert YouTube-Videos, die für das Markenpräsenz-Prompt-Set für Markenerwähnungen, Sentiment, Share of Voice und wiederkehrende Themen zitiert werden. Wird nur angezeigt, wenn YouTube-Videos als Grundlage für Zitierungen für Ihr Prompt-Set ermittelt werden. | Lesen Sie die priorisierten Empfehlungen zur Verbesserung der Markenwahrnehmung in allen YouTube-Inhalten, einschließlich empfohlener Maßnahmen und der für deren Implementierung zuständigen Teams. |
-| [Reddit-Sentiment-Analyse (Beta)](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | Offsite, Social Media und Community | Analysiert Reddit-Threads, die für das Markenpräsenz-Prompt-Set für Markenerwähnungen, Sentiment, Share of Voice und wiederkehrende Themen zitiert werden. Wird nur angezeigt, wenn Reddit-Threads als Grundlage für Zitierungen für Ihr Prompt-Set ermittelt werden. | Lesen Sie die priorisierten Empfehlungen zur Verbesserung der Markenwahrnehmung in allen Reddit-Inhalten, einschließlich empfohlener Maßnahmen und der für deren Implementierung zuständigen Teams. |
-| [Sentiment-Analyse von Zitierungen (Beta)](/help/dashboards/opportunities/cited-sentiment-analysis.md) | Offsite, Social Media und Community | Analysiert die am häufigsten zitierten URLs, die für das Markenpräsenz-Prompt-Set für Markenerwähnungen, Sentiment, Share of Voice und wiederkehrende Themen zitiert werden. | Lesen Sie die priorisierten Empfehlungen zur Verbesserung der Markenwahrnehmung auf allen Seiten, die KI-Systeme beim Beantworten von Prompts zu Ihrer Marke am häufigsten zitieren. |
+| [Zitierte Analyse der Sichtbarkeit und Reputation von YouTube](/help/dashboards/opportunities/youtube-sentiment-analysis.md) | Offsite, Social Media und Community | Analysiert YouTube-Videos, die von KI-Engines für die Eingabeaufforderung zum Markenpräsenz zitiert werden. Diese Opportunity misst, wie Ihre Marke erwähnt, dargestellt und mit anderen Marken auf dem Markt über Markenerwähnung, Sentiment, Share of Voice und wiederkehrende Themen gestapelt wird. Wird nur angezeigt, wenn YouTube-Videos als Zitate erkannt werden. | Überprüfen Sie priorisierte Empfehlungen, um zu stärken, wie Ihre Marke in den Videos, die die KI zitiert, mit vorgeschlagenen Aktionen und den verantwortlichen Teams angezeigt wird. |
+| [zitierte Reddit-Sichtbarkeits- und Reputationsanalyse](/help/dashboards/opportunities/reddit-sentiment-analysis.md) | Offsite, Social Media und Community | Analysiert Reddit-Threads, die von KI-Engines für die Markenpräsenz-Eingabeaufforderung zitiert werden. Diese Opportunity misst, wie Ihre Marke erwähnt, dargestellt und mit anderen Marken auf dem Markt über Markenerwähnung, Sentiment, Share of Voice und wiederkehrende Themen gestapelt wird. Erscheint nur, wenn Reddit-Threads als Zitate erkannt werden. | Überprüfen Sie priorisierte Empfehlungen, um zu stärken, wie Ihre Marke in den von der KI zitierten Threads mit empfohlenen Aktionen und den verantwortlichen Teams angezeigt wird. |
+| [Zitierte Webquellen - Sichtbarkeit und Reputationsanalyse](/help/dashboards/opportunities/cited-sentiment-analysis.md) | Offsite, Social Media und Community | Analysiert die Web-Seiten, die KI-Engines am häufigsten für Ihre Markenpräsenz-Eingabeaufforderung auflisten. Es prüft, ob diese Seiten Ihre Marke vollständig und günstig repräsentieren und wo Sie Zitate entweder korrigieren, verstärken oder verdienen können. Bewertet Markenerwähnung, Share of Voice und wiederkehrende Themen auf den von höchster Autorität zitierten Seiten. | Überprüfen Sie priorisierte Empfehlungen, um mit empfohlenen Aktionen und den verantwortlichen Teams zu verdeutlichen, wie Ihre Marke auf den Seiten der KI-Sites angezeigt wird. |
 | [Anreichern von Produktkatalogen (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Inhalte (Onsite), Adobe Commerce | Identifiziert Commerce-Katalogprodukte, deren Namen oder Beschreibungen zu generisch, technisch kompakt oder zweideutig sind, als dass LLMs sie interpretieren könnten. Zeigt ausgewertete PDPs, den Kontext des Agent-basierten Traffics sowie KI-generierte narrative Anreicherungen an. | Überprüfen und bearbeiten Sie vorgeschlagene Produktnamen und -beschreibungen und stellen Sie dann Optimierungen bereit, um Aktualisierungen direkt in Ihrem Adobe Commerce-Katalog zu veröffentlichen (mit Rollback über „Korrigierte Vorschläge“). |
 | [Anreichern von Produktdetailseiten](/help/dashboards/opportunities/enrich-product-detail-pages.md) | Technische GEO, Adobe Commerce | Vergleicht für Adobe Commerce-Storefronts die vollständigen Katalogdaten mit den Daten, auf die AI Agents auf der jeweiligen Produktdetailseite zugreifen können. Zeigt Produktdetailseiten auf, bei denen Varianten, Spezifikationen, Attribute und zugehörige Katalogfelder im für Agents sichtbaren HTML fehlen, priorisiert nach Agent-basiertem Traffic. | Hebt wiederherstellbare Kataloginformationen hervor, die in der Agent-Ansicht fehlen, und erläutert, warum diese für die LLM-gestützte Produktsuche wichtig sind; Bereitstellung mit „Optimize at Edge“, um Agent-basiertem Traffic am CDN-Edge eine vollständig vorab gerenderte, KI-freundliche HTML-Momentaufnahme bereitzustellen, sodass AI Agents umfangreichen Produktkontext aus Ihrem Katalog erhalten, ohne dass CMS- oder Katalogänderungen erforderlich sind. |
 
 ## Arbeitsbereich „Möglichkeiten“
 
-Wenn Sie sich entscheiden, eine Möglichkeit zu nutzen, können Sie im [Arbeitsbereich „Möglichkeiten“](/help/dashboards/opportunities/opportunity-workspace.md) die daraus resultierende Optimierungsinitiative planen, umsetzen und nachverfolgen.Hier werden verwandte Möglichkeiten in Strategien zusammengefasst, sodass Sie mit der Engine zur Wirkungsmessung die Eigentümerschaft zuweisen, den Fortschritt überwachen und Ergebnisse messen können.
+Sobald Sie sich entscheiden, eine Opportunity zu ergreifen,
+[Opportunity Workspace](/help/dashboards/opportunities/opportunity-workspace.md) ist der Ort, an dem Sie die resultierende Optimierungsinitiative planen, ausführen und verfolgen. Es gruppiert verwandte Opportunitys, sodass Sie mit der Impact Measurement-Engine Eigentümerrechte zuweisen, den Fortschritt überwachen und Ergebnisse messen können.
 
 ## Automatische Optimierung {#auto-optimization}
 
@@ -78,7 +87,8 @@ As stated above, the content visibility opportunity, flags pages where key conte
 
 ### Weitere Tools
 
-Die [LLM-Sichtbarkeitsprüfung](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc) ist eine Chrome-Erweiterung, mit der Sie genau sehen können, auf welche Teile Ihrer Web-Seiteninhalte LLMs zugreifen können und was ihnen verborgen bleibt. Dieses Tool wurde als kostenloses und eigenständiges Diagnose-Tool entwickelt und erfordert keine Produktlizenz oder Einrichtung. Mit einem einzigen Klick können Benutzende die Maschinenlesbarkeit jeder Site bewerten und vergleichen, was AI Agents angezeigt wird und was menschlichen Benutzenden angezeigt wird. Außerdem bietet das Tool eine Schätzung, in welchem Umfang Inhalte mithilfe von Adobe Brand Visibility sichtbar gemacht werden könnten.
+Der [LLM-Sichtbarkeitsprüfer](https://chromewebstore.google.com/detail/is-your-webpage-citable/jbjngahjjdgonbeinjlepfamjdmdcbcc)
+ist eine Chrome-Erweiterung, mit der Sie genau sehen können, auf wie viel Ihrer Webseiteninhalte LLMs zugreifen können und was verborgen bleibt. Dieses Tool wurde als kostenloses und eigenständiges Diagnose-Tool entwickelt und erfordert keine Produktlizenz oder Einrichtung. Mit einem einzigen Klick können Benutzende die Maschinenlesbarkeit jeder Site bewerten und vergleichen, was AI Agents angezeigt wird und was menschlichen Benutzenden angezeigt wird. Außerdem bietet das Tool eine Schätzung, in welchem Umfang Inhalte mithilfe von Adobe Brand Visibility sichtbar gemacht werden könnten.
 
 <!--
 | Detect Missing Hreflang | Content (Onsite)| Flags pages missing hreflang attributes. Provides affected URLs and expected coverage by language/region.| Implement hreflang tags to indicate correct localized versions. |

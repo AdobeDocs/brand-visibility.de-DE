@@ -1,33 +1,37 @@
 ---
-title: Sentiment-Analyse von Zitierungen
+title: Analyse der Sichtbarkeit und Reputation zitierter Web-Quellen
 description: Erfahren Sie, wie Adobe Brand Visibility die am häufigsten zitierten URLs analysiert, um Empfehlungen zu generieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in KI-Suchergebnissen verbessern.
 feature: Opportunities
 autotag-review: '2026-07-15T17:45:11.828Z'
 TQID: 'https://experienceleague.adobe.com/B-gDBklZ7XjMCQx-HaYx8H8yr9eZbXBvuRTAUfqJ-QU'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
   - id: ab7fdb62-bd53-4cfd-8c2c-169f7e47f20e
+    internal-label: Brand intelligence
 subfeature_v2:
   - id: cd42f7fa-7c4e-41cf-ba86-6e0de16ed456
+    internal-label: Market intelligence
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1032
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1041'
+ht-degree: 83%
 ---
 
-
-# Sentiment-Analyse von Zitierungen
+# Analyse der Sichtbarkeit und Reputation zitierter Web-Quellen
 
 Wenn KI-Systeme Fragen zu Ihrer Marke beantworten, greifen sie auf eine Reihe von häufig zitierten URLs zurück – Web-Seiten von Drittanbietern, auf die in KI-generierten Antworten häufig verwiesen wird. Wie Ihre Marke auf diesen Seiten dargestellt wird, beeinflusst direkt, wie KI-Systeme sie den Benutzenden präsentieren.
 
-Die Möglichkeit „Sentiment-Analyse von Zitierungen“ analysiert die am häufigsten zitierten URLs, die für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Es wertet Markenerwähnungen, Sentiment, Share of Voice und wiederkehrende Themen auf diesen Seiten aus. Anschließend werden priorisierte Empfehlungen angezeigt, um die Wahrnehmung Ihrer Marke in den Inhalten zu verbessern, auf die KI-Systeme am meisten zurückgreifen.
+Die Opportunity Visibility &amp; Reputation Analysis der zitierten Web-Quellen analysiert die am häufigsten zitierten URLs, die für Eingabeaufforderungen in Ihrem Markenpräsenz-Dashboard-Eingabeaufforderungssatz erkannt wurden. Es wertet Markenerwähnungen, Sentiment, Share of Voice und wiederkehrende Themen auf diesen Seiten aus. Anschließend werden priorisierte Empfehlungen angezeigt, um die Wahrnehmung Ihrer Marke in den Inhalten zu verbessern, auf die KI-Systeme am meisten zurückgreifen.
 
 Es werden vier Schlüsselmetriken angezeigt:
 
@@ -36,14 +40,11 @@ Es werden vier Schlüsselmetriken angezeigt:
 - **Markenerwähnungen (Seiten)**: Wie häufig Ihre Marke auf den analysierten Seiten erwähnt wird.
 - **Gesamt-Sentiment (Seiten)**: Das allgemeine Sentiment zu Ihrer Marke auf den analysierten Seiten.
 
->[!NOTE]
->Die Sentiment-Analyse von Zitierungen befindet sich derzeit in der Beta-Phase. Funktionen und Verfügbarkeit können sich im Zuge der Weiterentwicklung der Funktionalität ändern.
-
-![Dashboard der Sentiment-Analyse von Zitierungen](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Dashboard zur Sichtbarkeits- und Reputationsanalyse der zitierten Webquellen](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## Funktionsweise
 
-Adobe Brand Visibility identifiziert die am häufigsten zitierten URLs, die in KI-generierten Antworten auf Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ erwähnt werden. Diese Seiten werden hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der Konkurrenz am Markt verglichen, wiederkehrende Themen werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken auf den für KI-Systeme wichtigsten Seiten werden generiert.
+Adobe Brand Visibility identifiziert die am häufigsten zitierten URLs, die in KI-generierten Antworten auf Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ erwähnt werden. Diese Seiten werden hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Es vergleicht die Leistung Ihrer Marke mit anderen Marken auf dem Markt, identifiziert wiederkehrende Themen und generiert Empfehlungen, um Wahrnehmungslücken auf den Seiten zu schließen, die für KI-Systeme am wichtigsten sind.
 
 Wenn für die Prompts in Ihrem Prompt-Set keine zitierten URLs gefunden werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 
@@ -73,14 +74,14 @@ Die Registerkarte **Leistung** bietet eine detaillierte Aufschlüsselung der Lei
 
 ### Marktsituation
 
-Vergleicht die Leistung Ihrer Marke mit zugehörigen Marken und der Konkurrenz am Markt auf der Grundlage von Erwähnungen auf allen zitierten Seiten.
+Benchmarking gegenüber anderen Marken auf dem Markt auf der Grundlage der Häufigkeit der Co-Erwähnung.
 
 ![Marktsituation](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 Folgendes wird angezeigt:
 
-- **Markenerwähnungen auf Seiten**: Ihr Share of Voice im Vergleich zu zugehörigen Marken und der Konkurrenz am Markt.
-- **Markt-Tracking**: Ein filterbares Diagramm, in dem Sie bis zu fünf Marken der Konkurrenz auswählen können, um Share of Voice über analysierte Seiten hinweg zu vergleichen.
+- **Markenerwähnung auf Seiten** - Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken auf dem Markt.
+- **Market Tracking** - Ein filterbares Diagramm, in dem Sie bis zu fünf andere Marken auswählen können, um Share of Voice über analysierte Seiten hinweg zu vergleichen.
 
 ### Sentiment-Analyse
 
@@ -111,7 +112,7 @@ Durch Klicken auf **Details** auf einem beliebigen Thema wird ein detaillierter 
 
 ## Ausprobieren in der Demo
 
-Probieren Sie die Möglichkeit „Sentiment-Analyse von Zitierungen“ in der Frescopa-Demoumgebung aus. [„Sentiment-Analyse von Zitierungen“ in der Frescopa-Demo ansehen](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+Sehen Sie sich die Gelegenheit zur Analyse der Sichtbarkeit und Reputation der zitierten Web-Quellen in Aktion an, indem Sie die Demo-Umgebung von Frescopa verwenden - [Anzeigen der Sichtbarkeit und Reputationsanalyse der zitierten Web-Quellen in der Frescopa-Demo](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Häufig gestellte Fragen
 
@@ -135,9 +136,9 @@ Share of Voice ist der prozentuale Anteil der Marke an der Gesamtanzahl der Mark
 
 KI-Zitierungen zeigen, wie viele KI-Antworten eine bestimmte Seite zitierten. Höhere KI-Zitierungszahlen zeigen an, dass die Seite von KI-Systemen aktiv verwendet wird, wenn Antworten zu verwandten Themen generiert werden. Das bedeutet, dass das Sentiment auf diesen Seiten für die KI-Darstellung Ihrer Marke besonders wichtig ist.
 
-**Wie wird die Konkurrenz am Markt identifiziert?**
+**Wie werden andere Marken auf dem Markt identifiziert?**
 
-Die Konkurrenz wird automatisch anhand der Branche Ihrer Marke und der auf den analysierten Seiten am häufigsten erwähnten Marken identifiziert. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
+Andere Marken auf dem Markt werden automatisch anhand der Branche Ihrer Marke und der Marken identifiziert, die auf den analysierten Seiten am häufigsten erwähnt werden. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
 
 **Wie oft wird die Analyse aktualisiert?**
 
