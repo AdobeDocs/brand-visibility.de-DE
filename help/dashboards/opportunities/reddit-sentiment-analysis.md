@@ -1,32 +1,35 @@
 ---
-title: Reddit-Sentiment-Analyse
+title: 'In: Reddit Visibility & Reputation Analysis'
 description: Erfahren Sie, wie Adobe Brand Visibility Reddit-Threads analysiert, um Empfehlungen zu generieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in KI-Suchergebnissen verbessern.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: e1b649f0-0a61-46e4-9082-64d5cb2576c6
+    internal-label: Opportunities
 subfeature_v2:
   - id: fe92ae96-fc87-4fea-96a0-adc06310d4f4
+    internal-label: Offsite
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
-workflow-type: ht
-source-wordcount: 1165
-ht-degree: 100%
-
+    internal-label: Insights
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+workflow-type: tm+mt
+source-wordcount: '1138'
+ht-degree: 84%
 ---
 
-
-# Reddit-Sentiment-Analyse
+# In: Reddit Visibility &amp; Reputation Analysis
 
 Reddit ist eine wichtige Datenquelle für Large Language Models. Wenn Benutzende KI-Assistenten über Ihre Marke befragen, werden die Antworten durch das Reddit-Inhalts-Sentiment beeinflusst. Wie über Ihre Marke in Subreddits diskutiert wird, beeinflusst direkt, wie KI-Systeme sie wahrnehmen und in den generierten Antworten präsentieren.
 
-Die Möglichkeit „Reddit-Sentiment-Analyse“ ist verfügbar, wenn Reddit-Threads als Zitierquelle für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Diese zitierten Threads und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Anschließend zeigt die Möglichkeit priorisierte Empfehlungen an, um die Wahrnehmung und Zitierung Ihrer Marke von KI-Systemen zu verbessern.
+Die Gelegenheit zur Analyse der Sichtbarkeit und Reputation von Reddit wird angezeigt, wenn Reddit-Threads als Zitate für Eingabeaufforderungen in der Eingabeaufforderung im Markenpräsenz-Dashboard erkannt werden. Diese zitierten Threads und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Anschließend zeigt die Möglichkeit priorisierte Empfehlungen an, um die Wahrnehmung und Zitierung Ihrer Marke von KI-Systemen zu verbessern.
 
 Ihre Marke wird hinsichtlich vier Dimensionen analysiert:
 
@@ -35,14 +38,11 @@ Ihre Marke wird hinsichtlich vier Dimensionen analysiert:
 - **Markenerwähnungen (Threads)**: Wie häufig Ihre Marke in den analysierten Threads erwähnt wird.
 - **Gesamt-Sentiment (Threads)**: Das allgemeine Sentiment zu Ihrer Marke in den analysierten Threads.
 
->[!NOTE]
->Die Reddit-Sentiment-Analyse befindet sich derzeit in der Beta-Phase. Funktionen und Verfügbarkeit können sich im Zuge der Weiterentwicklung der Funktionalität ändern.
-
-![Dashboard der Reddit-Sentiment-Analyse](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Dashboard zur Sichtbarkeits- und Reputationsanalyse von Reddit](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## Funktionsweise
 
-Adobe Brand Visibility überwacht Reddit-Threads, die von KI-Systemen für Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ zitiert werden. Wenn zitierte Threads erkannt werden, werden diese Threads und ihre Kommentare hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der Konkurrenz am Markt verglichen, wiederkehrende Themen mit Auswirkungen auf das Sentiment werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken werden generiert.
+Adobe Brand Visibility überwacht Reddit-Threads, die von KI-Systemen für Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ zitiert werden. Wenn zitierte Threads erkannt werden, werden diese Threads und ihre Kommentare hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Es vergleicht die Markenleistung mit anderen Marken auf dem Markt und identifiziert Sentiment-Treiber.
 
 Wenn für die Prompts in Ihrem Prompt-Set keine Reddit-Threads zitiert werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 
@@ -71,7 +71,6 @@ Die Tabelle **Quellen** zeigt die Reddit-Threads an, auf denen der Vorschlag bas
 
 - **Thread**: Titel des Reddit-Threads und Link dorthin.
 - **Subreddit**: Der Subreddit, in dem der Thread veröffentlicht wurde.
-- **Interaktion**: Interaktionsstufe (niedrig, mittel, hoch).
 - **Markenerwähnungen**: Anzahl der Erwähnungen Ihrer Marke im Vergleich zur Gesamtanzahl der Erwähnungen im Thread.
 - **Share of Voice**: Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Thread.
@@ -84,14 +83,14 @@ Die Registerkarte **Leistung** bietet eine detaillierte Aufschlüsselung der Lei
 
 ### Marktsituation
 
-Vergleicht die Leistung Ihrer Marke mit zugehörigen Marken und der Konkurrenz am Markt auf der Grundlage von Erwähnungen in Threads.
+Marktlandschaft: Vergleicht Markenerwähnung mit anderen Marken auf dem Markt
 
 ![Marktsituation](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 Folgendes wird angezeigt:
 
-- **Markenerwähnungen in Threads**: Ihr Share of Voice im Vergleich zu zugehörigen Marken und der Konkurrenz am Markt.
-- **Markt-Tracking**: Ein filterbares Diagramm, in dem Sie bis zu fünf Marken der Konkurrenz auswählen können, um Share of Voice über Threads hinweg zu vergleichen.
+- **Markenerwähnung in Threads** - Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken auf dem Markt.
+- **Market Tracking** - Ein filterbares Diagramm, in dem Sie bis zu fünf andere Marken auswählen können, um Share of Voice über Threads hinweg zu vergleichen.
 
 ### Sentiment-Analyse
 
@@ -105,7 +104,6 @@ Eine detaillierte Tabelle der analysierten Reddit-Threads mit den folgenden Spal
 
 - **Thread**: Titel des Reddit-Threads und Link dorthin.
 - **Subreddit**: Der Subreddit, in dem der Thread veröffentlicht wurde.
-- **Interaktion**: Interaktionsstufe (niedrig, mittel, hoch).
 - **Markenerwähnungen**: Anzahl der Erwähnungen Ihrer Marke im Vergleich zur Gesamtanzahl der Erwähnungen im Thread.
 - **Share of Voice**: Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Thread.
@@ -127,9 +125,9 @@ Durch Klicken auf **Details** bei einem beliebigen Thema wird ein Panel mit eine
 
 ## Ausprobieren in der Demo
 
-Probieren Sie die Möglichkeit „Reddit-Sentiment-Analyse“ in der Frescopa-Demoumgebung aus.
+Sehen Sie sich die zitierte Reddit-Sichtbarkeits- und Reputationsanalyse-Opportunity in Aktion an, indem Sie die Demo-Umgebung von Frescopa verwenden.
 
-[„Reddit-Sentiment-Analyse“ in der Frescopa-Demo ansehen](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Sehen Sie sich die zitierte Reddit Visibility &amp; Reputation Analysis in der Frescopa Demo an](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Häufig gestellte Fragen
 
@@ -147,15 +145,15 @@ Das Gesamt-Sentiment spiegelt den allgemeinen Ton der Threads wider, in denen Ih
 
 **Was ist Share of Voice?**
 
-Share of Voice ist der prozentuale Anteil der Marke an der Gesamtanzahl der Markenerwähnungen in einem bestimmten Thread oder in allen analysierten Threads im Verhältnis zu allen anderen erwähnten Marken.
+Der prozentuale Anteil Ihrer Marke an den gesamten Markenerwähnung innerhalb eines Threads im Vergleich zu anderen Marken auf dem Markt.
 
 **Was sind KI-Zitierungen?**
 
 KI-Zitierungen zeigen, wie viele KI-Antworten einen bestimmten Thread zitierten. Höhere KI-Zitierungszahlen zeigen an, dass der Thread von KI-Systemen aktiv verwendet wird, wenn Antworten zu verwandten Themen generiert werden. Das bedeutet, dass das Sentiment in diesen Threads für die KI-Darstellung Ihrer Marke besonders wichtig ist.
 
-**Wie wird die Konkurrenz am Markt identifiziert?**
+**Wie werden andere Marken auf dem Markt identifiziert?**
 
-Die Konkurrenz wird automatisch anhand der Branche Ihrer Marke und der in den analysierten Threads am häufigsten erwähnten Marken identifiziert. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
+Andere Marken auf dem Markt werden automatisch anhand der Branche Ihrer Marke und der Marken identifiziert, die in den analysierten Threads am häufigsten erwähnt werden. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
 
 **Wie oft wird die Analyse aktualisiert?**
 

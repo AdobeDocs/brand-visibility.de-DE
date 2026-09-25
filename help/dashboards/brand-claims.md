@@ -1,10 +1,10 @@
 ---
 title: Markenaussagen
 description: Erfahren Sie, wie Markenaussagen in Adobe Brand Visibility aufzeigen, was KI-Systeme über Ihre Marke sagen. So können Sie Wahrnehmungen ermitteln, Aussagen priorisieren und angemessen handeln.
-source-git-commit: 7758252b2bbb4acd1b95595996008c348df310a7
+source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
 workflow-type: tm+mt
-source-wordcount: '1234'
-ht-degree: 100%
+source-wordcount: '1236'
+ht-degree: 97%
 ---
 
 # Markenaussagen {#brand-claims}
@@ -126,4 +126,4 @@ KI-generierte Wahrnehmungen können durch Inhalte außerhalb der organisationsei
 
 ![Liste der Markenaussagen, gefiltert nach der Vorgabe „Mit Möglichkeiten“, die eine durch zitierte YouTube-Videos beeinflusste Aussage anzeigt](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-Beispielsweise kann eine Aussage, die durch YouTube-Inhalte mit hoher Reichweite beeinflusst wird, zu einer **YouTube Sentiment-Analyse** führen, in der Sie priorisierte Vorschläge, unterstützende Nachweise und empfohlene Maßnahmen zur Behebung der Wahrnehmung prüfen können.
+Beispielsweise kann eine Angabe, die durch YouTube-Inhalte mit hoher Reichweite beeinflusst wird, zu einer **Zitierten YouTube-Sichtbarkeits- und Reputationsanalyse** führen, in der Sie priorisierte Vorschläge, unterstützende Beweise und empfohlene Maßnahmen zur Adressierung der Wahrnehmung überprüfen können.
