@@ -26,15 +26,111 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: a62895eac19cd3c94377f96db247ad1a834004c5
+source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
 workflow-type: tm+mt
-source-wordcount: '2044'
-ht-degree: 100%
+source-wordcount: '2969'
+ht-degree: 69%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
+
+## 2026-09-26
+
+**Neue Funktionen:**
+
+* **Markenhinweise**
+
+  * Feedback auf Berichtsebene - Bei einem Bericht zu Markenansprüchen, einem Anspruchs-Cluster oder inline aus den Top-Anspruchs-/Alle-Anspruchslisten können Sie jetzt einen Anspruch mit einem Kommentar nach oben/unten bewerten, sodass die geltend gemachten Ansprüche im Laufe der Zeit genauer werden.
+
+* **KI-Sichtbarkeit**
+
+  * Persistente Modellauswahl - Ihr ausgewähltes KI-Modell durchläuft jetzt die Registerkarten „KI-Sichtbarkeit“, „Prompt Research“ und „Wettbewerbsforschung“, sodass Sie es nicht jedes Mal erneut auswählen, wenn Sie die Ansicht wechseln.
+
+  * Root-Domain-Daten-Indikator - Bei der KI-Sichtbarkeit und der monatlichen Zielgruppe wird ein Abzeichen „Root-Domain-Daten“ angezeigt, wenn Sie eine Subdomain oder einen Unterordner ausgewählt haben. So verwechseln Sie keine Zahlen auf Stammebene mit Daten, die in Ihrer Auswahl enthalten sind.
+
+* **URL-Überwachung**
+
+  * Plattformfilter mit mehreren Modellen - Der Plattformfilter unterstützt jetzt die Mehrfachauswahl mit einer Ansicht „Alle Modelle“, damit Sie das Zitatverhalten modellübergreifend vergleichen können.
+
+  * Plattform-Logos in Zitationsdetails - In den Zitationsdetailansichten werden die Logos jeder KI-Plattform anstelle einer Code-Liste angezeigt, sodass Sie die Quelle eines Zitats auf einen Blick erkennen können.
+
+  * Offsite-Opportunitys aus zitierten URLs - Von KI-Plattformen zitierte Drittanbieter-URLs, die in der Zitationsliste des URL-Inspektors angezeigt werden, werden jetzt mit einem Optimierungs-Badge versehen, das mit der entsprechenden Offsite-Opportunity verknüpft ist, sodass Sie direkt auf die Lücke reagieren können, anstatt sie separat nachzuverfolgen.
+
+* **Agentenverkehr**
+
+  * Meta AI- und GitHub-Copilot-Plattformen - Beide können jetzt im Filter der Agent-Traffic-Plattform ausgewählt werden, sodass ihr Traffic korrekt zugeordnet wird, anstatt sich in einen „anderen“ Bucket zu falten.
+
+* **Prompt-Strategie**
+
+  * Grund für das optionale Schließen - Beim Schließen einer vorgeschlagenen Eingabeaufforderung in den Eingabeaufforderungsvorschlägen können Sie jetzt den Grund dafür feststellen, sodass zukünftige Vorschläge besser kalibriert werden, anstatt dieselben abgelehnten Vorschläge zu wiederholen.
+
+  * Aktualisierung der On-Demand-Suchkonsole : Ziehen Sie aus Eingabeaufforderungsvorschlägen bei Bedarf einen neuen GSC-Datensatz, anstatt im Zeitplan zu warten, mit einem genauen Abklingzeitgeber anstelle eines hartcodierten „10 Minuten“.
+
+* **Eingabeaufforderungsbibliothek**
+
+  * Unbegrenzte Tag-Verschachtelung - Im Tag-Filter und in der Tag-Auswahl der Eingabeaufforderungsbibliothek (einschließlich CSV-Tag-Import/-Export) unterstützen benutzerdefinierte Tags jetzt beliebig tiefe Verschachtelungen, sodass Ihre Taxonomie durch die Struktur des Tools nicht begrenzt wird.
+
+* **Opportunities und Opportunity Workspace**
+
+  * Hinzufügen von Experimentieraufforderungen zu Ihrer Bibliothek : Im Leistungsbericht eines Experiments werden Aufforderungen mit einer bewährten Zitatrate direkt in Ihre Aufforderungsbibliothek hochgestuft, sodass die gewonnenen Aufforderungen wiederverwendet werden, anstatt in einem einmaligen Bericht begraben zu bleiben.
+
+  * Abbrechen einer laufenden Optimierung - Brechen Sie ein laufendes Geoexperiment während des Fluges mit einem Bestätigungsdialogfeld ab, in dem angezeigt wird, was zurückgesetzt wird, sodass ein ungültiges Experiment nicht bis zum Ende ausgeführt werden muss, bevor Sie es stoppen können.
+
+  * CSV-Export von Inhaltsmöglichkeiten - Die Abschnitte „Häufig gestellte Fragen“, „Lesbarkeit“, „Zusammenfassung“ und „Inhaltsverzeichnisse der Opportunities“ exportieren jetzt CSV auf Vorschlagsebene, damit Sie Empfehlungen außerhalb der App analysieren oder freigeben können.
+
+**Fehlerbehebungen:**
+
+* Es wurde ein Fall behoben, bei dem beim Wechsel der Organisation die Daten der falschen Organisation kurz angezeigt wurden.
+
+* Das Filter-Popover Anwenden-Button-Rendering wurde auf dem Bildschirm für Fenster mit kurzer/mobiler Höhe korrigiert.
+
+* Mehrere Lokalisierungskorrekturen.
+
+* Es wurden Opportunity-Karten korrigiert, die vollständig unscharf anstatt sichtbar, aber gesperrt angezeigt wurden, sodass Testkunden sehen können, was sie vor dem Upgrade freigeschaltet hatten.
+
+* Tag-Erstellung, -Umbenennung und -Löschung wiederholen sich jetzt automatisch bei einem vorübergehenden Server-Schluckauf, anstatt einen Fehler zu zeigen, den Sie manuell wiederholen mussten.
+
+* Fehlerkorrektur - Empfehlungen zur Abdeckung werden jetzt nicht mehr aus der falschen Datenquelle geladen und leer angezeigt.
+
+* Es wurde ein Problem behoben, bei dem von Unterordnern verfolgte Marken fälschlicherweise die Daten der übergeordneten Domain erhielten, wodurch die Sichtbarkeit für produktlinienspezifische Marken überbewertet oder falsch zugewiesen wurde.
+
+## 2026-09-19
+
+**Neue Funktionen:**
+
+* **Benutzerdefinierte Tags in Early Access für zahlende Kunden** - Benutzerdefinierte Tags mit Massenvorgängen ermöglichen es zahlenden Kunden, große Eingabeaufforderungsbibliotheken um ihre eigene Taxonomie anstelle der Standardkategorien des Tools zu organisieren.
+* **Plattformfilter mit mehreren Auswahlmöglichkeiten in Agent und Referral Traffic** - Filtern Sie in beiden Dashboards nach mehreren Plattformen gleichzeitig.
+
+**Fehlerbehebungen:**
+
+* Es wurden Lokalisierungsprobleme bei Markenansprüchen behoben.
+
+## 2026-09-12
+
+**Neue Funktionen:**
+
+* **On-Demand-Markenansprüche für Testkunden** - Testkunden können einen Trigger für Markenansprüche selbst durchführen.
+* **Source-Spalte in CSV-Exporten der Eingabeaufforderungsbibliothek** - Eingabeaufforderungsexporte enthalten jetzt den zugrunde liegenden Quellwert direkt, sodass Kundinnen und Kunden, die nachgelagerte Analysen durchführen, die App nicht vergleichen müssen, um zu erfahren, wo eine Eingabeaufforderung herkam.
+* **Erweiterte Agentenbot-Klassifizierung** - Mehrere neu identifizierte Bots werden jetzt klassifiziert, wobei „Forschung“ in „Chatbots“ zusammengeführt wird. Daher ordnet die Agentenverkehrsberichterstattung Besuche korrekt zu, anstatt sie in einen Sammelbehälter zu packen.
+
+**Fehlerbehebungen:**
+
+* Die Spalte „Erwähnter Marktvergleich“ wurde korrigiert, die immer eine statische Zählung anstelle von Marken mit tatsächlichen Erwähnungen anzeigte - Kunden sahen irreführende Konkurrenzdaten.
+* Korrektur des Übersichts-Sentiment-Diagrammplottens durch Aufforderungsanzahl anstelle der Erwähnungsanzahl.
+* Es wurden GSC-Prompt-Karten korrigiert, die nach der Migration der Taxonomie im Hintergrund gelöscht wurden - einige Kunden hatten keine Eingabeaufforderungen ohne Angabe des Grundes.
+* Fehlerkorrektur - Auf der Fehlerseite werden nun keine vollständigen Ländernamen, sondern rohe Codes angezeigt.
+* Es wurde ein Fehler behoben, bei dem Unterpfad-Sites erneut nach der CDN-/Analytics-Einrichtung gefragt wurden, anstatt sie vom Domain-Stamm zu übernehmen.
+* Der Markenpräsenz Citations-KPI wurde korrigiert, der trotz gültiger zugrunde liegender Zitate 0 anzeigt - Kundinnen und Kunden gingen wahrscheinlich davon aus, dass ihr Inhalt überhaupt nicht zitiert wurde.
+
+* Fehlerkorrektur - Die Beschreibung der Top-URL-Performer zeigt immer eine hartcodierte Zahl von 10 anstelle der realen Zahl an.
+
+## 2026-09-02
+
+**Neue Funktionen:**
+
+* **Markenansprüche** - Gehen Sie über das Verständnis hinaus, ob Ihre Marke in KI-generierten Antworten erscheint, um zu entdecken, was KI-Systeme tatsächlich darüber sagen. Markenansprüche präsentieren die Wahrnehmungen, die sich um Ihre Marke herum formen, heben die wichtigsten hervor und enthüllen die Quellen, die sie beeinflussen. Von dort aus können Sie verstehen, was die Erzählung antreibt, und diese Einblicke in Strategien und Möglichkeiten umwandeln, um zu stärken, wie Ihre Marke in KI-Erlebnissen dargestellt wird.
 
 ## 20.08.2026
 
@@ -227,7 +323,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 **Neue Funktionen:**
 
-* **[Seite ](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
+* **[Seite &#x200B;](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
 * **[Verbesserte](/help/dashboards/customer-configuration.md) Kundenkonfiguration**: Zeigt alle Prompts (von Benutzenden hinzugefügt und automatisch generiert) als zentralisiertes Tracking für Themen und Prompts an.
 * **Aggregierte Prompt-Ausführungen**: Werden auf Themenebene angezeigt, um einen klareren Überblick über häufig ausgeführte Themen zu erhalten. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
 * **Verbesserte Barrierefreiheit**: Mehrere Verbesserungen zur Optimierung der Barrierefreiheit.
@@ -239,7 +335,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **Verbesserte Anmelde-Oberfläche**: Eine In-App-Organisationsauswahl für einfaches Wechseln.
 * **Automatische Aktualisierung der [Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Zeigt während des Onboardings generierte Kategorien an.
 * **Themen und Anzahl der Prompts**: Themenfilter und Anzahl der Prompts für jedes Thema in der Tabelle „Datenerkenntnisse“ hinzugefügt. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
-* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
+* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
 * **Benutzer-Agent-Filter**: Neu zu [Agent-basierter Traffic](/help/dashboards/agentic-traffic.md) hinzugefügt, um eine detailliertere Analyse der Traffic-Quelle zu ermöglichen.
 * **Eindeutige Agents in exportierten Ergebnissen**: Genauere Erkenntnisse zu eindeutigen Agents mit Treffern für jede URL im [Agent-basierten Traffic](/help/dashboards/agentic-traffic.md).
 
@@ -253,7 +349,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **[Markenpräsenz](/help/dashboards/brand-visibility-overview.md)**: KI-generierte Prompts sind jetzt beim Onboarding von Sites verfügbar und werden beim nächsten Ausführungszyklus für vorhandene Sites automatisch generiert.
-* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
+* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
 * **[Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Ordnen Sie beim Erstellen von Kategorien exakte URLs oder URL-Präfixe zu.
 
 **Fehlerbehebungen:**
