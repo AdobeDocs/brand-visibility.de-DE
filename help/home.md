@@ -31,9 +31,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 3876c8fade2e1123a73f90109855030c929df4f9
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '719'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
@@ -281,6 +281,6 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## Zusätzliche Ressourcen
+## Weitere Ressourcen
 
-Kurze, praxisnahe Video-Tutorials zu KI-Suche und zum Markensichtbarkeit in KI-Antworten finden Sie unter [Adobe Brand Visibility University](https://experienceleague.adobe.com/de/docs/brand-visibility-learn/tutorials/overview).
+Kurze, praxisnahe Video-Tutorials zur KI-Suche und zum Erreichen von Markensichtbarkeit in KI-Antworten finden Sie unter [Adobe Brand Visibility University](https://experienceleague.adobe.com/de/docs/brand-visibility-learn/tutorials/overview).
