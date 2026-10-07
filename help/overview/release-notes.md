@@ -26,15 +26,35 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: e5eb682ddb7bb727bd04cbdc91888e541f63b220
+source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
 workflow-type: tm+mt
-source-wordcount: '2969'
-ht-degree: 69%
+source-wordcount: '3195'
+ht-degree: 65%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
+
+## 2026-10-03
+
+**Neue Funktionen:**
+
+* **KI-Sichtbarkeit**
+  * **Explizite monatliche Momentaufnahmen** - Ein Monatsselektor ersetzt rollierende Datumsbereiche durch KPI-Vergleiche zwischen Monaten und einem „Daten durch“-Indikator für den aktuellen Monat, sodass Ihre Auswahl mit der Berechnung der zugrunde liegenden Daten übereinstimmt.
+* **Agent Traffic und Referral Traffic**
+  * **Beständige benutzerdefinierte Datumsbereiche** - Benutzerdefinierte Wochenauswahlen, einschließlich teilweiser Wochen, bleiben nun über Aktualisierungen und freigegebene URLs hinweg intakt, sodass ein freigegebener Link für die ausgewählten Daten geöffnet wird.
+* **Opportunities und Opportunity Workspace**
+  * **Übersichtlichere Optimierungsprüfungen** - In der URL-Liste eines Experiments zeigen optimierte Seiten jetzt eine grüne Prüfung an, und Seiten, die nicht als optimiert bestätigt wurden, zeigen eine orangefarbene Warnung mit dem HTTP-Status-Code an, sodass Sie sehen können, welche Seiten weiterhin Aufmerksamkeit benötigen.
+
+### Fehlerkorrekturen
+
+* Es wurden entfernte Wettbewerber korrigiert, die in der KI-Sichtbarkeit verharren. Sie verschwinden jetzt sofort aus dem Marktvergleich und dem historischen Vergleich, mit einer Ladeüberlagerung, während die Metriken aktualisiert werden.
+* Es wurde ein Problem behoben, durch das Agent-Traffic- und Referral Traffic-Dashboards auf veraltete Wochen zurückfielen und unerwartet benutzerdefinierte Wochen ausgewählt wurden, anstatt die aktuell verfügbaren Daten zu verwenden.
+* Es wurde ein vollständiger Absturz der Prompt-Strategie behoben, wenn die Domain eines Mitbewerbers fehlte.
+* Es wurde eine Gelegenheit behoben, bei der die Workspace-Inhaltsvergleichsvorschau bei veralteten Download-Links fehlschlug. Jetzt werden fehlende Quelldateien gemeldet.
+* Es wurde ein Problem behoben, bei dem bereitgestellte Optimierungen mit „Nicht optimiert“ beschriftet wurden, wenn ihr Quellinhalt geändert wurde oder die Kopfzeilen für die letzte Änderung fehlten. Sie bleiben jetzt mit einer erläuternden Warnung „Optimiert“.
+* Mehrere Lokalisierungskorrekturen
 
 ## 2026-09-26
 
