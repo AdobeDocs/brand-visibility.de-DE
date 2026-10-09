@@ -29,7 +29,7 @@ topic_v2:
 source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
 workflow-type: tm+mt
 source-wordcount: '3195'
-ht-degree: 65%
+ht-degree: 93%
 ---
 
 # Versionshinweise
@@ -44,7 +44,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
   * **Explizite monatliche Momentaufnahmen** - Ein Monatsselektor ersetzt rollierende Datumsbereiche durch KPI-Vergleiche zwischen Monaten und einem „Daten durch“-Indikator für den aktuellen Monat, sodass Ihre Auswahl mit der Berechnung der zugrunde liegenden Daten übereinstimmt.
 * **Agent Traffic und Referral Traffic**
   * **Beständige benutzerdefinierte Datumsbereiche** - Benutzerdefinierte Wochenauswahlen, einschließlich teilweiser Wochen, bleiben nun über Aktualisierungen und freigegebene URLs hinweg intakt, sodass ein freigegebener Link für die ausgewählten Daten geöffnet wird.
-* **Opportunities und Opportunity Workspace**
+* **Arbeitsbereich „Möglichkeiten“**
   * **Übersichtlichere Optimierungsprüfungen** - In der URL-Liste eines Experiments zeigen optimierte Seiten jetzt eine grüne Prüfung an, und Seiten, die nicht als optimiert bestätigt wurden, zeigen eine orangefarbene Warnung mit dem HTTP-Status-Code an, sodass Sie sehen können, welche Seiten weiterhin Aufmerksamkeit benötigen.
 
 ### Fehlerkorrekturen
@@ -56,101 +56,101 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * Es wurde ein Problem behoben, bei dem bereitgestellte Optimierungen mit „Nicht optimiert“ beschriftet wurden, wenn ihr Quellinhalt geändert wurde oder die Kopfzeilen für die letzte Änderung fehlten. Sie bleiben jetzt mit einer erläuternden Warnung „Optimiert“.
 * Mehrere Lokalisierungskorrekturen
 
-## 2026-09-26
+## 26.09.2026
 
 **Neue Funktionen:**
 
-* **Markenhinweise**
+* **Markenaussagen**
 
-  * Feedback auf Berichtsebene - Bei einem Bericht zu Markenansprüchen, einem Anspruchs-Cluster oder inline aus den Top-Anspruchs-/Alle-Anspruchslisten können Sie jetzt einen Anspruch mit einem Kommentar nach oben/unten bewerten, sodass die geltend gemachten Ansprüche im Laufe der Zeit genauer werden.
+  * Feedback auf Berichtsebene – Bei einem Bericht zu Markenaussagen, einem Aussage-Cluster oder inline in den Listen „Top-Aussagen“/„Alle Aussagen“ können Sie jetzt eine Aussage mit einem Daumen nach oben oder nach unten sowie einem Kommentar bewerten, sodass die angezeigten Aussagen im Laufe der Zeit genauer werden.
 
 * **KI-Sichtbarkeit**
 
-  * Persistente Modellauswahl - Ihr ausgewähltes KI-Modell durchläuft jetzt die Registerkarten „KI-Sichtbarkeit“, „Prompt Research“ und „Wettbewerbsforschung“, sodass Sie es nicht jedes Mal erneut auswählen, wenn Sie die Ansicht wechseln.
+  * Persistente Modellauswahl – Ihr ausgewähltes KI-Modell durchläuft jetzt die Registerkarten „KI-Sichtbarkeit“, „Prompt-Recherche“ und „Konkurrentenrecherche“, sodass Sie es nicht jedes Mal erneut auswählen, wenn Sie die Ansicht wechseln.
 
-  * Root-Domain-Daten-Indikator - Bei der KI-Sichtbarkeit und der monatlichen Zielgruppe wird ein Abzeichen „Root-Domain-Daten“ angezeigt, wenn Sie eine Subdomain oder einen Unterordner ausgewählt haben. So verwechseln Sie keine Zahlen auf Stammebene mit Daten, die in Ihrer Auswahl enthalten sind.
+  * Stamm-Domain-Daten-Indikator – Bei der KI-Sichtbarkeit und der monatlichen Zielgruppe wird ein Abzeichen „Stamm-Domain-Daten“ angezeigt, wenn Sie eine Subdomain oder einen Unterordner ausgewählt haben. So verwechseln Sie die Zahlen auf Stammebene nicht mit Daten, die in Ihrer Auswahl enthalten sind.
 
 * **URL-Überwachung**
 
-  * Plattformfilter mit mehreren Modellen - Der Plattformfilter unterstützt jetzt die Mehrfachauswahl mit einer Ansicht „Alle Modelle“, damit Sie das Zitatverhalten modellübergreifend vergleichen können.
+  * Plattformfilter mit mehreren Modellen – Der Plattformfilter unterstützt jetzt die Mehrfachauswahl mit einer Ansicht „Alle Modelle“, damit Sie die Zitierung modellübergreifend vergleichen können.
 
-  * Plattform-Logos in Zitationsdetails - In den Zitationsdetailansichten werden die Logos jeder KI-Plattform anstelle einer Code-Liste angezeigt, sodass Sie die Quelle eines Zitats auf einen Blick erkennen können.
+  * Plattform-Logos in Zitierungsdetails – In den Zitierungsdetailansichten werden die Logos jeder KI-Plattform anstelle einer Code-Liste angezeigt, sodass Sie die Quelle eines Zitats auf einen Blick erkennen können.
 
-  * Offsite-Opportunitys aus zitierten URLs - Von KI-Plattformen zitierte Drittanbieter-URLs, die in der Zitationsliste des URL-Inspektors angezeigt werden, werden jetzt mit einem Optimierungs-Badge versehen, das mit der entsprechenden Offsite-Opportunity verknüpft ist, sodass Sie direkt auf die Lücke reagieren können, anstatt sie separat nachzuverfolgen.
+  * Offsite-Möglichkeiten aus zitierten URLs – Von KI-Plattformen zitierte Drittanbieter-URLs, die in der Zitierungsliste der URL-Überwachung angezeigt werden, werden jetzt mit einem Optimierungs-Badge versehen, das mit der entsprechenden Offsite-Möglichkeit verknüpft ist, sodass Sie direkt auf die Lücke reagieren können, anstatt sie separat nachzuverfolgen.
 
-* **Agentenverkehr**
+* **Agent-basierter Traffic**
 
-  * Meta AI- und GitHub-Copilot-Plattformen - Beide können jetzt im Filter der Agent-Traffic-Plattform ausgewählt werden, sodass ihr Traffic korrekt zugeordnet wird, anstatt sich in einen „anderen“ Bucket zu falten.
+  * Meta AI- und GitHub-Copilot-Plattformen - Beide können jetzt im Filter der Agent-basierten Traffic-Plattform ausgewählt werden, sodass ihr Traffic korrekt zugeordnet wird, anstatt sich in einen „anderen“ Bucket zu falten.
 
 * **Prompt-Strategie**
 
-  * Grund für das optionale Schließen - Beim Schließen einer vorgeschlagenen Eingabeaufforderung in den Eingabeaufforderungsvorschlägen können Sie jetzt den Grund dafür feststellen, sodass zukünftige Vorschläge besser kalibriert werden, anstatt dieselben abgelehnten Vorschläge zu wiederholen.
+  * Grund für das optionale Schließen – Beim Schließen eines vorgeschlagenen Prompts in den Prompt-Vorschlägen können Sie jetzt den Grund dafür feststellen, sodass zukünftige Vorschläge besser kalibriert werden, anstatt dieselben abgelehnten Vorschläge zu wiederholen.
 
-  * Aktualisierung der On-Demand-Suchkonsole : Ziehen Sie aus Eingabeaufforderungsvorschlägen bei Bedarf einen neuen GSC-Datensatz, anstatt im Zeitplan zu warten, mit einem genauen Abklingzeitgeber anstelle eines hartcodierten „10 Minuten“.
+  * Aktualisierung der On-Demand-Suchkonsole – Rufen Sie aus den Prompt-Vorschlägen bei Bedarf einen neuen GSC-Datensatz ab, anstatt auf den geplanten Zeitpunkt zu warten, mit einem genauen Abklingzeitgeber anstelle der hartcodierten „10 Minuten“.
 
-* **Eingabeaufforderungsbibliothek**
+* **Prompt-Bibliothek**
 
-  * Unbegrenzte Tag-Verschachtelung - Im Tag-Filter und in der Tag-Auswahl der Eingabeaufforderungsbibliothek (einschließlich CSV-Tag-Import/-Export) unterstützen benutzerdefinierte Tags jetzt beliebig tiefe Verschachtelungen, sodass Ihre Taxonomie durch die Struktur des Tools nicht begrenzt wird.
+  * Unbegrenzte Tag-Verschachtelung – Im Tag-Filter und in der Tag-Auswahl der Prompt-Bibliothek (einschließlich CSV-Tag-Import/-Export) unterstützen benutzerdefinierte Tags jetzt beliebig tiefe Verschachtelungen, sodass Ihre Taxonomie durch die Struktur des Tools nicht begrenzt wird.
 
-* **Opportunities und Opportunity Workspace**
+* **Arbeitsbereich „Möglichkeiten“**
 
-  * Hinzufügen von Experimentieraufforderungen zu Ihrer Bibliothek : Im Leistungsbericht eines Experiments werden Aufforderungen mit einer bewährten Zitatrate direkt in Ihre Aufforderungsbibliothek hochgestuft, sodass die gewonnenen Aufforderungen wiederverwendet werden, anstatt in einem einmaligen Bericht begraben zu bleiben.
+  * Hinzufügen von Experiment-Prompts zu Ihrer Bibliothek – Im Leistungsbericht eines Experiments werden Prompts mit einer bewährten Zitierungsrate direkt in Ihre Prompt-Bibliothek weitergeleitet, sodass die erfolgreichen Prompts wiederverwendet werden, anstatt in einem einmaligen Bericht verloren zu gehen.
 
-  * Abbrechen einer laufenden Optimierung - Brechen Sie ein laufendes Geoexperiment während des Fluges mit einem Bestätigungsdialogfeld ab, in dem angezeigt wird, was zurückgesetzt wird, sodass ein ungültiges Experiment nicht bis zum Ende ausgeführt werden muss, bevor Sie es stoppen können.
+  * Abbrechen einer laufenden Optimierung – Brechen Sie ein laufendes Geoexperiment während des Ablaufs mit einem Bestätigungsdialogfeld ab, in dem angezeigt wird, was zurückgesetzt wird, sodass ein ungültiges Experiment nicht bis zum Ende ausgeführt werden muss, bevor Sie es stoppen können.
 
-  * CSV-Export von Inhaltsmöglichkeiten - Die Abschnitte „Häufig gestellte Fragen“, „Lesbarkeit“, „Zusammenfassung“ und „Inhaltsverzeichnisse der Opportunities“ exportieren jetzt CSV auf Vorschlagsebene, damit Sie Empfehlungen außerhalb der App analysieren oder freigeben können.
+  * CSV-Export von Inhaltsmöglichkeiten – Die Abschnitte „Häufig gestellte Fragen“-, „Lesbarkeit“-, „Zusammenfassung“- und „Inhaltsverzeichnis“-Möglichkeiten exportieren jetzt CSV auf Vorschlagsebene, damit Sie Empfehlungen außerhalb der App analysieren oder freigeben können.
 
 **Fehlerbehebungen:**
 
-* Es wurde ein Fall behoben, bei dem beim Wechsel der Organisation die Daten der falschen Organisation kurz angezeigt wurden.
+* Es wurde ein Fehler behoben, durch den beim Wechsel der Organisation kurzzeitig die Daten der falschen Organisation angezeigt wurden.
 
-* Das Filter-Popover Anwenden-Button-Rendering wurde auf dem Bildschirm für Fenster mit kurzer/mobiler Höhe korrigiert.
+* Das Rendern der Schaltfläche „Anwenden“ im Filter-Popover außerhalb des Bildschirms bei Fenstern mit geringer Höhe/auf Mobilgeräten wurde korrigiert.
 
 * Mehrere Lokalisierungskorrekturen.
 
-* Es wurden Opportunity-Karten korrigiert, die vollständig unscharf anstatt sichtbar, aber gesperrt angezeigt wurden, sodass Testkunden sehen können, was sie vor dem Upgrade freigeschaltet hatten.
+* Es wurden Opportunities-Karten korrigiert, die vollständig verschwommen anstatt sichtbar, aber gesperrt angezeigt wurden, sodass Testkundinnen und Testkunden vor einem Upgrade sehen können, was sie freischalten würden.
 
-* Tag-Erstellung, -Umbenennung und -Löschung wiederholen sich jetzt automatisch bei einem vorübergehenden Server-Schluckauf, anstatt einen Fehler zu zeigen, den Sie manuell wiederholen mussten.
+* Das Erstellen, Umbenennen und Löschen von Tags wird nun bei einer vorübergehenden Serverstörung automatisch erneut versucht, anstatt einen Fehler zu zeigen, bei dem ein manueller erneuter Versuch erforderlich war.
 
-* Fehlerkorrektur - Empfehlungen zur Abdeckung werden jetzt nicht mehr aus der falschen Datenquelle geladen und leer angezeigt.
+* Es wurde ein Fehler behoben, durch den Empfehlungen für Abdeckungslücken aus der falschen Datenquelle geladen und leer angezeigt wurden.
 
-* Es wurde ein Problem behoben, bei dem von Unterordnern verfolgte Marken fälschlicherweise die Daten der übergeordneten Domain erhielten, wodurch die Sichtbarkeit für produktlinienspezifische Marken überbewertet oder falsch zugewiesen wurde.
+* Es wurde ein Fehler behoben, durch den in Unterordnern erfasste Marken fälschlicherweise Daten der übergeordneten Domain erhielten, wodurch die Sichtbarkeit für produktlinienspezifische Marken überbewertet oder falsch zugewiesen wurde.
 
-## 2026-09-19
+## 19.09.2026
 
 **Neue Funktionen:**
 
-* **Benutzerdefinierte Tags in Early Access für zahlende Kunden** - Benutzerdefinierte Tags mit Massenvorgängen ermöglichen es zahlenden Kunden, große Eingabeaufforderungsbibliotheken um ihre eigene Taxonomie anstelle der Standardkategorien des Tools zu organisieren.
-* **Plattformfilter mit mehreren Auswahlmöglichkeiten in Agent und Referral Traffic** - Filtern Sie in beiden Dashboards nach mehreren Plattformen gleichzeitig.
+* **Benutzerdefinierte Tags in Early Access für zahlende Kundschaft** – Benutzerdefinierte Tags mit Massenvorgängen ermöglichen es der zahlenden Kundschaft, große Prompt-Bibliotheken um ihre eigene Taxonomie anstelle der Standardkategorien des Tools zu organisieren.
+* **Plattformfilter mit mehreren Auswahlmöglichkeiten in Agent-basiertem und Referral Traffic** – Filtern Sie in beiden Dashboards nach mehreren Plattformen gleichzeitig.
 
 **Fehlerbehebungen:**
 
-* Es wurden Lokalisierungsprobleme bei Markenansprüchen behoben.
+* Es wurden Lokalisierungsprobleme bei Markenaussagen behoben.
 
-## 2026-09-12
+## 12.09.2026
 
 **Neue Funktionen:**
 
-* **On-Demand-Markenansprüche für Testkunden** - Testkunden können einen Trigger für Markenansprüche selbst durchführen.
-* **Source-Spalte in CSV-Exporten der Eingabeaufforderungsbibliothek** - Eingabeaufforderungsexporte enthalten jetzt den zugrunde liegenden Quellwert direkt, sodass Kundinnen und Kunden, die nachgelagerte Analysen durchführen, die App nicht vergleichen müssen, um zu erfahren, wo eine Eingabeaufforderung herkam.
-* **Erweiterte Agentenbot-Klassifizierung** - Mehrere neu identifizierte Bots werden jetzt klassifiziert, wobei „Forschung“ in „Chatbots“ zusammengeführt wird. Daher ordnet die Agentenverkehrsberichterstattung Besuche korrekt zu, anstatt sie in einen Sammelbehälter zu packen.
+* **On-Demand-Markenaussagen für Testkundinnen und Testkunden** – Testkundinnen und Testkunden können einen Trigger für Markenaussagen selbst durchführen.
+* **Quellspalte in CSV-Exporten der Prompt-Bibliothek** – Prompt-Exporte enthalten jetzt direkt den zugrunde liegenden Quellwert, sodass Kundinnen und Kunden, die nachgelagerte Analysen durchführen, nicht mehr in der App nachsehen müssen, um zu erfahren, woher ein Prompt stammt.
+* **Erweiterte Agent-basierte Bot-Klassifizierung** – Mehrere neu identifizierte Bots werden jetzt klassifiziert, wobei „Recherche“ in „Chatbots“ zusammengeführt wird. Daher ordnet das Agent-basierte Traffic-Reporting Besuche korrekt zu, anstatt sie in einem Bucket zusammenzufassen.
 
 **Fehlerbehebungen:**
 
-* Die Spalte „Erwähnter Marktvergleich“ wurde korrigiert, die immer eine statische Zählung anstelle von Marken mit tatsächlichen Erwähnungen anzeigte - Kunden sahen irreführende Konkurrenzdaten.
-* Korrektur des Übersichts-Sentiment-Diagrammplottens durch Aufforderungsanzahl anstelle der Erwähnungsanzahl.
-* Es wurden GSC-Prompt-Karten korrigiert, die nach der Migration der Taxonomie im Hintergrund gelöscht wurden - einige Kunden hatten keine Eingabeaufforderungen ohne Angabe des Grundes.
-* Fehlerkorrektur - Auf der Fehlerseite werden nun keine vollständigen Ländernamen, sondern rohe Codes angezeigt.
-* Es wurde ein Fehler behoben, bei dem Unterpfad-Sites erneut nach der CDN-/Analytics-Einrichtung gefragt wurden, anstatt sie vom Domain-Stamm zu übernehmen.
-* Der Markenpräsenz Citations-KPI wurde korrigiert, der trotz gültiger zugrunde liegender Zitate 0 anzeigt - Kundinnen und Kunden gingen wahrscheinlich davon aus, dass ihr Inhalt überhaupt nicht zitiert wurde.
+* Es wurde ein Fehler behoben, durch den die Spalte „Erwähnt“ im Marktvergleich immer eine statische Anzahl statt der Marken mit tatsächlichen Erwähnungen anzeigte, wodurch die Kundschaft irreführende Konkurrenzdaten sah.
+* Es wurde ein Fehler behoben, durch den das Sentiment-Diagramm im Überblick anhand der Anzahl der Prompts statt der Anzahl der Erwähnungen dargestellt wurde.
+* Es wurde ein Fehler behoben, durch den GSC-Prompt-Karten nach der Migration der Taxonomie im Hintergrund gelöscht wurden – bei einigen Kundinnen und Kunden fehlten Prompts ohne Angabe des Grundes.
+* Es wurde ein Fehler behoben, durch den der Länderfilter auf der Fehlerseite statt der vollständigen Ländernamen die Rohcodes anzeigte.
+* Es wurde ein Fehler behoben, durch den Unterpfad-Sites erneut nach dem CDN-/Analyse-Setup gefragt wurden, anstatt sie vom Domain-Stamm zu übernehmen, sowie ein damit zusammenhängender Fehler, durch den der Spinner hängen blieb.
+* Es wurde ein Fehler behoben, durch den der KPI „Markenpräsenzzitierungen“ trotz gültiger zugrunde liegender Zitate den Wert 0 anzeigte – Kundinnen und Kunden gingen wahrscheinlich davon aus, dass ihr Inhalt überhaupt nicht zitiert wurde.
 
-* Fehlerkorrektur - Die Beschreibung der Top-URL-Performer zeigt immer eine hartcodierte Zahl von 10 anstelle der realen Zahl an.
+* Es wurde ein Fehler behoben, durch den in der Beschreibung der URLs mit der besten Leistung immer eine hartcodierte Zahl von 10 anstelle der realen Zahl angezeigt wurde.
 
-## 2026-09-02
+## 02.09.2026
 
 **Neue Funktionen:**
 
-* **Markenansprüche** - Gehen Sie über das Verständnis hinaus, ob Ihre Marke in KI-generierten Antworten erscheint, um zu entdecken, was KI-Systeme tatsächlich darüber sagen. Markenansprüche präsentieren die Wahrnehmungen, die sich um Ihre Marke herum formen, heben die wichtigsten hervor und enthüllen die Quellen, die sie beeinflussen. Von dort aus können Sie verstehen, was die Erzählung antreibt, und diese Einblicke in Strategien und Möglichkeiten umwandeln, um zu stärken, wie Ihre Marke in KI-Erlebnissen dargestellt wird.
+* **Markenaussagen** – Finden Sie nicht nur heraus, ob Ihre Marke in KI-generierten Antworten erscheint, sondern finden Sie auch heraus, was KI-Systeme tatsächlich über sie sagen. Markenaussagen präsentieren die Wahrnehmungen, die sich um Ihre Marke herum formen, heben die wichtigsten hervor und zeigen die Quellen auf, die sie beeinflussen. Auf dieser Grundlage können Sie verstehen, was das Narrativ bestimmt, und diese Einblicke in Strategien und Möglichkeiten umwandeln, um die Darstellung Ihrer Marke in KI-Erlebnissen zu stärken.
 
 ## 20.08.2026
 
@@ -343,7 +343,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 **Neue Funktionen:**
 
-* **[Seite &#x200B;](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
+* **[Seite ](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
 * **[Verbesserte](/help/dashboards/customer-configuration.md) Kundenkonfiguration**: Zeigt alle Prompts (von Benutzenden hinzugefügt und automatisch generiert) als zentralisiertes Tracking für Themen und Prompts an.
 * **Aggregierte Prompt-Ausführungen**: Werden auf Themenebene angezeigt, um einen klareren Überblick über häufig ausgeführte Themen zu erhalten. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
 * **Verbesserte Barrierefreiheit**: Mehrere Verbesserungen zur Optimierung der Barrierefreiheit.
@@ -355,7 +355,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **Verbesserte Anmelde-Oberfläche**: Eine In-App-Organisationsauswahl für einfaches Wechseln.
 * **Automatische Aktualisierung der [Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Zeigt während des Onboardings generierte Kategorien an.
 * **Themen und Anzahl der Prompts**: Themenfilter und Anzahl der Prompts für jedes Thema in der Tabelle „Datenerkenntnisse“ hinzugefügt. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
 * **Benutzer-Agent-Filter**: Neu zu [Agent-basierter Traffic](/help/dashboards/agentic-traffic.md) hinzugefügt, um eine detailliertere Analyse der Traffic-Quelle zu ermöglichen.
 * **Eindeutige Agents in exportierten Ergebnissen**: Genauere Erkenntnisse zu eindeutigen Agents mit Treffern für jede URL im [Agent-basierten Traffic](/help/dashboards/agentic-traffic.md).
 
@@ -369,7 +369,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **[Markenpräsenz](/help/dashboards/brand-visibility-overview.md)**: KI-generierte Prompts sind jetzt beim Onboarding von Sites verfügbar und werden beim nächsten Ausführungszyklus für vorhandene Sites automatisch generiert.
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
 * **[Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Ordnen Sie beim Erstellen von Kategorien exakte URLs oder URL-Präfixe zu.
 
 **Fehlerbehebungen:**
