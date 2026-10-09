@@ -1,5 +1,5 @@
 ---
-title: 'In: Reddit Visibility & Reputation Analysis'
+title: Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte
 description: Erfahren Sie, wie Adobe Brand Visibility Reddit-Threads analysiert, um Empfehlungen zu generieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in KI-Suchergebnissen verbessern.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
@@ -20,16 +20,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1138'
-ht-degree: 84%
+ht-degree: 100%
 ---
 
-# In: Reddit Visibility &amp; Reputation Analysis
+# Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte
 
 Reddit ist eine wichtige Datenquelle für Large Language Models. Wenn Benutzende KI-Assistenten über Ihre Marke befragen, werden die Antworten durch das Reddit-Inhalts-Sentiment beeinflusst. Wie über Ihre Marke in Subreddits diskutiert wird, beeinflusst direkt, wie KI-Systeme sie wahrnehmen und in den generierten Antworten präsentieren.
 
-Die Gelegenheit zur Analyse der Sichtbarkeit und Reputation von Reddit wird angezeigt, wenn Reddit-Threads als Zitate für Eingabeaufforderungen in der Eingabeaufforderung im Markenpräsenz-Dashboard erkannt werden. Diese zitierten Threads und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Anschließend zeigt die Möglichkeit priorisierte Empfehlungen an, um die Wahrnehmung und Zitierung Ihrer Marke von KI-Systemen zu verbessern.
+Die zitierte Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ ist verfügbar, wenn Reddit-Threads als Zitierquelle für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Diese zitierten Threads und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Anschließend zeigt die Möglichkeit priorisierte Empfehlungen an, um die Wahrnehmung und Zitierung Ihrer Marke von KI-Systemen zu verbessern.
 
 Ihre Marke wird hinsichtlich vier Dimensionen analysiert:
 
@@ -38,7 +38,7 @@ Ihre Marke wird hinsichtlich vier Dimensionen analysiert:
 - **Markenerwähnungen (Threads)**: Wie häufig Ihre Marke in den analysierten Threads erwähnt wird.
 - **Gesamt-Sentiment (Threads)**: Das allgemeine Sentiment zu Ihrer Marke in den analysierten Threads.
 
-![Dashboard zur Sichtbarkeits- und Reputationsanalyse von Reddit](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Dashboard der Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
 
 ## Funktionsweise
 
@@ -83,14 +83,14 @@ Die Registerkarte **Leistung** bietet eine detaillierte Aufschlüsselung der Lei
 
 ### Marktsituation
 
-Marktlandschaft: Vergleicht Markenerwähnung mit anderen Marken auf dem Markt
+Marktsituation: Vergleicht Markenerwähnung mit anderen Marken auf dem Markt
 
 ![Marktsituation](/help/dashboards/opportunities/assets/reddit-sentiment-landscape.png)
 
 Folgendes wird angezeigt:
 
-- **Markenerwähnung in Threads** - Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken auf dem Markt.
-- **Market Tracking** - Ein filterbares Diagramm, in dem Sie bis zu fünf andere Marken auswählen können, um Share of Voice über Threads hinweg zu vergleichen.
+- **Markenerwähnungen in Threads** – Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken am Markt.
+- **Markt-Tracking** – Ein filterbares Diagramm, in dem Sie bis zu fünf Marken der Konkurrenz auswählen können, um Share of Voice über Threads hinweg zu vergleichen.
 
 ### Sentiment-Analyse
 
@@ -125,9 +125,9 @@ Durch Klicken auf **Details** bei einem beliebigen Thema wird ein Panel mit eine
 
 ## Ausprobieren in der Demo
 
-Sehen Sie sich die zitierte Reddit-Sichtbarkeits- und Reputationsanalyse-Opportunity in Aktion an, indem Sie die Demo-Umgebung von Frescopa verwenden.
+Probieren Sie die zitierte Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ in der Frescopa-Demoumgebung aus.
 
-[Sehen Sie sich die zitierte Reddit Visibility &amp; Reputation Analysis in der Frescopa Demo an](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Sehen Sie sich die zitierte „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ in der Frescopa Demo an](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
 
 ## Häufig gestellte Fragen
 
@@ -151,9 +151,9 @@ Der prozentuale Anteil Ihrer Marke an den gesamten Markenerwähnung innerhalb ei
 
 KI-Zitierungen zeigen, wie viele KI-Antworten einen bestimmten Thread zitierten. Höhere KI-Zitierungszahlen zeigen an, dass der Thread von KI-Systemen aktiv verwendet wird, wenn Antworten zu verwandten Themen generiert werden. Das bedeutet, dass das Sentiment in diesen Threads für die KI-Darstellung Ihrer Marke besonders wichtig ist.
 
-**Wie werden andere Marken auf dem Markt identifiziert?**
+**Wie werden andere Marken im Markt identifiziert?**
 
-Andere Marken auf dem Markt werden automatisch anhand der Branche Ihrer Marke und der Marken identifiziert, die in den analysierten Threads am häufigsten erwähnt werden. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
+Andere Marken im Markt werden automatisch anhand der Branche Ihrer Marke und der in den analysierten Threads am häufigsten erwähnten Marken identifiziert. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
 
 **Wie oft wird die Analyse aktualisiert?**
 

@@ -22,16 +22,16 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1041'
-ht-degree: 83%
+ht-degree: 100%
 ---
 
 # Analyse der Sichtbarkeit und Reputation zitierter Web-Quellen
 
 Wenn KI-Systeme Fragen zu Ihrer Marke beantworten, greifen sie auf eine Reihe von häufig zitierten URLs zurück – Web-Seiten von Drittanbietern, auf die in KI-generierten Antworten häufig verwiesen wird. Wie Ihre Marke auf diesen Seiten dargestellt wird, beeinflusst direkt, wie KI-Systeme sie den Benutzenden präsentieren.
 
-Die Opportunity Visibility &amp; Reputation Analysis der zitierten Web-Quellen analysiert die am häufigsten zitierten URLs, die für Eingabeaufforderungen in Ihrem Markenpräsenz-Dashboard-Eingabeaufforderungssatz erkannt wurden. Es wertet Markenerwähnungen, Sentiment, Share of Voice und wiederkehrende Themen auf diesen Seiten aus. Anschließend werden priorisierte Empfehlungen angezeigt, um die Wahrnehmung Ihrer Marke in den Inhalten zu verbessern, auf die KI-Systeme am meisten zurückgreifen.
+Die Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Web-Quellen“ analysiert die am häufigsten zitierten URLs, die für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Es wertet Markenerwähnungen, Sentiment, Share of Voice und wiederkehrende Themen auf diesen Seiten aus. Anschließend werden priorisierte Empfehlungen angezeigt, um die Wahrnehmung Ihrer Marke in den Inhalten zu verbessern, auf die KI-Systeme am meisten zurückgreifen.
 
 Es werden vier Schlüsselmetriken angezeigt:
 
@@ -40,11 +40,11 @@ Es werden vier Schlüsselmetriken angezeigt:
 - **Markenerwähnungen (Seiten)**: Wie häufig Ihre Marke auf den analysierten Seiten erwähnt wird.
 - **Gesamt-Sentiment (Seiten)**: Das allgemeine Sentiment zu Ihrer Marke auf den analysierten Seiten.
 
-![Dashboard zur Sichtbarkeits- und Reputationsanalyse der zitierten Webquellen](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
+![Dashboard der Analyse der Sichtbarkeit und Reputation zitierter Web-Quellen](/help/dashboards/opportunities/assets/cited-sentiment-overview.png)
 
 ## Funktionsweise
 
-Adobe Brand Visibility identifiziert die am häufigsten zitierten URLs, die in KI-generierten Antworten auf Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ erwähnt werden. Diese Seiten werden hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Es vergleicht die Leistung Ihrer Marke mit anderen Marken auf dem Markt, identifiziert wiederkehrende Themen und generiert Empfehlungen, um Wahrnehmungslücken auf den Seiten zu schließen, die für KI-Systeme am wichtigsten sind.
+Adobe Brand Visibility identifiziert die am häufigsten zitierten URLs, die in KI-generierten Antworten auf Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ erwähnt werden. Diese Seiten werden hinsichtlich Markenerwähnungen, Sentiment, Share of Voice und KI-Zitierungen analysiert. Die Leistung Ihrer Marke wird mit der der anderen Marken am Markt verglichen, wiederkehrende Themen werden ermittelt und Empfehlungen zum Schließen von Wahrnehmungslücken auf den für KI-Systeme wichtigsten Seiten werden generiert.
 
 Wenn für die Prompts in Ihrem Prompt-Set keine zitierten URLs gefunden werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 
@@ -74,14 +74,14 @@ Die Registerkarte **Leistung** bietet eine detaillierte Aufschlüsselung der Lei
 
 ### Marktsituation
 
-Benchmarking gegenüber anderen Marken auf dem Markt auf der Grundlage der Häufigkeit der Co-Erwähnung.
+Benchmarking mit anderen Marken auf dem Markt anhand der Häufigkeit der gemeinsamer Erwähnungen.
 
 ![Marktsituation](/help/dashboards/opportunities/assets/cited-sentiment-landscape.png)
 
 Folgendes wird angezeigt:
 
-- **Markenerwähnung auf Seiten** - Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken auf dem Markt.
-- **Market Tracking** - Ein filterbares Diagramm, in dem Sie bis zu fünf andere Marken auswählen können, um Share of Voice über analysierte Seiten hinweg zu vergleichen.
+- **Markenerwähnungen auf Seiten** – Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken am Markt.
+- **Markt-Tracking** – Ein filterbares Diagramm, in dem Sie bis zu fünf andere Marken auswählen können, um Share of Voice über analysierte Seiten hinweg zu vergleichen.
 
 ### Sentiment-Analyse
 
@@ -112,7 +112,7 @@ Durch Klicken auf **Details** auf einem beliebigen Thema wird ein detaillierter 
 
 ## Ausprobieren in der Demo
 
-Sehen Sie sich die Gelegenheit zur Analyse der Sichtbarkeit und Reputation der zitierten Web-Quellen in Aktion an, indem Sie die Demo-Umgebung von Frescopa verwenden - [Anzeigen der Sichtbarkeit und Reputationsanalyse der zitierten Web-Quellen in der Frescopa-Demo](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
+Probieren Sie die Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Web-Inhalte“ in der Frescopa-Demoumgebung aus. [Sehen Sie sich die Analyse der Sichtbarkeit und Reputation zitierter Web-Inhalte in der Frescopa-Demo an](https://play.bv.now/org/demo-org/opportunities/cited-analysis/d3a8b217-9f4c-4e88-a612-6b7f91e5c044?siteId=frescopa-demo).
 
 ## Häufig gestellte Fragen
 
@@ -136,9 +136,9 @@ Share of Voice ist der prozentuale Anteil der Marke an der Gesamtanzahl der Mark
 
 KI-Zitierungen zeigen, wie viele KI-Antworten eine bestimmte Seite zitierten. Höhere KI-Zitierungszahlen zeigen an, dass die Seite von KI-Systemen aktiv verwendet wird, wenn Antworten zu verwandten Themen generiert werden. Das bedeutet, dass das Sentiment auf diesen Seiten für die KI-Darstellung Ihrer Marke besonders wichtig ist.
 
-**Wie werden andere Marken auf dem Markt identifiziert?**
+**Wie werden andere Marken im Markt identifiziert?**
 
-Andere Marken auf dem Markt werden automatisch anhand der Branche Ihrer Marke und der Marken identifiziert, die auf den analysierten Seiten am häufigsten erwähnt werden. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
+Andere Marken werden automatisch anhand der Branche Ihrer Marke und der auf den analysierten Seiten am häufigsten erwähnten Marken identifiziert. Sie können auch manuell bis zu fünf Marken auswählen, um sie im Markt-Tracking-Diagramm zu vergleichen.
 
 **Wie oft wird die Analyse aktualisiert?**
 
