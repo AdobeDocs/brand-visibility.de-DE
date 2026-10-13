@@ -27,33 +27,33 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3195'
-ht-degree: 93%
+ht-degree: 100%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
 
-## 2026-10-03
+## 03.10.2026
 
 **Neue Funktionen:**
 
 * **KI-Sichtbarkeit**
-  * **Explizite monatliche Momentaufnahmen** - Ein Monatsselektor ersetzt rollierende Datumsbereiche durch KPI-Vergleiche zwischen Monaten und einem „Daten durch“-Indikator für den aktuellen Monat, sodass Ihre Auswahl mit der Berechnung der zugrunde liegenden Daten übereinstimmt.
-* **Agent Traffic und Referral Traffic**
-  * **Beständige benutzerdefinierte Datumsbereiche** - Benutzerdefinierte Wochenauswahlen, einschließlich teilweiser Wochen, bleiben nun über Aktualisierungen und freigegebene URLs hinweg intakt, sodass ein freigegebener Link für die ausgewählten Daten geöffnet wird.
-* **Arbeitsbereich „Möglichkeiten“**
-  * **Übersichtlichere Optimierungsprüfungen** - In der URL-Liste eines Experiments zeigen optimierte Seiten jetzt eine grüne Prüfung an, und Seiten, die nicht als optimiert bestätigt wurden, zeigen eine orangefarbene Warnung mit dem HTTP-Status-Code an, sodass Sie sehen können, welche Seiten weiterhin Aufmerksamkeit benötigen.
+  * **Explizite monatliche Momentaufnahmen** – Ein Monatsauswahlelement ersetzt rollierende Datumsbereiche und umfasst KPI-Monatsvergleiche und einen Indikator für Daten bis zu einem bestimmten Zeitpunkt für den aktuellen Monat. Ihre Auswahl stimmt also mit der Berechnung der zugrunde liegenden Daten überein.
+* **Agent-basierter Traffic und Referral Traffic**
+  * **Persistente benutzerdefinierte Datumsbereiche** – Benutzerdefinierte Wochenauswahlen, einschließlich teilweiser Wochen, werden jetzt auch bei Aktualisierungen und freigegebenen URLs beibehalten. Wenn ein freigegebener Link geöffnet wird, werden also jetzt die ausgewählten Datumsangaben angezeigt.
+* **Möglichkeiten und Arbeitsbereich „Möglichkeiten“**
+  * **Übersichtlichere Optimierungsprüfungen** – In der URL-Liste eines Experiments werden optimierte Seiten jetzt mit einem grünen Häkchen angezeigt. Seiten, die nicht als optimiert bestätigt wurden, werden mit einer orangefarbenen Warnung mit dem HTTP-Status-Code angezeigt, sodass Sie sehen können, welche Seiten weiterhin überprüft werden müssen.
 
-### Fehlerkorrekturen
+### Fehlerbehebungen
 
-* Es wurden entfernte Wettbewerber korrigiert, die in der KI-Sichtbarkeit verharren. Sie verschwinden jetzt sofort aus dem Marktvergleich und dem historischen Vergleich, mit einer Ladeüberlagerung, während die Metriken aktualisiert werden.
-* Es wurde ein Problem behoben, durch das Agent-Traffic- und Referral Traffic-Dashboards auf veraltete Wochen zurückfielen und unerwartet benutzerdefinierte Wochen ausgewählt wurden, anstatt die aktuell verfügbaren Daten zu verwenden.
-* Es wurde ein vollständiger Absturz der Prompt-Strategie behoben, wenn die Domain eines Mitbewerbers fehlte.
-* Es wurde eine Gelegenheit behoben, bei der die Workspace-Inhaltsvergleichsvorschau bei veralteten Download-Links fehlschlug. Jetzt werden fehlende Quelldateien gemeldet.
-* Es wurde ein Problem behoben, bei dem bereitgestellte Optimierungen mit „Nicht optimiert“ beschriftet wurden, wenn ihr Quellinhalt geändert wurde oder die Kopfzeilen für die letzte Änderung fehlten. Sie bleiben jetzt mit einer erläuternden Warnung „Optimiert“.
+* Es wurde ein Fehler behoben, durch den entfernte Konkurrenz weiterhin in der KI-Sichtbarkeit verbleibt. Jetzt wird sie sofort aus dem Marktvergleich und dem historischen Vergleich entfernt, wobei während der Aktualisierung der Metriken eine Überlagerung für das Laden eingeblendet wird.
+* Es wurde ein Fehler behoben, durch den Dashboards für Agent-basierten Traffic und Referral Traffic zu veralteten Wochen zurückkehren und unerwartet benutzerdefinierte Wochen ausgewählt wurden, anstatt die aktuell verfügbaren Daten zu verwenden.
+* Es wurde ein Fehler behoben, durch den die Prompt-Strategie vollständig abstürzte, wenn die Domain von Konkurrenz fehlte.
+* Es wurde ein Fehler behoben, durch den bei veralteten Download-Links die Vergleichsvorschauen von Inhalten für den Arbeitsbereich „Möglichkeiten“ fehlschlugen. Jetzt werden fehlende Quelldateien gemeldet.
+* Es wurde ein Fehler behoben, durch den bereitgestellte Optimierungen mit dem Label „Nicht optimiert“ versehen wurden, wenn ihre Quellinhalte geändert wurden oder die Kopfzeilen für „Zuletzt geändert“ fehlten. Jetzt bleibt das Label „Optimiert“ erhalten und es wird eine erklärende Warnung angezeigt.
 * Mehrere Lokalisierungskorrekturen
 
 ## 26.09.2026
@@ -343,7 +343,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 **Neue Funktionen:**
 
-* **[Seite &#x200B;](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
+* **[Seite ](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
 * **[Verbesserte](/help/dashboards/customer-configuration.md) Kundenkonfiguration**: Zeigt alle Prompts (von Benutzenden hinzugefügt und automatisch generiert) als zentralisiertes Tracking für Themen und Prompts an.
 * **Aggregierte Prompt-Ausführungen**: Werden auf Themenebene angezeigt, um einen klareren Überblick über häufig ausgeführte Themen zu erhalten. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
 * **Verbesserte Barrierefreiheit**: Mehrere Verbesserungen zur Optimierung der Barrierefreiheit.
@@ -355,7 +355,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **Verbesserte Anmelde-Oberfläche**: Eine In-App-Organisationsauswahl für einfaches Wechseln.
 * **Automatische Aktualisierung der [Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Zeigt während des Onboardings generierte Kategorien an.
 * **Themen und Anzahl der Prompts**: Themenfilter und Anzahl der Prompts für jedes Thema in der Tabelle „Datenerkenntnisse“ hinzugefügt. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
 * **Benutzer-Agent-Filter**: Neu zu [Agent-basierter Traffic](/help/dashboards/agentic-traffic.md) hinzugefügt, um eine detailliertere Analyse der Traffic-Quelle zu ermöglichen.
 * **Eindeutige Agents in exportierten Ergebnissen**: Genauere Erkenntnisse zu eindeutigen Agents mit Treffern für jede URL im [Agent-basierten Traffic](/help/dashboards/agentic-traffic.md).
 
@@ -369,7 +369,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **[Markenpräsenz](/help/dashboards/brand-visibility-overview.md)**: KI-generierte Prompts sind jetzt beim Onboarding von Sites verfügbar und werden beim nächsten Ausführungszyklus für vorhandene Sites automatisch generiert.
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
 * **[Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Ordnen Sie beim Erstellen von Kategorien exakte URLs oder URL-Präfixe zu.
 
 **Fehlerbehebungen:**
