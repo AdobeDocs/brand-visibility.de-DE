@@ -26,15 +26,30 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 99bb63d46a9547ddca48f1c90ccf47b02cf2dcbe
-workflow-type: ht
-source-wordcount: '3195'
-ht-degree: 100%
+source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
+workflow-type: tm+mt
+source-wordcount: '3369'
+ht-degree: 95%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
+
+## 2026-10-09
+
+**Neue Funktionen:**
+
+* **Markenaussagen**
+  * **Suche in allen Ansprüchen** - Suchen Sie in Markenansprüchen den Anspruchstext in der Liste „Alle Ansprüche“, wobei Zählungen, Filter und Paginierung synchron bleiben, sodass Sie direkt zu einem bestimmten Anspruch springen können.
+* **KI-Sichtbarkeit**
+  * **Eingabeaufforderungen vor dem Tracking auswählen** - Wenn Sie ein Thema in der KI-Sichtbarkeit verfolgen, können Sie jetzt die einzelnen Eingabeaufforderungen auswählen, die hinzugefügt werden sollen, anstatt jede Eingabeaufforderung automatisch hinzuzufügen, sodass das Tracking nur die gewünschten Eingabeaufforderungen abdeckt.
+* **Prompt-Strategie**
+  * **Sicherere Vorschlagsaktionen** - Auf den Vorschlagskarten für die Eingabeaufforderungsstrategie wird „Alle verfolgen“ jetzt vor „Schließen“ angezeigt, sodass es weniger wahrscheinlich ist, dass ein Vorschlag versehentlich abgelehnt wird.
+* **Prompt-Bibliothek**
+  * **Klarerer Hintergrundfortschritt** - Prompte Importe, Schreibvorgänge und Löschvorgänge zeigen jetzt einen zuverlässigeren Status an, während die Arbeit im Hintergrund fortgesetzt wird, sodass Sie feststellen können, ob Ihre Änderungen noch verarbeitet oder abgeschlossen sind.
+  * **Sicheres Löschen mit Eingabeaufforderung** - Die Löschbestätigung warnt jetzt davor, dass historische Daten dauerhaft entfernt werden, und mit einer neu gestalteten Feedback-Karte können Sie optional erklären, warum Sie löschen, damit Sie wissen, was Sie aufgeben, bevor Sie bestätigen
+
 
 ## 03.10.2026
 
