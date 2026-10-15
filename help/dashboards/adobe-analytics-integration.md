@@ -115,7 +115,7 @@ KI-Sichtbarkeit ist nur ein Teil der Geschichte. Um zu verstehen, ob Ihre Optimi
 
 In diesem Video wird die Ansicht **Geschäftliche Auswirkungen** vorgestellt. Sie kombiniert Adobe Brand Visibility mit Adobe Analytics, um zu zeigen, wie KI-generierter Traffic zu Interaktion, Konversionen und Umsatz führt, damit Sie den wahren Wert Ihrer KI-Präsenz messen können.
 
->[!VIDEO](https://video.tv.adobe.com/v/3492503/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3492512/?captions=ger&learn=on){transcript=true}
 
 ## Funktionsweise {#how-it-works}
 

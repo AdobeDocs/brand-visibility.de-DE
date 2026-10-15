@@ -88,7 +88,7 @@ Für die manuelle Einrichtung müssen Sie den Worker manuell mit Ihrer Domain ve
 
 ## Option 1: Geführtes Setup in Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3502223/?quality=12&learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3502231/?captions=ger&quality=12&learn=on){transcript=true}
 
 1. Öffnen Sie die **CDN-Konfiguration** für die URL, die Sie konfigurieren möchten.
 2. Wählen Sie unter **Optimierungen für AI Agents bereitstellen** bei Bedarf die Option **Aktivieren** aus.
