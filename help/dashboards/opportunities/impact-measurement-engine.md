@@ -2,18 +2,16 @@
 title: Engine zur Wirkungsmessung
 description: Erfahren Sie, wie die Engine zur Wirkungsmessung die über den Arbeitsbereich „Möglichkeiten“ bereitgestellten Auswirkungen von Optimierungen in der Praxis validiert.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '769'
 ht-degree: 100%
-
 ---
-
 
 # Engine zur Wirkungsmessung
 
 Die Engine zur Wirkungsmessung validiert, ob eine Optimierung, die über den Arbeitsbereich „Möglichkeiten“ bereitgestellt wird, Ihre KI-Sichtbarkeit tatsächlich verbessert hat, indem sie eine bereitgestellte Empfehlung in ein messbares, verifiziertes Ergebnis verwandelt hat.
 
-Bei unterstützten Möglichkeitstypen wie **Content-Sichtbarkeit wiederherstellen** misst die Engine zur Wirkungsmessung automatisch die Optimierungsleistung und zeigt die wichtigsten Ergebnisse im Arbeitsbereich „Möglichkeiten“ an.Wenn eine geeignete Optimierung bereitgestellt wird, führt Adobe Brand Visibility Folgendes aus:
+Bei unterstützten Möglichkeitstypen wie **Content-Sichtbarkeit wiederherstellen** misst die Engine zur Wirkungsmessung automatisch die Optimierungsleistung und zeigt die wichtigsten Ergebnisse im Arbeitsbereich „Möglichkeiten“ an. Wenn eine geeignete Optimierung bereitgestellt wird, führt Adobe Brand Visibility Folgendes aus:
 
 1. Erfasst die Grundleistung vor der Bereitstellung der Optimierung.
 1. Stellt die Optimierung für die ausgewählten URLs bereit.
@@ -35,7 +33,7 @@ Dieser Workflow bietet ein durchgängiges Optimierungserlebnis – von der Empfe
 
 **Wie viel Zeit benötigen Optimierungsmessungen?**
 
-Experimente zur Wiederherstellung der Content-Sichtbarkeit sind in der Regel nach ca. zwei Wochen abgeschlossen.Während dieser Zeit bewertet die Engine zur Wirkungsmessung kontinuierlich die bereitgestellte Optimierung, bevor die Auswirkungsanalyse generiert wird.
+Experimente zur Wiederherstellung der Content-Sichtbarkeit sind in der Regel nach ca. zwei Wochen abgeschlossen. Während dieser Zeit bewertet die Engine zur Wirkungsmessung kontinuierlich die bereitgestellte Optimierung, bevor die Auswirkungsanalyse generiert wird.
 
 **Wie sollte ich URLs für die Optimierung auswählen?**
 
@@ -67,7 +65,7 @@ Nein. Jede ausgewählte Seite wird optimiert. Die Engine zur Wirkungsmessung kan
 
 **Könnte die Saisonabhängigkeit die Analyseergebnisse beeinflussen?**
 
-Nein. Die Engine zur Wirkungsmessung bewertet einen festen Satz von Mess-Prompts vor und nach der Bereitstellung und ermöglicht so einen Vergleich unter gleichen Bedingungen.Während die Saisonabhängigkeit Metriken wie den Website-Traffic oder die Beliebtheit der Seite beeinflussen kann, hat sie keinen Einfluss auf die Zitierungsrate oder die Verbesserungen der Content-Sichtbarkeit, die von der Wirkungsanalyse gemeldet wurden.
+Nein. Die Engine zur Wirkungsmessung bewertet einen festen Satz von Mess-Prompts vor und nach der Bereitstellung und ermöglicht so einen Vergleich unter gleichen Bedingungen. Während die Saisonabhängigkeit Metriken wie den Website-Traffic oder die Beliebtheit der Seite beeinflussen kann, hat sie keinen Einfluss auf die Zitierungsrate oder die Verbesserungen der Content-Sichtbarkeit, die von der Wirkungsanalyse gemeldet wurden.
 
 **Warum wird für meine Bereitstellung keine Wirkungsanalyse angezeigt?**
 

@@ -2,12 +2,10 @@
 title: Überblick über Brand Visibility
 description: Erfahren Sie, wie Brand Visibility die KI-Sichtbarkeit Ihrer Organisation anhand der von Ihnen konfigurierten Prompt-Strategie misst.
 source-git-commit: 996d3f49558b5955667946722be051805039634f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 100%
-
 ---
-
 
 # Überblick über Brand Visibility
 

@@ -2,12 +2,10 @@
 title: Zitierungsversuch
 description: Erfahren Sie, wie Vorschläge für Zitierungsversuche Ihnen dabei helfen, Lücken in der Prompt-Bibliothek zu identifizieren, indem Sie Prompts für Seiten empfehlen, die KI-Systeme bereits zitieren.
 source-git-commit: ec95f76ba93fe891f748a03772e2bda206c3fd6a
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 100%
-
 ---
-
 
 # Zitierungsversuch
 

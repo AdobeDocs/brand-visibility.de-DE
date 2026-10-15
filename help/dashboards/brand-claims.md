@@ -2,7 +2,7 @@
 title: Markenaussagen
 description: Erfahren Sie, wie Markenaussagen in Adobe Brand Visibility aufzeigen, was KI-Systeme über Ihre Marke sagen. So können Sie Wahrnehmungen ermitteln, Aussagen priorisieren und angemessen handeln.
 source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1236'
 ht-degree: 100%
 ---

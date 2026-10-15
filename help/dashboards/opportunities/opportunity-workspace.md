@@ -2,12 +2,10 @@
 title: Arbeitsbereich „Möglichkeiten“
 description: Erfahren Sie, wie Sie mit dem Arbeitsbereich „Möglichkeiten“ Initiativen zur KI-Sichtbarkeitsoptimierung planen, ausführen und tracken und Ergebnisse mit der Engine zur Wirkungsmessung messen können.
 source-git-commit: d06acac997675bce05c7e314f9a5a3916343f065
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '492'
 ht-degree: 100%
-
 ---
-
 
 # Arbeitsbereich „Möglichkeiten“
 

@@ -3,12 +3,10 @@ title: Integration von Customer Journey Analytics
 description: Erfahren Sie, wie Sie Customer Journey Analytics (CJA) mit Adobe Brand Visibility verbinden können, um KI-gestützte Auffindbarkeit, Site-Interaktion und Geschäftsergebnisse im Dashboard „Referral Traffic“ zu messen.
 feature: Referral Traffic
 source-git-commit: 5fbf99d1003739eb239cd7ad725c858ba5d7c853
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1534'
 ht-degree: 100%
-
 ---
-
 
 # Integration von Customer Journey Analytics
 
@@ -74,7 +72,7 @@ Der Verbindungsfluss beginnt im Dashboard [Referral Traffic](/help/dashboards/re
 
 >[!NOTE]
 >
->Die vorgeschlagenen Datenansichten und Feldzuordnungen dienen lediglich als Empfehlung.Überprüfen Sie sie vor dem Speichern, insbesondere wenn die Datenansicht benutzerdefinierte XDM-Komponentennamen verwendet.
+>Die vorgeschlagenen Datenansichten und Feldzuordnungen dienen lediglich als Empfehlung. Überprüfen Sie sie vor dem Speichern, insbesondere wenn die Datenansicht benutzerdefinierte XDM-Komponentennamen verwendet.
 
 ### Nach Herstellen der Verbindung {#after-connect}
 
@@ -185,7 +183,7 @@ Ja. Vorschläge sind vorausgefüllt – Wählen Sie vor dem Speichern eine ander
 
 F: Welche Daten werden erfasst oder gespeichert?
 
-Siehe [Aufgenommene Daten](#data-ingested) oben.Adobe Brand Visibility ruft aggregierte CJA-Berichtsergebnisse für die Dimensionen und Metriken ab, die beim Setup ausgewählt wurden – über diese Integration werden keine Zeilen auf Ereignisebene angefordert.
+Siehe [Aufgenommene Daten](#data-ingested) oben. Adobe Brand Visibility ruft aggregierte CJA-Berichtsergebnisse für die Dimensionen und Metriken ab, die beim Setup ausgewählt wurden – über diese Integration werden keine Zeilen auf Ereignisebene angefordert.
 
 F: Werden Benutzerkennungen aufgenommen?
 
@@ -201,7 +199,7 @@ Daten werden **täglich** aktualisiert (ganzer Vortag nach Abschluss der Aufstoc
 
 F: Werden historische Daten aufgestockt?
 
-Ja. Beim ersten Setup werden die letzten vier vollen Kalenderwochen und die aktuelle Kalenderwoche bis zum Vortag aufgestockt.Weitere Informationen finden Sie unter [Nach Herstellen der Verbindung](#after-connect).
+Ja. Beim ersten Setup werden die letzten vier vollen Kalenderwochen und die aktuelle Kalenderwoche bis zum Vortag aufgestockt. Weitere Informationen finden Sie unter [Nach Herstellen der Verbindung](#after-connect).
 
 F: Kann ich die Datenansicht später ändern?
 

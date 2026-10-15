@@ -6,27 +6,36 @@ autotag-review: '2026-07-15T17:43:32.482Z'
 TQID: 'https://experienceleague.adobe.com/-6jlC0LzPlLvJwhl07pgeT3BDbzeP-K7LrfyhepJ5UA'
 product_v2:
   - id: d830747e-f8f3-4fce-8eff-d53b333b1639
+    internal-label: Brand Visibility
 feature_v2:
   - id: c898dfb2-0885-42fb-b2af-b2d756752646
+    internal-label: Best practices
   - id: e0828736-236a-487b-a478-5a635455eadc
+    internal-label: Traffic analytics
 subfeature_v2:
   - id: e06fae5f-830b-4222-a469-b5e148d36465
+    internal-label: Agentic traffic
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
   - id: f8a45b24-4be7-4f1b-909b-60d06b483a20
+    internal-label: Leader
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
   - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
+    internal-label: Accessibility
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
+    internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
+    internal-label: Insights
 source-git-commit: 1037f57d6d326d1ea64274af6817e13f8b6994a2
-workflow-type: ht
-source-wordcount: 1725
+workflow-type: tm+mt
+source-wordcount: '1725'
 ht-degree: 100%
-
 ---
-
 
 # Adobe Brand Visibility – Best Practices
 
@@ -188,7 +197,7 @@ Mit folgenden Schritten können Sie den Fortschritt überwachen:
    * Verwenden Sie Attributionsfunktionen, um Verbesserungen der Sichtbarkeit mit Traffic, Interaktion und Konversionen zu verknüpfen. Mit Attributionsfunktionen in Adobe Brand Visibility können Sie Verbesserungen bei Sichtbarkeitsmetriken (Erwähnungen, Zitierungen, Sentiment) mit echten Geschäftsergebnissen wie Site-Traffic, Benutzerinteraktionen und Konversionen verbinden. Dies belegt den ROI Ihrer Optimierungsmaßnahmen.
    * Verfolgen Sie Änderungen in Agent-basiertem und Referral Traffic, um den ROI der Optimierungen zu validieren.
 1. Verbessern Sie Ihre Inhalte.
-   * Verwenden Sie das [Dashboard „Möglichkeiten“](/help/dashboards/opportunities-overview.md) in Adobe Brand Visibility, um speziell empfohlene unmittelbare Änderungen an Ihrer Site zu ermitteln und umzusetzen.Siehe [Möglichkeiten](/help/dashboards/opportunities-overview.md) (messen Sie dann die Ergebnisse). Prüfen Sie regelmäßig den Abschnitt „Möglichkeiten“ und ergreifen Sie Maßnahmen anhand der bereitgestellten Empfehlungen.
+   * Verwenden Sie das [Dashboard „Möglichkeiten“](/help/dashboards/opportunities-overview.md) in Adobe Brand Visibility, um speziell empfohlene unmittelbare Änderungen an Ihrer Site zu ermitteln und umzusetzen. Siehe [Möglichkeiten](/help/dashboards/opportunities-overview.md) (messen Sie dann die Ergebnisse). Prüfen Sie regelmäßig den Abschnitt „Möglichkeiten“ und ergreifen Sie Maßnahmen anhand der bereitgestellten Empfehlungen.
    * Priorisieren Sie Seiten mit abnehmender Sichtbarkeit.
    * Aktualisieren Sie Ihre Website und andere Inhalte, um sie relevanter für die Prompts zu machen, die Sie ansprechen möchten.
    * Fügen Sie Ihren Seiten häufig gestellte Fragen hinzu, um Antworten auf gängige Fragen zu geben.
