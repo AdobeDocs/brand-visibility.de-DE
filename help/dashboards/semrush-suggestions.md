@@ -2,12 +2,10 @@
 title: Semrush-Vorschläge
 description: Erfahren Sie, wie Semrush-Vorschläge in der Prompt-Strategie die KI-Sichtbarkeitsdaten von Semrush in einen kuratierten Themenkomplex verwandeln, der es wert ist, verfolgt zu werden.
 source-git-commit: 7dc90f58c399218153bd1014b9d058998b0bd6a6
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '767'
 ht-degree: 100%
-
 ---
-
 
 # Semrush-Vorschläge
 
@@ -55,7 +53,7 @@ Die Thementabelle enthält immer Folgendes:
 Die letzte Spalte hängt von der Kategorie ab:
 
 * Bei den meisten Kategorien zeigt die Spalte **Erwähnungen nach Marke** an, wie oft jede Marke – Ihre und die Ihrer Konkurrenten – in KI-Antworten zu diesem Thema erwähnt wird, sodass Sie sehen können, wo Sie stehen. Ihre Marke wird zuerst aufgeführt.
-* Bei **KI-Engine-Lücken** zeigt die Tabelle stattdessen den **Rang Ihrer Marke bei jeder KI-Engine** (ChatGPT, Gemini, KI-Überblick und KI-Modus) für das jeweilige Thema an – beispielsweise „#3“ oder „Fehlt“, wenn Ihre Marke nicht aufgeführt ist.Dadurch können Sie leicht die Engines erkennen, bei denen Sie nicht vorkommen.
+* Bei **KI-Engine-Lücken** zeigt die Tabelle stattdessen den **Rang Ihrer Marke bei jeder KI-Engine** (ChatGPT, Gemini, KI-Überblick und KI-Modus) für das jeweilige Thema an – beispielsweise „#3“ oder „Fehlt“, wenn Ihre Marke nicht aufgeführt ist. Dadurch können Sie leicht die Engines erkennen, bei denen Sie nicht vorkommen.
 
 ## Tracking-Vorschläge {#tracking-suggestions}
 
@@ -75,4 +73,4 @@ Neu hinzugefügte Prompts müssen verarbeitet werden, bevor sie zur Markenpräse
 
 ## Top-Möglichkeiten {#top-opportunities}
 
-Im oberen Bereich der Prompt-Strategie werden in einer Reihe von Hervorhebungskacheln Ihre hochwertigsten Semrush-Möglichkeiten auf einen Blick angezeigt – jede Kachel enthält die Anzahl der Themen und deren gesamtes Suchvolumen, mit einer Verknüpfung, über die der vollständige Vorschlag aufgerufen werden kann.Nutzen Sie diese, um direkt zu den Möglichkeiten zu springen, die Ihre Aufmerksamkeit am meisten verdienen.
+Im oberen Bereich der Prompt-Strategie werden in einer Reihe von Hervorhebungskacheln Ihre hochwertigsten Semrush-Möglichkeiten auf einen Blick angezeigt – jede Kachel enthält die Anzahl der Themen und deren gesamtes Suchvolumen, mit einer Verknüpfung, über die der vollständige Vorschlag aufgerufen werden kann. Nutzen Sie diese, um direkt zu den Möglichkeiten zu springen, die Ihre Aufmerksamkeit am meisten verdienen.

@@ -2,16 +2,14 @@
 title: Markenverwaltung
 description: Erfahren Sie, wie Sie mit der Markenverwaltung Marken erstellen, Märkte konfigurieren, URLs und Verbindungen verwalten und Prompts organisieren können.
 source-git-commit: 298beffb28570abcd06cc760fa624826d8a6809d
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1121'
 ht-degree: 100%
-
 ---
-
 
 # Markenverwaltung
 
-Die Markenverwaltung ist der zentrale Ort, an dem Sie die von Ihnen in Adobe Brand Visibility überwachten Marken konfigurieren und verwalten können.Von hier aus können Sie Marken erstellen, die Märkte konfigurieren, in denen Ihre Marke überwacht wird, Websites und Aliasse verwalten, Prompts organisieren und andere Marken in Ihrem Markt verfolgen.
+Die Markenverwaltung ist der zentrale Ort, an dem Sie die von Ihnen in Adobe Brand Visibility überwachten Marken konfigurieren und verwalten können. Von hier aus können Sie Marken erstellen, die Märkte konfigurieren, in denen Ihre Marke überwacht wird, Websites und Aliasse verwalten, Prompts organisieren und andere Marken in Ihrem Markt verfolgen.
 
 Jede Markenpräsenz, Prompt-Strategie, Prompt-Bibliothek und Möglichkeit in Adobe Brand Visibility ist mit einer Marke verknüpft.
 
@@ -157,7 +155,7 @@ Sie können beispielsweise Abkürzungen, Produktnamen oder häufig verwendete Ma
 
 ## Verwalten von Kategorien {#manage-categories}
 
-Kategorien dienen dazu, Prompts für eine Marke in all ihren Märkten zu organisieren.Sie bieten eine konsistente Möglichkeit, verwandte Prompts unabhängig vom Markt, in dem sie getrackt werden, zu organisieren, zu filtern und Berichte dazu zu erstellen.
+Kategorien dienen dazu, Prompts für eine Marke in all ihren Märkten zu organisieren. Sie bieten eine konsistente Möglichkeit, verwandte Prompts unabhängig vom Markt, in dem sie getrackt werden, zu organisieren, zu filtern und Berichte dazu zu erstellen.
 
 Jede Kategorie enthält eine Sammlung von Prompts, die nach einem gemeinsamen Thema gruppiert sind.
 

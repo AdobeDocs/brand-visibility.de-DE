@@ -2,12 +2,10 @@
 title: Prompt-Verwaltung
 description: Erfahren Sie in Adobe Brand Visibility (früher LLM Optimizer), wie Sie mit der Prompt-Verwaltung die Prompts definieren, organisieren und verwalten können, mit denen die Sichtbarkeit Ihrer Marke über KI-Plattformen hinweg gemessen wird.
 source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 100%
-
 ---
-
 
 # Prompt-Verwaltung {#prompt-management}
 
@@ -67,7 +65,7 @@ Die Prompt-Strategie basiert auf vier Vorschlagsquellen (klicken Sie für weiter
 
 ### Hinzufügen von Vorschlägen zur Ihrer Bibliothek {#adding-suggestions}
 
-Um auf einen Vorschlag zu reagieren, überprüfen Sie die Prompts oder Themen einer Empfehlung und wählen Sie **Verfolgen** aus. Sie können bestimmte Prompts auswählen, um die gesamte Empfehlung gleichzeitig hinzuzufügen oder nachzuverfolgen.In einem Bestätigungsdialogfeld werden dann die ausgewählten Prompts zu Ihrer Prompt-Bibliothek hinzugefügt.
+Um auf einen Vorschlag zu reagieren, überprüfen Sie die Prompts oder Themen einer Empfehlung und wählen Sie **Verfolgen** aus. Sie können bestimmte Prompts auswählen, um die gesamte Empfehlung gleichzeitig hinzuzufügen oder nachzuverfolgen. In einem Bestätigungsdialogfeld werden dann die ausgewählten Prompts zu Ihrer Prompt-Bibliothek hinzugefügt.
 
 Neu hinzugefügte Prompts müssen verarbeitet werden, bevor sie zur Markenpräsenz beitragen – weitere Informationen finden Sie unter [Prompt-Bibliothek](#prompt-library).
 
@@ -96,7 +94,7 @@ Für die bestmöglichen Ergebnisse:
 
 >[!NOTE]
 >
->Neu hinzugefügte Prompts müssen erst verarbeitet werden, bevor sie in die Metriken zur Markenpräsenz einfließen.Je nach Größe Ihrer Prompt-Bibliothek kann dies bis zu 24 Stunden dauern.
+>Neu hinzugefügte Prompts müssen erst verarbeitet werden, bevor sie in die Metriken zur Markenpräsenz einfließen. Je nach Größe Ihrer Prompt-Bibliothek kann dies bis zu 24 Stunden dauern.
 
 ## Erlebnisse der Prompt-Bibliothek {#prompt-library-experiences}
 

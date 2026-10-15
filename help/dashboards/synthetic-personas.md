@@ -2,18 +2,16 @@
 title: Synthetische Personas
 description: Erfahren Sie, wie Sie mit Vorschlängen synthetischer Personas Ihre Prompt-Bibliothek mit Prompts erweitern können, die widerspiegeln, wie verschiedene Zielgruppensegmente mit KI-Suchen interagieren.
 source-git-commit: bef16c314ff90f929b2510f781d186bcc24299fe
-workflow-type: ht
+workflow-type: tm+mt
 source-wordcount: '434'
 ht-degree: 100%
-
 ---
-
 
 # Synthetische Personas
 
 Vorschläge synthetischer Personas helfen Ihnen dabei, Ihre Prompt-Bibliothek zu erweitern, indem sie Prompts generieren, die widerspiegeln, wie verschiedene Zielgruppensegmente mit KI-Suchen interagieren.
 
-Statt sich auf vordefinierte Personas zu stützen, analysiert Adobe Brand Visibility Ihre bestehende Suchzielgruppe, um die Arten von Benutzenden zu identifizieren, die sich bereits auf Ihrer Website umsehen.Anschließend werden realistische Prompts für die KI-Suche generiert, deren Fragen die jeweilige Zielgruppe wahrscheinlich stellen wird, sodass Sie die Markenpräsenz über ein breiteres Spektrum an Customer Journeys hinweg messen können.
+Statt sich auf vordefinierte Personas zu stützen, analysiert Adobe Brand Visibility Ihre bestehende Suchzielgruppe, um die Arten von Benutzenden zu identifizieren, die sich bereits auf Ihrer Website umsehen. Anschließend werden realistische Prompts für die KI-Suche generiert, deren Fragen die jeweilige Zielgruppe wahrscheinlich stellen wird, sodass Sie die Markenpräsenz über ein breiteres Spektrum an Customer Journeys hinweg messen können.
 
 ## Funktionsweise von Vorschlägen synthetischer Personas {#how-it-works}
 
