@@ -27,28 +27,28 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3369'
-ht-degree: 95%
+ht-degree: 100%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
 
-## 2026-10-09
+## 09.10.2026
 
 **Neue Funktionen:**
 
 * **Markenaussagen**
-  * **Suche in allen Ansprüchen** - Suchen Sie in Markenansprüchen den Anspruchstext in der Liste „Alle Ansprüche“, wobei Zählungen, Filter und Paginierung synchron bleiben, sodass Sie direkt zu einem bestimmten Anspruch springen können.
+  * **Durchsuchen aller Aussagen** – Durchsuchen Sie in Markenaussagen den Aussagentext in der Liste „Alle Aussagen“, wobei Anzahl, Filter und Paginierung synchron bleiben. Auf diese Weise können Sie direkt zu einer bestimmten Aussage springen.
 * **KI-Sichtbarkeit**
-  * **Eingabeaufforderungen vor dem Tracking auswählen** - Wenn Sie ein Thema in der KI-Sichtbarkeit verfolgen, können Sie jetzt die einzelnen Eingabeaufforderungen auswählen, die hinzugefügt werden sollen, anstatt jede Eingabeaufforderung automatisch hinzuzufügen, sodass das Tracking nur die gewünschten Eingabeaufforderungen abdeckt.
+  * **Auswählen von Prompts vor dem Tracking** – Wenn Sie ein Thema in der KI-Sichtbarkeit verfolgen, können Sie jetzt die einzelnen Prompts auswählen, die hinzugefügt werden sollen, anstatt jeden Prompt automatisch hinzuzufügen. Auf diese Weise deckt das Tracking nur die gewünschten Prompts ab.
 * **Prompt-Strategie**
-  * **Sicherere Vorschlagsaktionen** - Auf den Vorschlagskarten für die Eingabeaufforderungsstrategie wird „Alle verfolgen“ jetzt vor „Schließen“ angezeigt, sodass es weniger wahrscheinlich ist, dass ein Vorschlag versehentlich abgelehnt wird.
+  * **Sicherere Vorschlagsaktionen** – Auf den Vorschlagskarten für die Prompt-Strategie wird „Alle verfolgen“ jetzt vor „Verwerfen“ angezeigt. Auf diese Weise ist es unwahrscheinlicher, dass ein Vorschlag versehentlich verworfen wird.
 * **Prompt-Bibliothek**
-  * **Klarerer Hintergrundfortschritt** - Prompte Importe, Schreibvorgänge und Löschvorgänge zeigen jetzt einen zuverlässigeren Status an, während die Arbeit im Hintergrund fortgesetzt wird, sodass Sie feststellen können, ob Ihre Änderungen noch verarbeitet oder abgeschlossen sind.
-  * **Sicheres Löschen mit Eingabeaufforderung** - Die Löschbestätigung warnt jetzt davor, dass historische Daten dauerhaft entfernt werden, und mit einer neu gestalteten Feedback-Karte können Sie optional erklären, warum Sie löschen, damit Sie wissen, was Sie aufgeben, bevor Sie bestätigen
+  * **Klarerer Hintergrundfortschritt** – Import-, Schreib- und Löschvorgänge für Prompts zeigen jetzt einen zuverlässigeren Status an, während die Arbeit im Hintergrund fortgesetzt wird. Auf diese Weise können Sie feststellen, ob die Änderungen noch verarbeitet werden oder abgeschlossen sind.
+  * **Sichereres Löschen von Prompts** – In der Löschbestätigung wird jetzt davor gewarnt, dass historische Daten dauerhaft entfernt werden, und mit einer neu gestalteten Feedback-Karte können Sie optional erklären, warum Sie die Daten löschen. Auf diese Weise wissen Sie, was entfernt wird, bevor Sie den Vorgang bestätigen.
 
 
 ## 03.10.2026
@@ -358,7 +358,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 **Neue Funktionen:**
 
-* **[Seite &#x200B;](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
+* **[Seite ](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
 * **[Verbesserte](/help/dashboards/customer-configuration.md) Kundenkonfiguration**: Zeigt alle Prompts (von Benutzenden hinzugefügt und automatisch generiert) als zentralisiertes Tracking für Themen und Prompts an.
 * **Aggregierte Prompt-Ausführungen**: Werden auf Themenebene angezeigt, um einen klareren Überblick über häufig ausgeführte Themen zu erhalten. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
 * **Verbesserte Barrierefreiheit**: Mehrere Verbesserungen zur Optimierung der Barrierefreiheit.
@@ -370,7 +370,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **Verbesserte Anmelde-Oberfläche**: Eine In-App-Organisationsauswahl für einfaches Wechseln.
 * **Automatische Aktualisierung der [Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Zeigt während des Onboardings generierte Kategorien an.
 * **Themen und Anzahl der Prompts**: Themenfilter und Anzahl der Prompts für jedes Thema in der Tabelle „Datenerkenntnisse“ hinzugefügt. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
 * **Benutzer-Agent-Filter**: Neu zu [Agent-basierter Traffic](/help/dashboards/agentic-traffic.md) hinzugefügt, um eine detailliertere Analyse der Traffic-Quelle zu ermöglichen.
 * **Eindeutige Agents in exportierten Ergebnissen**: Genauere Erkenntnisse zu eindeutigen Agents mit Treffern für jede URL im [Agent-basierten Traffic](/help/dashboards/agentic-traffic.md).
 
@@ -384,7 +384,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **[Markenpräsenz](/help/dashboards/brand-visibility-overview.md)**: KI-generierte Prompts sind jetzt beim Onboarding von Sites verfügbar und werden beim nächsten Ausführungszyklus für vorhandene Sites automatisch generiert.
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
 * **[Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Ordnen Sie beim Erstellen von Kategorien exakte URLs oder URL-Präfixe zu.
 
 **Fehlerbehebungen:**
