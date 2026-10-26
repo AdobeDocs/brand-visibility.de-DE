@@ -26,15 +26,33 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 949dd9469d14fc81a231996fbec702a42bca5a18
-workflow-type: ht
-source-wordcount: '3369'
-ht-degree: 100%
+source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
+workflow-type: tm+mt
+source-wordcount: '3516'
+ht-degree: 96%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
+
+## 2026-10-23
+
+**Neue Funktionen:**
+
+* **Prompt-Bibliothek**
+  * **Benutzerdefinierte Tags für zahlende Kunden** - Benutzerdefinierte Tags in der Eingabeaufforderungsbibliothek sind jetzt für alle zahlenden Adobe Brand Visibility-Kunden verfügbar, sodass Sie Eingabeaufforderungen taggen können, um große Eingabeaufforderungsbibliotheken in Ihrer eigenen Taxonomie zu organisieren.
+* **Möglichkeiten und Arbeitsbereich „Möglichkeiten“**
+  * **Benachrichtigungen zum Abschluss von Experimenten** - In Opportunity Workspace werden Sie jetzt über den Abschluss eines Experiments benachrichtigt, und zwar mit einem Link direkt zu den Ergebnissen, sodass Sie nicht immer wieder zurückschauen müssen.
+
+## Fehlerbehebungen
+
+* Fehlerkorrektur - Verschachtelte Tag-Hierarchien in CSV-Dateien der Eingabeaufforderungsbibliothek werden durch die Codierung der Tabelle nicht mehr beschädigt.
+* Fehlerkorrektur - URL-Inspektor verwendet jetzt die falsche Marke für Anfragen von regionalen Websites, die denselben Host-Namen haben.
+* Es wurden Zusammenfassungsmöglichkeiten behoben, die falsche URL-Filter und Zählungen mit hohem Potenzial anzeigten, und die Displaybegrenzung wurde aus der Liste entfernt. Die Beschränkungen für Bereitstellung und Rollback zählen jetzt eindeutige URLs.
+* Fehlerkorrektur - Rollback-Vorschläge in Opportunity Workspace kehren jetzt fälschlicherweise zum Status „Behoben“ zurück.
+* Mehrere Lokalisierungskorrekturen.
+
 
 ## 09.10.2026
 
