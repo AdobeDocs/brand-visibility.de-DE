@@ -27,30 +27,30 @@ topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
 source-git-commit: 8e3bbe89acd73a3ae67b81b39c44d53e326222ec
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '3516'
-ht-degree: 96%
+ht-degree: 100%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
 
-## 2026-10-23
+## 23.10.2026
 
 **Neue Funktionen:**
 
 * **Prompt-Bibliothek**
-  * **Benutzerdefinierte Tags für zahlende Kunden** - Benutzerdefinierte Tags in der Eingabeaufforderungsbibliothek sind jetzt für alle zahlenden Adobe Brand Visibility-Kunden verfügbar, sodass Sie Eingabeaufforderungen taggen können, um große Eingabeaufforderungsbibliotheken in Ihrer eigenen Taxonomie zu organisieren.
+  * **Benutzerdefinierte Tags für zahlende Kundschaft** – Benutzerdefinierte Tags in der Prompt-Bibliothek sind jetzt für alle Kundinnen und Kunden von Adobe Brand Visibility verfügbar, sodass Sie Prompts taggen können, um große Prompt-Bibliotheken in Ihrer eigenen Taxonomie zu organisieren.
 * **Möglichkeiten und Arbeitsbereich „Möglichkeiten“**
-  * **Benachrichtigungen zum Abschluss von Experimenten** - In Opportunity Workspace werden Sie jetzt über den Abschluss eines Experiments benachrichtigt, und zwar mit einem Link direkt zu den Ergebnissen, sodass Sie nicht immer wieder zurückschauen müssen.
+  * **Benachrichtigungen bei Abschluss von Experimenten** – Im Arbeitsbereich „Möglichkeiten“ werden Sie jetzt über den Abschluss eines Experiments benachrichtigt. Dabei erhalten Sie einen Link direkt zu den Ergebnissen, sodass Sie nicht immer wieder nachsehen müssen.
 
 ## Fehlerbehebungen
 
-* Fehlerkorrektur - Verschachtelte Tag-Hierarchien in CSV-Dateien der Eingabeaufforderungsbibliothek werden durch die Codierung der Tabelle nicht mehr beschädigt.
-* Fehlerkorrektur - URL-Inspektor verwendet jetzt die falsche Marke für Anfragen von regionalen Websites, die denselben Host-Namen haben.
-* Es wurden Zusammenfassungsmöglichkeiten behoben, die falsche URL-Filter und Zählungen mit hohem Potenzial anzeigten, und die Displaybegrenzung wurde aus der Liste entfernt. Die Beschränkungen für Bereitstellung und Rollback zählen jetzt eindeutige URLs.
-* Fehlerkorrektur - Rollback-Vorschläge in Opportunity Workspace kehren jetzt fälschlicherweise zum Status „Behoben“ zurück.
+* Es wurde ein Problem behoben, bei dem verschachtelte Tag-Hierarchien in CSV-Dateien der Prompt-Bibliothek durch die Codierung der Tabelle beschädigt wurden.
+* Es wurde ein Problem behoben, bei dem die URL-Überwachung die falsche Marke für Anfragen von regionalen Websites verwendet, die denselben Host-Namen haben.
+* Es wurde ein Problem behoben, bei dem Zusammenfassungsmöglichkeiten die falsche Filterung für URLs und Zählungen mit hohem Potenzial anzeigten. Außerdem wurde die Anzeigebegrenzung aus der Liste entfernt. Limits für Bereitstellung und Rollback zählen jetzt eindeutige URLs.
+* Es wurde ein Fehler behoben, bei dem Rollback-Vorschläge im Arbeitsbereich „Möglichkeiten“ fälschlicherweise zum Status „Behoben“ zurückkehrten.
 * Mehrere Lokalisierungskorrekturen.
 
 
@@ -376,7 +376,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 **Neue Funktionen:**
 
-* **[Seite &#x200B;](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
+* **[Seite ](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
 * **[Verbesserte](/help/dashboards/customer-configuration.md) Kundenkonfiguration**: Zeigt alle Prompts (von Benutzenden hinzugefügt und automatisch generiert) als zentralisiertes Tracking für Themen und Prompts an.
 * **Aggregierte Prompt-Ausführungen**: Werden auf Themenebene angezeigt, um einen klareren Überblick über häufig ausgeführte Themen zu erhalten. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
 * **Verbesserte Barrierefreiheit**: Mehrere Verbesserungen zur Optimierung der Barrierefreiheit.
@@ -388,7 +388,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **Verbesserte Anmelde-Oberfläche**: Eine In-App-Organisationsauswahl für einfaches Wechseln.
 * **Automatische Aktualisierung der [Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Zeigt während des Onboardings generierte Kategorien an.
 * **Themen und Anzahl der Prompts**: Themenfilter und Anzahl der Prompts für jedes Thema in der Tabelle „Datenerkenntnisse“ hinzugefügt. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
 * **Benutzer-Agent-Filter**: Neu zu [Agent-basierter Traffic](/help/dashboards/agentic-traffic.md) hinzugefügt, um eine detailliertere Analyse der Traffic-Quelle zu ermöglichen.
 * **Eindeutige Agents in exportierten Ergebnissen**: Genauere Erkenntnisse zu eindeutigen Agents mit Treffern für jede URL im [Agent-basierten Traffic](/help/dashboards/agentic-traffic.md).
 
@@ -402,7 +402,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **[Markenpräsenz](/help/dashboards/brand-visibility-overview.md)**: KI-generierte Prompts sind jetzt beim Onboarding von Sites verfügbar und werden beim nächsten Ausführungszyklus für vorhandene Sites automatisch generiert.
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
 * **[Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Ordnen Sie beim Erstellen von Kategorien exakte URLs oder URL-Präfixe zu.
 
 **Fehlerbehebungen:**
