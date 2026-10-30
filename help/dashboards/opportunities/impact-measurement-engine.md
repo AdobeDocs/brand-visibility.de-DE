@@ -19,7 +19,7 @@ Für unterstützte Opportunity-Typen wie **Content-Sichtbarkeit wiederherstellen
 1. Vergleicht die Ergebnisse vor und nach der Optimierung.
 1. Erzeugt eine Auswirkungsanalyse im Arbeitsbereich „Möglichkeiten“.
 
-Dieser Workflow bietet ein durchgängiges Optimierungserlebnis – von der Empfehlung bis hin zur messbaren Wirkung – bei minimalem manuellen Aufwand. [Sehen Sie sich die exemplarische Vorgehensweise &#x200B;](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
+Dieser Workflow bietet ein durchgängiges Optimierungserlebnis – von der Empfehlung bis hin zur messbaren Wirkung – bei minimalem manuellen Aufwand. [Sehen Sie sich die exemplarische Vorgehensweise &#x200B;](https://experienceleague.adobe.com/de/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work).
 
 ![Strategiekarte im Arbeitsbereich „Möglichkeiten“ mit den wichtigsten Ergebnissen und dem Optimierungsprozess für eine abgeschlossene Strategie des Typs „Content-Sichtbarkeit wiederherstellen“](/help/dashboards/opportunities/assets/impact-measurement-engine-overview.png)
 
