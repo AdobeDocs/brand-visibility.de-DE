@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Customer journeys
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 84fb5f9c8c30ef1d8f781350e8891b17b62c46bf
+source-git-commit: ba8633ee723c87e2a36d0f6e25f9ff47fc425353
 workflow-type: tm+mt
-source-wordcount: '1365'
+source-wordcount: '1366'
 ht-degree: 83%
 ---
 
@@ -91,11 +91,9 @@ Um sicherzustellen, dass Adobe Brand Visibility auf Ihre öffentlich zugänglich
 
 #### Fehlerbehebung bei Zugriffsproblemen
 
-Wenn die Content-Sichtbarkeit im Dashboard unten angezeigt wird oder die erwarteten Empfehlungen fehlen, überprüfen Sie, ob Adobe Brand Visibility Zugriff auf Ihre öffentlich zugänglichen Seiten hat.
+Wenn die Content-Sichtbarkeit im Dashboard unten angezeigt wird oder die erwarteten Empfehlungen fehlen, überprüfen Sie, ob Adobe Brand Visibility Zugriff auf Ihre öffentlich zugänglichen Seiten hat.Eingeschränkter Zugriff ist eine häufige Ursache einer unvollständigen Indizierung und kann sich auf Funktionen wie FAQ-Gelegenheiten, die Prüfung von Markenansprüchen und Inhaltsempfehlungen auswirken.
 
-Eingeschränkter Zugriff ist eine häufige Ursache einer unvollständigen Indizierung und kann sich auf Funktionen wie FAQ-Gelegenheiten, die Prüfung von Markenansprüchen, Fakten und Inhaltsempfehlungen auswirken.
-
-Stellen Sie sicher, dass der `Spacecat/1.0` Benutzeragent und die oben aufgeführten IP-Adressen gemäß den entsprechenden Zugriffssteuerungskonfigurationen Ihrer Site zulässig sind.
+Stellen Sie außerdem sicher, dass der `Spacecat/1.0` Benutzeragent und die oben aufgeführten IP-Adressen gemäß den entsprechenden Zugriffssteuerungskonfigurationen Ihrer Site zulässig sind.
 
 ## Schritt 1: Durchführen des Onboardings für Ihren Markennamen und Ihre Domain {#step-1-onboard-your-domain}
 
