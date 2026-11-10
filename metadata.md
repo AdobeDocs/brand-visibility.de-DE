@@ -8,11 +8,10 @@ usetq: true
 type: Documentation
 description: Dokumentation zum Markensichtbarkeit.
 mini-toc-levels: 2
-feature-set: LLM Optimizer
-git-repo: https://github.com/AdobeDocs/brand-visibility.de-DE
+git-repo: https://github.com/AdobeDocs/brand-visibility.en
 index: true
 recommendations: noDisplay
-source-git-commit: b5b71bffaa355d7e90d640cabf3bec49455aa00e
+source-git-commit: 5659bb14cb4d2140a780164b8583f99b6260d694
 workflow-type: tm+mt
 source-wordcount: '67'
 ht-degree: 0%
@@ -22,4 +21,4 @@ ht-degree: 0%
 
 Die Datei „metadata.md“ enthält Metadaten auf Repo-Ebene, die an die im Repository enthaltenen TOC.md-Dateien des Benutzerhandbuchs weitergegeben werden. Wenn Sie den Inhalt von „metadata.md“ für ein Benutzerhandbuch ändern möchten, verwenden Sie dazu eine beliebige Inhaltsverzeichnisdatei (.md).
 
-Unter [Metadaten](https://experienceleague.adobe.com/docs/authoring-guide-exl/using/editing/user-guide-setup/metadata.html) finden Sie eine Liste gültiger Werte für **Lösung**, **&#x200B;**&#x200B;und **Typ**.
+Unter [Metadaten](https://experienceleague.adobe.com/docs/authoring-guide-exl/using/editing/user-guide-setup/metadata.html) finden Sie eine Liste gültiger Werte für **Lösung**, **** und **Typ**.
