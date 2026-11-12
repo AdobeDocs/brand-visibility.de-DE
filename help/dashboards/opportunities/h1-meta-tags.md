@@ -19,19 +19,19 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 61c004b4f63f393b2946294d218d9fca5f7979bd
+source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
 workflow-type: tm+mt
-source-wordcount: '1604'
+source-wordcount: '1630'
 ht-degree: 0%
 ---
 
 # H1- und Meta-Tags
 
-## Warum H1- und Meta-Tags wichtig sind
+Ihre H1-Überschrift, Ihr Seitentitel und Ihre Meta-Beschreibung gehören zu den ersten Dingen, die Suchmaschinen lesen, um zu verstehen, worum es auf einer Seite geht. Klare, zielgerichtete Tags helfen Ihren Seiten, eine Rangliste der wichtigen Suchen zu erstellen und mehr Klicks aus den Suchergebnissen zu erhalten. Rankings können auch für KI-Antworten von Bedeutung sein: Für einige Eingabeaufforderungen führen KI-Antwort-Engines ihre eigenen Web-Suchen durch, um Quellen zu finden, sodass Seiten, die für diese Suchen gut rangieren, leichter zu finden sind. Wenn diese Tags entweder fehlen oder zu lang und vage sind, können sogar wertvolle Seiten übersehen werden. H1- und Meta-Tags finden die Seiten mit dem größten Verbesserungsbedarf und schlagen Neuschreibungen für die Tags vor. Es unterstützt sowohl SEO (Ranking in der herkömmlichen Suche) als auch GEO (generative Optimierung von Motoren: wird von KI-Antwort-Engines bei der Suche im Web erkannt).
 
-Ihre H1-Überschrift, Ihr Seitentitel und Ihre Meta-Beschreibung gehören zu den ersten Dingen, die Suchmaschinen lesen, um zu verstehen, worum es auf einer Seite geht. Klare, zielgerichtete Tags helfen Ihren Seiten, eine Rangliste der wichtigen Suchen zu erstellen und mehr Klicks aus den Suchergebnissen zu erhalten. Rankings können auch für KI-Antworten von Bedeutung sein: Für einige Eingabeaufforderungen führen KI-Antwort-Engines ihre eigenen Web-Suchen durch, um Quellen zu finden, sodass Seiten, die für diese Suchen gut rangieren, leichter zu finden sind. Wenn diese Tags fehlen, zu lang oder vage sind, können sogar wertvolle Seiten übersehen werden. H1- und Meta-Tags finden die Seiten mit dem meisten Spielraum für Verbesserungen und schlagen eine Neufassung aller drei Tags vor. Es unterstützt sowohl SEO (Ranking in der herkömmlichen Suche) als auch GEO (generative Optimierung von Motoren: von KI-Antwort-Engines bei der Suche im Web gefunden zu werden).
-
-Diese Opportunity befindet sich derzeit in der Beta-Phase. In ABV erscheint sie als **[Beta] Optimize H1 &amp; Metatags**.
+>[!NOTE]
+>
+>Diese Opportunity befindet sich derzeit in der Beta-Phase. In Adobe Brand Visibility wird sie als **[Beta] Optimize H1 &amp; MetaTags** angezeigt.
 
 ## Voraussetzungen für die Verwendung von H1- und Meta-Tags
 
@@ -40,21 +40,21 @@ H1- und Meta-Tags sind derzeit für Kunden verfügbar **die (beide** der folgend
 - **Website-Größe:** Ihre Website hat weniger als 10.000 Seiten.
 - **Geschäftstyp:** Ihr Unternehmen ist kein E-Commerce-Unternehmen.
 
-## Auf welche Seiten wir uns konzentrieren
+## Welche Seiten im Fokus stehen
 
-ABV klassifiziert die Seiten Ihrer Website nach dem Suchzweck: Konversion, kommerzielle (Vergleich und Auswertung) und informative. H1- und Meta-Tags decken alle drei ab und passen jede Änderung an den Seitenzweck an. Navigationsseiten und ausgeschlossene Seitentypen, wie z. B. Hilfeseiten, sind nicht enthalten.
+Adobe Brand Visibility klassifiziert die Seiten Ihrer Site nach Suchabsicht: Konversion, kommerzieller (Vergleich und Auswertung) und informativer Art. H1- und Meta-Tags decken alle drei ab und passen jede Änderung an die Seitenabsicht an. Navigationsseiten und ausgeschlossene Seitentypen (z. B. Hilfeseiten) sind nicht enthalten.
 
-## Auswahl der zu optimierenden Seiten
+## Wie werden Seiten zur Optimierung ausgewählt?
 
-1. **Ordnen Sie jede Seite einem Schlüsselwort-Cluster zu.** ABV gruppiert Ihre Seiten anhand der Suchdaten aus Semrush in Themenclustern. Der Cluster liefert das Primärschlüsselwort der Seite. Markennamen (Ihre oder die Ihrer Konkurrenten) werden herausgefiltert. Eine Seite, die nicht zu einem relevanten Cluster gehört, wird übersprungen, anstatt ein erratenes Keyword zu erhalten.
+1. **Ordnen Sie jede Seite einem Schlüsselwort-Cluster zu.** Adobe Brand Visibility gruppiert Ihre Seiten basierend auf den von ihnen bereitgestellten Suchen mithilfe der Suchdaten aus Semrush in Themenclustern. Der Cluster liefert das Primärschlüsselwort der Seite. Markennamen (Ihre oder die Ihrer Konkurrenten) werden herausgefiltert. Eine Seite, die nicht zu einem relevanten Cluster gehört, wird übersprungen, anstatt ein erratenes Keyword zu erhalten.
 2. **Wählen Sie die beste Seite pro Keyword.** Wenn mehrere Ihrer Seiten auf denselben Cluster abzielen, wird nur der stärkste Kandidat optimiert, sodass Ihre eigenen Seiten nicht bei derselben Suche miteinander konkurrieren.
-3. **Überprüfen Sie die aktuelle Rangfolge.** ABV betrachtet Seiten, die für ihr Keyword zwischen den Positionen 4 und 100 rangieren, und Seiten, die dafür noch kein Ranking haben. Seiten an den Positionen 4 bis 20 werden priorisiert, da kleine Verbesserungen dort eine Seite auf die erste Ergebnisseite oder höher verschieben können. Seiten, die noch keine Rangfolge aufweisen, werden mit niedrigerer Priorität eingeschlossen. Seiten, die bereits zu den drei obersten gehören, bleiben unberührt.
-4. **Bestätigen Sie, dass die Seite indiziert werden kann.** Bevor ein Vorschlag generiert wird, bestätigt ABV, dass die Seite geladen wird, nicht mit noindex gekennzeichnet ist, nicht von robots.txt blockiert wird und nicht zu einer anderen Website umgeleitet wird. Eine Neufassung kann nichts gegen eine Seite ändern, die Suchmaschinen und KI-Antwortmaschinen nicht sehen können.
+3. **Überprüfen Sie die aktuelle Rangfolge.** Adobe Brand Visibility betrachtet Seiten, die für ihr Keyword zwischen den Positionen 4 und 100 rangieren, sowie Seiten, die dafür noch kein Ranking haben. Seiten an den Positionen 4 bis 20 werden priorisiert, da kleine Verbesserungen dort eine Seite auf die erste Ergebnisseite oder höher verschieben können. Seiten, die noch keine Rangfolge aufweisen, werden mit niedrigerer Priorität eingeschlossen. Seiten, die bereits zu den drei obersten gehören, bleiben unberührt.
+4. **Bestätigen Sie, dass die Seite indiziert werden kann.** Bevor ein Vorschlag generiert wird, bestätigt Adobe Brand Visibility das Laden der Seite. Sie ist nicht mit noindex gekennzeichnet, wird nicht von robots.txt blockiert und wird nicht zu einer anderen Site umgeleitet. Eine Neufassung kann nichts gegen eine Seite ändern, die Suchmaschinen und KI-Antwortmaschinen nicht sehen können.
 5. **Nach Opportunity priorisieren.** Die Seiten werden nach dem Suchvolumen multipliziert mit der Lücke zwischen der Klickrate, die die Seite an einer besseren Position verdienen könnte, und der Rate, die sie heute verdient, sortiert. Ihre größten Chancen stehen zuerst an.
 
-## Was überprüft wird
+## Was überprüft wird, wenn eine Seite zur Optimierung ausgewählt wird
 
-Für jede ausgewählte Seite prüft ABV die H1-, Titel- und Meta-Beschreibung im Hinblick auf diese Ziele:
+Für jede ausgewählte Seite prüft Adobe Brand Visibility die H1-, Titel- und Meta-Beschreibung im Hinblick auf diese Ziele:
 
 | Tag | Ideallänge | Maximale Länge |
 |---|---|---|
@@ -80,24 +80,26 @@ Wenn ein Tag kein Problem hat, die Neufassung jedoch immer noch eine deutliche V
 - **Suchabsicht:** Konversionsseiten erhalten eine kommerzielle Einrahmung, die zum Handeln ermutigt, während die Informationsseiten informativ bleiben.
 - **Seitentyp:** H1-Länge wird auf den Seitentyp abgestimmt (z. B. kürzer für eine Homepage). Vorschläge werden derzeit in englischer Sprache generiert.
 
-## Was Sie erhalten
+## Gelieferte Komponenten
 
-Eine vorgeschlagene H1-, Titel- und Meta-Beschreibung für jede Seite mit einer kurzen Begründung zur Erklärung der Änderung. Jeder Vorschlag wird automatisch vor der Anzeige überprüft: Die Längen müssen innerhalb der Zielgruppen liegen, das primäre Keyword muss an der erwarteten Stelle vorhanden sein und Begriffe, die von der Seite nicht unterstützt werden, werden markiert. Ein Vorschlag, der die Längenziele verfehlt, wird noch einmal versucht. Wenn ein Tag nicht sicher verbessert werden kann, wird sein aktueller Wert beibehalten.
+Eine vorgeschlagene H1-, Titel- und Meta-Beschreibung für jede Seite mit einer kurzen Begründung zur Erklärung der Änderung. Jeder Vorschlag wird automatisch vor der Anzeige überprüft: Die Längen müssen innerhalb der Zielgruppen liegen, das primäre Keyword muss dort vorhanden sein, wo die erwarteten Begriffe und Begriffe, die von der Seite nicht unterstützt werden, markiert sind. Ein Vorschlag, der die Längenziele verfehlt, wird noch einmal versucht. Wenn ein Tag nicht sicher verbessert werden kann, wird sein aktueller Wert beibehalten.
 
-Die Tabelle Vorschläge zeigt für jede Seite die **Seite**, **Probleme** und den **Traffic (4 Wochen)**. Erweitern Sie für jedes Tag eine Zeile, um Folgendes anzuzeigen:
+Die Tabelle mit den Vorschlägen zeigt für jede Seite **Seite**, **Probleme** und den **Agent-Traffic (4 Wochen)**. Erweitern Sie für jedes Tag eine Zeile, um Folgendes anzuzeigen:
 
-- Das **Primäre Keyword**, die **aktuelle Rangfolge** der Seite und ihr **Suchvolumen**.
+- Das **Primäre Keyword**, die **aktuelle Rangfolge** der Seite und das **Suchvolumen**.
 - Der **Aktuelle Wert** und der **Vorgeschlagene Wert**, gekennzeichnet **KI generiert**.
 
 ## Überprüfen und bereitstellen
 
+Für jeden Vorschlag haben Sie folgende Möglichkeiten:
+
 - **Bearbeiten vor der Bereitstellung:** Verwenden Sie **Vorschlag bearbeiten** um einen vorgeschlagenen Wert anzupassen. Sie können auch **Im AEM-Editor öffnen** verwenden, um die Seite in Ihrer Autoreninstanz anzuzeigen oder zu bearbeiten.
-- **Bereitstellung an der Quelle:** wählen Sie die gewünschten Vorschläge aus und wählen Sie **Optimierungen bereitstellen**. ABV schreibt die Änderung in Ihre Inhaltsquelle. Auf AEM as a Cloud Service können die H1-, Titel- und Metabeschreibung aktualisiert werden. In Edge Delivery Services können der Titel und die Metabeschreibung aktualisiert werden, die H1 jedoch nicht. Jede Änderung wird getestet, bevor sie auf Ihre Live-Site angewendet wird, und die bereitgestellten Vorschläge werden auf die Registerkarte Festgelegt verschoben. Wenn Ihre Site nicht mit einer AEM-Autoreninstanz oder Edge Delivery Services-Inhaltsquelle verbunden ist, können Sie Adobe kontaktieren, um sie einzurichten, indem Sie Optimierung bereitstellen wählen.
+- **Bereitstellung an der Quelle:** wählen Sie die gewünschten Vorschläge aus und wählen Sie **Optimierungen bereitstellen**. Adobe Brand Visibility schreibt die Änderung in Ihre Inhaltsquelle. Auf AEM as a Cloud Service können die H1-, Titel- und Metabeschreibung aktualisiert werden. In Edge Delivery Services können der Titel und die Metabeschreibung aktualisiert werden, die H1 jedoch nicht. Jede Änderung wird getestet, bevor sie auf Ihre Live-Site angewendet wird, und die bereitgestellten Vorschläge werden auf die Registerkarte Festgelegt verschoben. Wenn Ihre Site nicht mit einer AEM-Autoreninstanz oder Edge Delivery Services-Inhaltsquelle verbunden ist, können Sie Adobe kontaktieren, um sie einzurichten, indem Sie Optimierung bereitstellen wählen.
 - **Vorschläge verwalten:** Wählen **Als behoben markieren**, wenn Sie die Änderung selbst vorgenommen haben, oder **Vorschläge ignorieren**, um Vorschläge beiseite zu legen. Ignorierte Vorschläge werden auf der Registerkarte **Ignorierte Vorschläge** beibehalten.
 
 ## Bereitstellen der Optimierung
 
-H1- und Meta-Tags wenden genehmigte Überschriften- und Metadatenaktualisierungen direkt auf Ihre Inhaltsquelle an. Die Änderungen werden Teil des von Ihnen erstellten Inhalts und nicht mehr als separate Version der am Edge bereitgestellten Seite.
+Bei der Gelegenheit zu H1- und Meta-Tags werden genehmigte Überschriften- und Metadatenaktualisierungen direkt auf Ihre Inhaltsquelle angewendet. Die Änderungen werden Teil des von Ihnen erstellten Inhalts und nicht mehr als separate Version der am Edge bereitgestellten Seite.
 
 Die Bereitstellung ist nur für geeignete Vorschläge auf Sites mit einer verbundenen, unterstützten Inhaltsquelle verfügbar. Sie müssen über die erforderlichen Berechtigungen verfügen, um den betroffenen Inhalt zu aktualisieren.
 
@@ -111,17 +113,21 @@ Die Bereitstellung ist nur für geeignete Vorschläge auf Sites mit einer verbun
 3. Überprüfen Sie die ausgewählten Aktualisierungen im Dialogfeld für die Bereitstellungsprüfung.
 4. Wählen Sie **Bereitstellung an der Quelle** aus, um die Aktualisierungen zu übermitteln.
 
-**Hinweis:** Durch die Bereitstellung einer Optimierung wird die Inhaltsquelle aktualisiert. Die Änderungen werden nicht automatisch auf Ihrer Live-Site veröffentlicht.
+>[!NOTE]
+>
+>Durch Bereitstellen und Optimieren wird die Inhaltsquelle aktualisiert. Die Änderungen werden nicht automatisch auf Ihrer Live-Site veröffentlicht.
 
 ### Überprüfen der Quelländerungen
 
-Überprüfen Sie das Bereitstellungsergebnis für jeden ausgewählten Vorschlag. Wenn ein Vorschlag nicht angewendet werden konnte, überprüfen Sie den gemeldeten Grund, bevor Sie es erneut versuchen. Die Auswahl mehrerer Vorschläge bedeutet nicht, dass jede Aktualisierung erfolgreich bereitgestellt wurde.
+Überprüfen Sie das Bereitstellungsergebnis für jeden ausgewählten Vorschlag. Wenn ein Vorschlag nicht angewendet werden konnte, überprüfen Sie den gemeldeten Grund, bevor Sie es erneut versuchen. Beachten Sie, dass die Auswahl mehrerer Vorschläge nicht bedeutet, dass jedes Update erfolgreich bereitgestellt wurde.
 
 Öffnen Sie für AEM as a Cloud Service die betroffene Seite im AEM-Autorenknoten und überprüfen Sie die aktualisierte Überschrift und die Metadaten.
 
 Überprüfen Sie für unterstützte Google Docs-basierte Edge Delivery Services-Sites den Titel und die Beschreibung im Metadatenblock des Quelldokuments. Generieren oder aktualisieren Sie die Seitenvorschau über Ihren üblichen Workflow und überprüfen Sie dann die aktualisierten Werte vor der Veröffentlichung.
 
-**Hinweis** Einige AEM-Vorlagen verwenden dasselbe Quellfeld für die Überschrift H1 und den Seitentitel. Eine Änderung kann auch die andere ändern. Überprüfen Sie alle Informationen im Vorschlag für ein gemeinsam genutztes Feld und überprüfen Sie beide Werte, wenn Sie die Aktualisierung überprüfen.
+>[!NOTE]
+>
+>Einige AEM-Vorlagen verwenden dasselbe Quellfeld für die Überschrift H1 und den Seitentitel. Eine Änderung kann auch die andere ändern. Überprüfen Sie alle Informationen im Vorschlag für ein gemeinsam genutztes Feld und überprüfen Sie beide Werte, wenn Sie die Aktualisierung überprüfen.
 
 ### Veröffentlichen des aktualisierten Inhalts
 

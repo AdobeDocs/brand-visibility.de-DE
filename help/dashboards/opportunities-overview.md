@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
 workflow-type: tm+mt
-source-wordcount: '1343'
-ht-degree: 100%
+source-wordcount: '1431'
+ht-degree: 93%
 ---
 
 # Optimierungsmöglichkeiten
@@ -69,6 +69,7 @@ Nachfolgend finden Sie eine Tabelle der derzeit unterstützten Möglichkeiten:
 | [Analyse der Sichtbarkeit und Reputation zitierter Web-Quellen](/help/dashboards/opportunities/cited-sentiment-analysis.md) | Offsite, Social Media und Community | Analysiert die Web-Seiten, die KI-Engines am häufigsten für Ihr Prompt-Set zur Markenpräsenz zitieren. Es wird geprüft, ob diese Seiten Ihre Marke umfassend und positiv darstellen und wo Sie Zitate entweder korrigieren, verbessern oder verdienen können. Bewertet Markenerwähnung, Share of Voice und wiederkehrende Themen auf den von höchster Autorität zitierten Seiten. | Überprüfen Sie priorisierte Empfehlungen, um zu stärken, wie Ihre Marke auf den von der KI zitierten Seiten angezeigt wird, einschließlich empfohlener Maßnahmen und der zuständigen Teams. |
 | [Anreichern von Produktkatalogen (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Inhalte (Onsite), Adobe Commerce | Identifiziert Commerce-Katalogprodukte, deren Namen oder Beschreibungen zu generisch, technisch kompakt oder zweideutig sind, als dass LLMs sie interpretieren könnten. Zeigt ausgewertete PDPs, den Kontext des Agent-basierten Traffics sowie KI-generierte narrative Anreicherungen an. | Überprüfen und bearbeiten Sie vorgeschlagene Produktnamen und -beschreibungen und stellen Sie dann Optimierungen bereit, um Aktualisierungen direkt in Ihrem Adobe Commerce-Katalog zu veröffentlichen (mit Rollback über „Korrigierte Vorschläge“). |
 | [Anreichern von Produktdetailseiten](/help/dashboards/opportunities/enrich-product-detail-pages.md) | Technische GEO, Adobe Commerce | Vergleicht für Adobe Commerce-Storefronts die vollständigen Katalogdaten mit den Daten, auf die AI Agents auf der jeweiligen Produktdetailseite zugreifen können. Zeigt Produktdetailseiten auf, bei denen Varianten, Spezifikationen, Attribute und zugehörige Katalogfelder im für Agents sichtbaren HTML fehlen, priorisiert nach Agent-basiertem Traffic. | Hebt wiederherstellbare Kataloginformationen hervor, die in der Agent-Ansicht fehlen, und erläutert, warum diese für die LLM-gestützte Produktsuche wichtig sind; Bereitstellung mit „Optimize at Edge“, um Agent-basiertem Traffic am CDN-Edge eine vollständig vorab gerenderte, KI-freundliche HTML-Momentaufnahme bereitzustellen, sodass AI Agents umfangreichen Produktkontext aus Ihrem Katalog erhalten, ohne dass CMS- oder Katalogänderungen erforderlich sind. |
+| [H1- und Meta-Tags (Beta)](/help/dashboards/opportunities/h1-meta-tags.md) | Inhalt (Onsite) | kennzeichnet Seiten, bei denen im Zusammenhang mit ihrer Überschrift H1 der größte Verbesserungsbedarf besteht. Dabei werden verschiedene Aspekte überprüft, z. B. Seitentitel, Metabeschreibung, fehlende Tags, zu lange oder zu kurze Tags, Fehlen eines primären Keywords oder Seiten, die mehrere H1s enthalten. Zeigt die betroffenen URLs, das aktuelle Ranking und den Agent-Traffic an. | Überprüfen und bearbeiten Sie KI-generierte Neuschreibungen der H1-, Titel- und Meta-Beschreibungen und stellen Sie sie dann an der Quelle in AEM as a Cloud Service oder Edge Delivery Services bereit. |
 
 ## Arbeitsbereich „Möglichkeiten“
 
