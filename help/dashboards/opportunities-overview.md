@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 0e3a16897948407a2b9c5a2a9f96b56cb5fc8c88
 workflow-type: tm+mt
-source-wordcount: '1431'
-ht-degree: 93%
+source-wordcount: '1425'
+ht-degree: 90%
 ---
 
 # Optimierungsmöglichkeiten
@@ -70,6 +70,7 @@ Nachfolgend finden Sie eine Tabelle der derzeit unterstützten Möglichkeiten:
 | [Anreichern von Produktkatalogen (Beta)](/help/dashboards/opportunities/enrich-product-catalog.md) | Inhalte (Onsite), Adobe Commerce | Identifiziert Commerce-Katalogprodukte, deren Namen oder Beschreibungen zu generisch, technisch kompakt oder zweideutig sind, als dass LLMs sie interpretieren könnten. Zeigt ausgewertete PDPs, den Kontext des Agent-basierten Traffics sowie KI-generierte narrative Anreicherungen an. | Überprüfen und bearbeiten Sie vorgeschlagene Produktnamen und -beschreibungen und stellen Sie dann Optimierungen bereit, um Aktualisierungen direkt in Ihrem Adobe Commerce-Katalog zu veröffentlichen (mit Rollback über „Korrigierte Vorschläge“). |
 | [Anreichern von Produktdetailseiten](/help/dashboards/opportunities/enrich-product-detail-pages.md) | Technische GEO, Adobe Commerce | Vergleicht für Adobe Commerce-Storefronts die vollständigen Katalogdaten mit den Daten, auf die AI Agents auf der jeweiligen Produktdetailseite zugreifen können. Zeigt Produktdetailseiten auf, bei denen Varianten, Spezifikationen, Attribute und zugehörige Katalogfelder im für Agents sichtbaren HTML fehlen, priorisiert nach Agent-basiertem Traffic. | Hebt wiederherstellbare Kataloginformationen hervor, die in der Agent-Ansicht fehlen, und erläutert, warum diese für die LLM-gestützte Produktsuche wichtig sind; Bereitstellung mit „Optimize at Edge“, um Agent-basiertem Traffic am CDN-Edge eine vollständig vorab gerenderte, KI-freundliche HTML-Momentaufnahme bereitzustellen, sodass AI Agents umfangreichen Produktkontext aus Ihrem Katalog erhalten, ohne dass CMS- oder Katalogänderungen erforderlich sind. |
 | [H1- und Meta-Tags (Beta)](/help/dashboards/opportunities/h1-meta-tags.md) | Inhalt (Onsite) | kennzeichnet Seiten, bei denen im Zusammenhang mit ihrer Überschrift H1 der größte Verbesserungsbedarf besteht. Dabei werden verschiedene Aspekte überprüft, z. B. Seitentitel, Metabeschreibung, fehlende Tags, zu lange oder zu kurze Tags, Fehlen eines primären Keywords oder Seiten, die mehrere H1s enthalten. Zeigt die betroffenen URLs, das aktuelle Ranking und den Agent-Traffic an. | Überprüfen und bearbeiten Sie KI-generierte Neuschreibungen der H1-, Titel- und Meta-Beschreibungen und stellen Sie sie dann an der Quelle in AEM as a Cloud Service oder Edge Delivery Services bereit. |
+| [Inhaltsfrische](/help/dashboards/opportunities/content-freshness.md) | Inhalt (Onsite) | kennzeichnet veraltete informative Blog-Posts, deren letztes echtes Update älter als 90 Tage ist, was ihre Such-Ranglisten reduzieren kann und wie oft KI-Antwort-Engines sie zitieren. Zeigt betroffene URLs, Primärschlüsselwörter und aktuelle Rankings an. | Überprüfen und bearbeiten Sie KI-generierte Aktualisierungen des einleitenden Absatzes, einschließlich des Primärschlüsselworts und eines entsprechenden Produkt-Links, und stellen Sie sie dann an der Quelle auf AEM as a Cloud Service bereit. |
 
 ## Arbeitsbereich „Möglichkeiten“
 

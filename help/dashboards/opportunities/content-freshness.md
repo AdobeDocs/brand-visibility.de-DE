@@ -19,17 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8205d09a1e7ea90d58653c10f418976e2c3fc0aa
+source-git-commit: a21d531c6f1d460368819b3f6610006208b0fbea
 workflow-type: tm+mt
-source-wordcount: '1396'
+source-wordcount: '1487'
 ht-degree: 0%
 ---
 
 # Inhaltsaktualität
 
-## Warum die Frische von Inhalten wichtig ist
-
-Suchmaschinen und KI-Antwortmaschinen bevorzugen aktuelle Inhalte. Wenn ein informativer Blogpost monatelang ohne Aktualisierung erscheint, kann er in Such-Ranglisten abrutschen, seltener in KI-generierten Antworten zitiert werden und weniger Referral Traffic an Ihre Website senden. Content Freshness findet Ihre veralteten informativen Blog-Posts und bietet jedem eine Aktualisierung mit GEO-Verbesserungen, wie das Ziel-Keyword und einen relevanten Produkt-Link, ohne das zu ändern, was der Post sagt. Es unterstützt sowohl SEO (Ranking in traditioneller Suche) als auch GEO (generative Engine-Optimierung: wird von KI-Antwort-Engines zitiert).
+Suchmaschinen und KI-Antwortmaschinen bevorzugen aktuelle Inhalte. Wenn ein informativer Blogpost monatelang ohne Aktualisierung erscheint, kann er in Such-Ranglisten abrutschen, seltener in KI-generierten Antworten zitiert werden und weniger Referral Traffic an Ihre Website senden. Content Freshness findet Ihre veralteten Informations-Blog-Beiträge und gibt jedem eine Aktualisierung mit GEO-Verbesserungen, zum Beispiel mit dem Ziel-Keyword und einem relevanten Produkt-Link, ohne die Bedeutung des Beitrags zu ändern. Es unterstützt sowohl SEO (Ranking in traditioneller Suche) als auch GEO (generative Engine-Optimierung: wird von KI-Antwort-Engines zitiert).
 
 ## Anforderungen für die Verwendung der Inhaltsfrische
 
@@ -41,35 +39,39 @@ Die Inhaltsaktualisierung ist derzeit für Kunden verfügbar, **(alle drei** der
 
 Diese Anforderungen bestimmen die Eignung für die Aktualisierung des Inhalts. Innerhalb einer geeigneten Website konzentrieren sich die Vorschläge wie unten beschrieben auf informative Blog-Seiten.
 
-## Auf welche Seiten wir uns konzentrieren
+>[!NOTE]
+>
+>Die -Bereitstellung ist nur für geeignete Vorschläge auf Sites verfügbar, die für die Adobe Experience Manager as a Cloud Service-Bereitstellung konfiguriert sind. Sie müssen über die erforderlichen Berechtigungen verfügen, um den betroffenen Inhalt zu aktualisieren.
 
-ABV klassifiziert die Seiten Ihrer Site nach Suchabsicht, sodass der Aufwand dorthin geht, wo er die größte Wirkung hat. Content Freshness konzentriert sich auf informative Blog-Seiten: Beiträge, die geschrieben werden, um eine Frage zu beantworten oder ein Thema zu erklären. Dies sind die Seiten, auf die sich Personen und KI-Antwort-Engines wenden, um Informationen zu erhalten. Daher ist es am wichtigsten, sie aktuell zu halten, um sie besser sichtbar zu machen. Produktseiten, Landingpages und Hilfeseiten wie Autoren- und Kategorielisten sind nicht enthalten.
+## Welche Seiten im Fokus stehen
 
-## Wie wir eine Seite für veraltet halten
+Adobe Brand Visibility klassifiziert die Seiten Ihrer Site nach Suchabsicht, sodass der Aufwand dorthin geht, wo er die größte Wirkung hat. Content Freshness konzentriert sich auf informative Blog-Seiten: Beiträge, die geschrieben werden, um eine Frage zu beantworten oder ein Thema zu erklären. Dies sind die Seiten, auf die sich Personen und KI-Antwort-Engines wenden, um Informationen zu erhalten, sodass es für die Sichtbarkeit wichtig ist, sie aktuell zu halten. Produktseiten, Landingpages und Hilfeseiten wie Autoren- und Kategorielisten sind nicht enthalten.
 
-1. **Finde das letzte echte Update.** ABV liest mehrere „zuletzt aktualisierte“ Signale, die Ihre Website veröffentlicht, um das zuverlässigste Datum zu ermitteln:
+## Wie wird eine veraltete Seite zur Optimierung ausgewählt?
+
+1. **Finde das letzte echte Update.** Adobe Brand Visibility liest mehrere „Zuletzt aktualisiert“-Signale, die Ihre Site veröffentlicht, um das zuverlässigste Datum zu ermitteln:
    - Daten auf der Seite selbst: strukturierte Daten (schema.org dateModified), Meta-Tags und sichtbare „Aktualisiert am“-Daten im Textkörper des Beitrags. Datumsangaben in Seitenleisten, Listen verwandter Beiträge und Fußzeilen werden ignoriert.
    - Das Datum der letzten Änderung, das Ihr Webserver meldet.
    - Das Datum der letzten Mod in Ihrer XML-Sitemap.
 
-   ABV verwendet die zuverlässigste verfügbare Quelle. Wenn diese Quelle mehr als ein Datum anzeigt, wird das älteste verwendet, sodass veraltete Inhalte durch eine kleine Änderung an anderer Stelle auf der Seite nicht ausgeblendet werden. Wenn auf einer Seite nur das ursprüngliche Veröffentlichungsdatum angezeigt wird, wird dieses Datum verwendet.
+   Adobe Brand Visibility verwendet die zuverlässigste verfügbare Quelle. Wenn diese Quelle mehr als ein Datum anzeigt, wird das älteste verwendet, sodass veraltete Inhalte durch eine kleine Änderung an anderer Stelle auf der Seite nicht ausgeblendet werden. Wenn auf einer Seite nur das ursprüngliche Veröffentlichungsdatum angezeigt wird, wird dieses Datum verwendet.
 2. **Site-weite erneute Veröffentlichungen ignorieren.** Wenn der Großteil Ihrer Site anscheinend gleichzeitig aktualisiert wurde (mindestens 70 % der Seiten in Ihrer Sitemap innerhalb desselben 30-Tage-Fensters), bedeutet dies in der Regel eine erneute Veröffentlichung oder Migration in CMS und keine echten Inhaltsaktualisierungen. In diesem Fall werden die Daten des Servers und der Sitemap beiseite gelegt, sodass veraltete Seiten durch eine Massenveröffentlichung nicht neu angezeigt werden können.
 3. **Veraltete Seiten kennzeichnen.** Eine Seite gilt als veraltet, wenn ihre letzte echte Aktualisierung mehr als 90 Tage alt ist. Seiten ohne überhaupt ein Datum werden nicht gekennzeichnet, es sei denn, ihre Daten werden durch eine Site-weite erneute Veröffentlichung gelöscht. Diese Seiten werden weiterhin gekennzeichnet, sodass sie überprüft werden.
-4. **Zu aktualisierende Elemente auswählen.** ABV aktualisiert den einleitenden Absatz des Beitrags, der den Kontext für Leser, Suchmaschinen und KI-Antwortmaschinen festlegt.
+4. **Zu aktualisierende Elemente auswählen.** Adobe Brand Visibility aktualisiert den ersten Absatz des Beitrags, der den Kontext für Leser, Suchmaschinen und KI-Antwortmaschinen festlegt.
 
 ## Formen jeder Aktualisierung
 
-- **Primäres Keyword:** ABV gruppiert Ihre Seiten basierend auf den von ihnen bereitgestellten Suchen in Themenclustern. Der Cluster, zu dem ein Beitrag gehört, liefert sein primäres Keyword, sodass die Aktualisierung das Thema verstärkt, für das die Seite bereits relevant ist. Markennamen (Ihre oder die Ihrer Konkurrenten) und qualitativ minderwertige Begriffe werden herausgefiltert. Wenn ein Beitrag nicht zu einem Themencluster gehört, wird er übersprungen, anstatt ein erratenes Keyword zu geben.
+- **Primäres Keyword:** Adobe Brand Visibility gruppiert Ihre Seiten basierend auf den von ihnen bereitgestellten Suchen in Themenclustern. Der Cluster, zu dem ein Beitrag gehört, liefert sein primäres Keyword, sodass die Aktualisierung das Thema verstärkt, für das die Seite bereits relevant ist. Markennamen (die Ihrer oder der Ihrer Konkurrenten) und qualitativ minderwertige Begriffe werden herausgefiltert. Wenn ein Beitrag nicht zu einem Themencluster gehört, wird er übersprungen, anstatt ein erratenes Keyword zu geben.
 - **Suchabsicht:** Auf Konversionsseiten, wie z. B. Produkt- und Landingpages, ist ein aktualisierter Eröffnungsabsatz nicht das, was die Nadel bewegt, sodass diese Seiten nicht aktualisiert werden. Content Freshness konzentriert sich stattdessen auf informative Blog-Seiten. Dort entspricht der aktuelle Inhalt dem, was Suchende und KI-Antwort-Engines erwarten, und der hinzugefügte Produkt-Link führt die Leser zu den Seiten, die konvertieren.
-- **Interner Produkt-Link:** ABV fügt einen Link aus dem aktualisierten Absatz zu einer Ihrer relevanten Produkt- oder Service-Seiten hinzu und verbindet so informativen Inhalt mit den konvertierenden Seiten. Zuerst wählt er den Link nach Themenpassung, dann „Geschäftswert“ und „Suchbedarf“ und dann wie natürlich der Link im Satz zu lesen ist. Wenn der Absatz bereits auf eine geeignete Produktseite verweist, wird dieser Link beibehalten. Jeder Link ist als relevant gekennzeichnet oder muss überprüft werden.
+- **Interner Produkt-Link:** Adobe Brand Visibility fügt einen Link aus dem aktualisierten Absatz zu einer Ihrer relevanten Produkt- oder Service-Seiten hinzu und verbindet so informativen Inhalt mit den konvertierenden Seiten. Zuerst wählt er den Link nach Themenpassung, dann „Geschäftswert“ und „Suchbedarf“ und dann wie natürlich der Link im Satz zu lesen ist. Wenn der Absatz bereits auf eine geeignete Produktseite verweist, wird dieser Link beibehalten. Jeder Link ist als relevant gekennzeichnet oder muss überprüft werden.
 
-## Was Sie erhalten
+## Gelieferte Komponenten
 
-Ein aktualisierter einleitender Absatz, der Sätze, Stimme, Länge, Fakten und vorhandene Links enthält und nur das primäre Keyword und den Produktlink hinzufügt. Es folgt den Richtlinien Ihrer Marke, wenn sie bereitgestellt werden, und die Sprache, die Sie bereits verwenden, wird nie als Problem behandelt.
+Ein aktualisierter einleitender Absatz, der Sätze, Stimme, Länge, Fakten und vorhandene Links enthält und nur das primäre Keyword und den Produktlink hinzufügt. Es folgt den Richtlinien Ihrer Marke, wenn sie bereitgestellt werden und die Sprache, die Sie bereits verwenden, nie als Problem behandelt wird.
 
-Jede Aktualisierung wird automatisch überprüft, bevor Sie sie sehen. Es muss sicher sein, im Einklang mit den Fakten im Original, zum Thema, und behalten Sie alle Ihre ursprünglichen Links. Es wird auch auf Keyword-Verwendung, Schreibqualität, Treue zum Original und Link-Passform bewertet. Bei einer nicht vollständigen Aktualisierung wird ein weiterer Versuch unternommen. Jeder Vorschlag zeigt Folgendes:
+Jede Aktualisierung wird automatisch überprüft, bevor Sie sie sehen. Es muss sicher sein, im Einklang mit den Fakten im Original, auf dem Thema und behalten Sie alle Ihre ursprünglichen Links. Es wird auch auf Keyword-Verwendung, Schreibqualität, Treue zum Original und Link-Passform bewertet. Bei einer nicht vollständigen Aktualisierung wird ein weiterer Versuch unternommen. Jeder Vorschlag zeigt Folgendes:
 
-- Eine Qualitätsstufe: **Autokorrektur bereit** (kann unverändert bereitgestellt werden) oder **Überprüfung erforderlich** (vor der Bereitstellung sollten Sie sich kurz informieren). Aktualisierungen, die nicht der Qualitätsleiste entsprechen, werden nie angezeigt. Ein Vorschlag ist nur dann autofix-fähig, wenn sein Produkt-Link relevant ist und bei jeder Kennzahl oben steht. Ein Vorschlag ohne Produkt-Link kann höchstens eine erforderliche Überprüfung erreichen.
+- Eine Qualitätsstufe: **Autokorrektur bereit** (kann unverändert bereitgestellt werden) oder **Muss überprüft werden** (sollte vor der Bereitstellung sorgfältig geprüft werden). Aktualisierungen, die nicht der Qualitätsleiste entsprechen, werden nie angezeigt. Ein Vorschlag ist nur dann „autofix-fähig“, wenn sein Produktlink relevant ist und er bei jeder Kennzahl ganz oben punktet. Ein Vorschlag ohne Produkt-Link kann höchstens zu „Überprüfung erforderlich“ führen.
 - Der Link zum Produkt und seine Kennzeichnung (relevant oder muss überprüft werden).
 - Das primäre Keyword und das aktuelle Such-Ranking der Seite dafür.
 
@@ -77,8 +79,10 @@ Die Vorschläge werden nach der Suchanfrage nach dem Thema (zuerst am höchsten)
 
 ## Überprüfen und bereitstellen
 
+Für jeden Vorschlag haben Sie folgende Möglichkeiten:
+
 - **Bearbeiten vor der Bereitstellung** Sie können den aktualisierten Absatz vor der Bereitstellung anpassen. Ihre Bearbeitung wird zusammen mit dem ursprünglichen Vorschlag gespeichert. Um Ihre Site zu schützen, kann eine Bearbeitung nur Text und die vorgeschlagenen Links enthalten. Bereitstellen bleibt für eine Bearbeitung deaktiviert, die nicht sicher angewendet werden kann, z. B. wenn sie zu lang ist, andere Formatierungen enthält oder der Vorschlag seit der Bearbeitung neu generiert wurde.
-- **In AEM as a Cloud Service bereitstellen** Es können sowohl autofix-fähige als auch Empfehlungen für die Bedarfsprüfung bereitgestellt werden. ABV nimmt die kleinstmögliche Änderung in AEM vor, testet sie auf einer Kopie Ihrer Site und bestätigt, dass der aktualisierte Text auf der gerenderten Seite angezeigt wird, bevor er auf Ihre Live-Site angewendet wird.
+- **In AEM as a Cloud Service bereitstellen** Es können sowohl Vorschläge für „Autofix-bereit“ als auch für „Erforderliche Überprüfung“ bereitgestellt werden. Adobe Brand Visibility nimmt die kleinstmögliche Änderung in AEM vor, testet sie auf einer Kopie Ihrer Site und bestätigt, dass der aktualisierte Text auf der gerenderten Seite angezeigt wird, bevor er auf Ihre Live-Site angewendet wird.
 
 ## Bereitstellen der Optimierung
 
@@ -91,9 +95,9 @@ Die -Bereitstellung ist nur für geeignete Vorschläge auf Sites verfügbar, die
 3. Überprüfen Sie die ausgewählten Aktualisierungen im Dialogfeld für die Bereitstellungsprüfung.
 4. Wählen Sie **Bereitstellung an der Quelle** aus, um die Aktualisierungen zu übermitteln.
 
-> **Hinweis**
+>[!NOTE]
 >
-> Durch das Bereitstellen einer Inhaltsaktualisierungsoptimierung wird die Authoring-Umgebung von AEM aktualisiert. Die Änderungen werden nicht automatisch auf Ihrer Live-Site veröffentlicht.
+>Durch das Bereitstellen einer Inhaltsaktualisierungsoptimierung wird die Authoring-Umgebung von AEM aktualisiert. Die Änderungen werden nicht automatisch auf Ihrer Live-Site veröffentlicht.
 
 ### Überprüfen der Änderungen in AEM
 
