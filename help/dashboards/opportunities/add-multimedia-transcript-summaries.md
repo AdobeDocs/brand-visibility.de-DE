@@ -25,17 +25,13 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 3ac176f6fb8f593a826b2bc721f8c3b0fadee327
 workflow-type: tm+mt
-source-wordcount: '779'
+source-wordcount: '744'
 ht-degree: 100%
 ---
 
 # Hinzufügen von Zusammenfassungen von Multimedia-Transkripten
-
->[!NOTE]
->
-> **Frühzeitiger Zugriff** – „Zusammenfassung von Multimedia-Transkripten hinzufügen“ ist mit frühzeitigem Zugriff verfügbar. Verfügbarkeit, Eignung und Teile des Workflows können sich im Zuge der Weiterentwicklung dieser Funktion noch ändern. Wenden Sie sich bei Fragen zum Zugriff an Ihr Adobe-Accountteam.
 
 Die Möglichkeit „Zusammenfassung von Multimedia-Transkripten hinzufügen“ identifiziert Seiten, auf denen wichtige Informationen in Videos oder anderen Medien enthalten sind, ohne dass Transkripte oder kurze Textzusammenfassungen vorliegen, die AI Agents lesen können. Damit werden **KI-generierte Transkriptzusammenfassungen** eingeführt, die auf dem Medium sowie dem umgebenden Seitenkontext basieren. Sie helfen dabei, wichtige Markeninformationen wiederherzustellen, die andernfalls verloren gingen, indem Multimedia-Inhalte für AI Agents verständlich gemacht werden.
 
