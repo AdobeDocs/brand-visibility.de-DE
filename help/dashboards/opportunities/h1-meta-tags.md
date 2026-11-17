@@ -19,19 +19,15 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 51e3a72230d690ae84e92512f4d4272d2ead5d6c
+source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
-source-wordcount: '1630'
+source-wordcount: '1613'
 ht-degree: 0%
 ---
 
 # H1- und Meta-Tags
 
 Ihre H1-Überschrift, Ihr Seitentitel und Ihre Meta-Beschreibung gehören zu den ersten Dingen, die Suchmaschinen lesen, um zu verstehen, worum es auf einer Seite geht. Klare, zielgerichtete Tags helfen Ihren Seiten, eine Rangliste der wichtigen Suchen zu erstellen und mehr Klicks aus den Suchergebnissen zu erhalten. Rankings können auch für KI-Antworten von Bedeutung sein: Für einige Eingabeaufforderungen führen KI-Antwort-Engines ihre eigenen Web-Suchen durch, um Quellen zu finden, sodass Seiten, die für diese Suchen gut rangieren, leichter zu finden sind. Wenn diese Tags entweder fehlen oder zu lang und vage sind, können sogar wertvolle Seiten übersehen werden. H1- und Meta-Tags finden die Seiten mit dem größten Verbesserungsbedarf und schlagen Neuschreibungen für die Tags vor. Es unterstützt sowohl SEO (Ranking in der herkömmlichen Suche) als auch GEO (generative Optimierung von Motoren: wird von KI-Antwort-Engines bei der Suche im Web erkannt).
-
->[!NOTE]
->
->Diese Opportunity befindet sich derzeit in der Beta-Phase. In Adobe Brand Visibility wird sie als **[Beta] Optimize H1 &amp; MetaTags** angezeigt.
 
 ## Voraussetzungen für die Verwendung von H1- und Meta-Tags
 
