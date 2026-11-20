@@ -155,7 +155,7 @@ Eine Tabelle mit wiederkehrenden, in analysierten Inhalten identifizierten Theme
 - **Markenerwähnungen**: Anzahl der mit dem Thema verknüpften Markenerwähnungen.
 - **Sentiment**: Gesamt-Sentiment zu dem Thema.
 
-Die **Themen**-Tabelle wird in derselben Analytics-Ansicht wie die Video-Tabelle angezeigt. Weitere Informationen finden Sie in der Abbildung [ Abschnitt Videos](#videos) weiter oben.
+Die **Themen**-Tabelle wird in derselben Analytics-Ansicht wie die Video-Tabelle angezeigt. Weitere Informationen finden Sie in der Abbildung [&#x200B; Abschnitt Videos](#videos) weiter oben.
 
 ## Frühere Erfahrungen
 
