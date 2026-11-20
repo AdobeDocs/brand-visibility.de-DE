@@ -1,6 +1,6 @@
 ---
 title: Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte
-description: Erfahren Sie, wie Adobe Brand Visibility Reddit-Threads analysiert, um Empfehlungen zu generieren, die die Wahrnehmung und Sichtbarkeit Ihrer Marke in KI-Suchergebnissen verbessern.
+description: Erfahren Sie, wie Adobe Brand Visibility Reddit-Threads analysiert, um Empfehlungen und Briefs zu präsentieren, die die Sichtbarkeit, Reputation und Autorität Ihrer Marke in KI-Suchen verbessern.
 feature: Opportunities
 autotag-review: '2026-07-15T18:05:47.495Z'
 TQID: 'https://experienceleague.adobe.com/trt7J6hxXtRdGat8Ohhd32JkwwIAJ26G8M98pBrN1CY'
@@ -19,26 +19,28 @@ role_v2:
 topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 8923d42111aed3ad3cfea333925b386e50737c9f
+source-git-commit: 201b32d5e9586b220073b57eaf3e0162e95915a0
 workflow-type: tm+mt
-source-wordcount: '1138'
-ht-degree: 100%
+source-wordcount: '1725'
+ht-degree: 40%
 ---
 
 # Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte
 
-Reddit ist eine wichtige Datenquelle für Large Language Models. Wenn Benutzende KI-Assistenten über Ihre Marke befragen, werden die Antworten durch das Reddit-Inhalts-Sentiment beeinflusst. Wie über Ihre Marke in Subreddits diskutiert wird, beeinflusst direkt, wie KI-Systeme sie wahrnehmen und in den generierten Antworten präsentieren.
+Reddit kann eine Informationsquelle für KI-Systeme sein. Wenn Benutzer KI-Assistenten nach Ihrer Marke fragen, können die Antworten durch Reddit-Inhalte informiert werden. Wie Ihre Marke über Subreddits hinweg diskutiert wird, kann beeinflussen, wie KI-Systeme sie in generierten Antworten darstellen.
 
-Die zitierte Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ ist verfügbar, wenn Reddit-Threads als Zitierquelle für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Diese zitierten Threads und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Anschließend zeigt die Möglichkeit priorisierte Empfehlungen an, um die Wahrnehmung und Zitierung Ihrer Marke von KI-Systemen zu verbessern.
+Die zitierte Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ ist verfügbar, wenn Reddit-Threads als Zitierquelle für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Diese zitierten Threads und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Die Gelegenheit zeigt dann priorisierte Empfehlungen, die dazu beitragen, die Sichtbarkeit, Reputation und Autorität Ihrer Marke in diesen Diskussionen zu verbessern.
 
-Ihre Marke wird hinsichtlich vier Dimensionen analysiert:
+Die **Analytics** analysiert Ihre Marke in vier Dimensionen:
 
 - **Analysierte Beiträge**: Anzahl der Reddit-Beiträge, die auf Markenerwähnungen und Sentiment untersucht wurden.
 - **Analysierte Kommentare**: Anzahl der untersuchten Kommentare der analysierten Beiträge.
 - **Markenerwähnungen (Threads)**: Wie häufig Ihre Marke in den analysierten Threads erwähnt wird.
 - **Gesamt-Sentiment (Threads)**: Das allgemeine Sentiment zu Ihrer Marke in den analysierten Threads.
 
-![Dashboard der Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte](/help/dashboards/opportunities/assets/reddit-sentiment-overview.png)
+![Dashboard der Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte](/help/dashboards/opportunities/assets/reddit-sentiment-analytics.png)
+
+Screenshots zeigen Frescopa, eine fiktive Marke in der Demo.
 
 ## Funktionsweise
 
@@ -46,40 +48,60 @@ Adobe Brand Visibility überwacht Reddit-Threads, die von KI-Systemen für Promp
 
 Wenn für die Prompts in Ihrem Prompt-Set keine Reddit-Threads zitiert werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 
-Die Ergebnisse werden auf zwei Registerkarten angezeigt: **Vorschläge** und **Leistung**.
+Die Ergebnisse werden auf zwei Registerkarten angezeigt: &quot;**&quot;** &quot;**&quot;**.
 
-## Vorschläge
+>[!NOTE]
+>
+>Wenn Sie die früheren Vorschläge sehen, heißt die Registerkarte Analyse **Leistung**.
 
-Diese Registerkarte enthält Empfehlungen zur Verbesserung der Wahrnehmung Ihrer Marke auf Reddit. Die Vorschläge sind in drei Unterregisterkarten unterteilt: **Aktuelle Vorschläge**, **Korrigierte Vorschläge** und **Ignorierte Vorschläge**.
+## Empfehlungen
 
-![Registerkarte „Vorschläge“](/help/dashboards/opportunities/assets/reddit-sentiment-suggestions.png)
+Auf dieser Registerkarte finden Sie Empfehlungen, wie Sie die Sichtbarkeit, Reputation und Autorität Ihrer Marke auf Reddit verbessern können. Sie greifen auf die Signale der zitierten Threads und ihre Kommentare wie Markenerwähnung, Sentiment, Share of Voice, wiederkehrende Themen und Zitate zurück. Jede Empfehlung enthält eine Zusammenfassung, eine Priorität und die Anzahl der damit verbundenen Briefs.
 
-Die Tabelle mit Vorschlägen enthält die folgenden Spalten:
+Recommendations-Intent-Familien gruppieren Recommendations nach **:**, **Reputation** oder **Authority**. Eine Karte kann bestimmte Absichten anzeigen, z **B. „Sichtbarkeit**&quot; oder **Reputation**&quot;, und kann zu mehr als einer Familie gehören. Eine nicht verfügbare Klassifizierung kann als „Nicht **&quot; angezeigt**.
 
-- **Vorschlag**: Die empfohlene Verbesserung zur Schließung einer Wahrnehmungslücke.
-- **Priorität**: Dringlichkeitsgrad (Kritisch, Hoch, Mittel, Niedrig).
-- **Aktionselemente**: Öffnet ein Panel mit konkreten Schritten zur Umsetzung der Empfehlung, einschließlich der verantwortlichen Teams (z. B. PR, Community-Management, Produkt-Marketing).
-- **Nachweis**: Öffnet die Tabelle „Quellen“ mit den Reddit-Threads, auf denen der Vorschlag basiert.
+![Registerkarte „Recommendations“](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
-Wenn Sie einen Vorschlag erweitern, wird der Abschnitt **KI-Analyse** mit folgenden Informationen angezeigt:
+Verwenden Sie **Absichtsfamilie** zum Filtern von Empfehlungen und **Kurztyp**, um sich auf übereinstimmende Slips zu konzentrieren. Wählen Sie **Kurzberichte anzeigen** auf einer Empfehlung aus, um die Kurzberichte zu überprüfen. Verwenden Sie die Empfehlung für rationale Kontrolle, falls verfügbar, um zu sehen, warum sie wichtig ist.
 
-- **Warum dies verbessert werden muss**: Eine Erklärung der festgestellten Wahrnehmungslücke, einschließlich des Wettbewerbskontextes und der Art und Weise, wie das Problem in den Reddit-Threads entsteht.
-- **Verbesserungsmöglichkeiten**: Konkrete Anleitungen für Inhalte oder Aktionen zum Schließen der Lücke.
-- **Erwartetes Ergebnis**: Das erwartete Ergebnis der Umsetzung der Empfehlung.
+### Überprüfungsberichte
 
-Die Tabelle **Quellen** zeigt die Reddit-Threads an, auf denen der Vorschlag basiert, und enthält die folgenden Spalten:
+Eine Kurzfassung wandelt eine Empfehlung in eine vorgeschlagene Leistung um, z. B. in eine vorgeschlagene Antwort der Community. Die Briefs jeder Empfehlung sind nach Status gruppiert. Die Kurztabelle enthält:
+
+- **Brief** - Die vorgeschlagene Leistung.
+- **Rationale** - Wie der Brief die Empfehlung unterstützt.
+- **Typ** - Die Art der Leistung oder Aktivität, z. B. Inhalt oder Reichweite.
+- **Inhaber** - Der vorgeschlagene Besitzer für die Zusammenfassung.
+- **Priorität** - Die vorgeschlagene Dringlichkeit: Hoch, Medium oder Niedrig.
+- **Quellen** - Öffnet den mit der Zusammenfassung verknüpften Beweis, sofern verfügbar.
+
+![Briefs-Tabelle](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
+
+Wählen Sie das **Quellen**-Symbol (**Quellen für diesen Brief anzeigen**) aus, um die Reddit-Threads hinter dem Brief anzuzeigen. Die Tabelle enthält:
 
 - **Thread**: Titel des Reddit-Threads und Link dorthin.
 - **Subreddit**: Der Subreddit, in dem der Thread veröffentlicht wurde.
-- **Markenerwähnungen**: Anzahl der Erwähnungen Ihrer Marke im Vergleich zur Gesamtanzahl der Erwähnungen im Thread.
-- **Share of Voice**: Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken.
+- **Share of Voice** - Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle genannten Marken, angezeigt mit der Anzahl der Markenerwähnung und der Gesamtzahl der Erwähnungen.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Thread.
 - **Sentiment**: Gesamt-Sentiment zu Ihrer Marke im Thread.
 - **KI-Zitierungen**: Anzahl der KI-Antworten, die diesen Thread zitierten.
 
-## Leistung
+![Kurze Quellen](/help/dashboards/opportunities/assets/reddit-sentiment-brief-sources.png)
 
-Die Registerkarte **Leistung** bietet eine detaillierte Aufschlüsselung der Leistung Ihrer Marke in Reddit-Inhalten. Sie ist in vier Abschnitte unterteilt.
+### Arbeiten mit Briefs
+
+- Wählen Sie **Kurzbeschreibung öffnen**, um den Eigentümer, die zu erbringenden Leistungen, die Begründung und die detaillierten Spezifikationen zu überprüfen.
+- Scrollen Sie in der Zusammenfassung nach unten zu **Brief kopieren** oder **Brief herunterladen**. Diese Aktionen sind auch in der Kurztabelle verfügbar.
+- Wenn Statussteuerelemente verfügbar sind, wählen Sie einen oder mehrere Briefs aus und verwenden Sie **Status ändern**, um sie zwischen **Ausstehend**, **In Bearbeitung**, **Fertig** und **Verworfen** zu verschieben.
+- Geben Sie bei Aufforderung Feedback für eine Abweisung. Um einen verworfenen Brief an &quot;**&quot;**, wählen Sie ihn in **Verworfen** aus und verwenden Sie **Wiederherstellen**.
+
+![Kurze Details](/help/dashboards/opportunities/assets/reddit-sentiment-brief-detail.png)
+
+Statusänderungen verfolgen die Zusammenfassung im Markensichtbarkeit nach; sie werden nicht automatisch auf Reddit veröffentlicht oder die vorgeschlagene Arbeit wird implementiert. Einige Briefs unterstützen möglicherweise keine Statusänderungen.
+
+## Analytics
+
+Die **Analytics**-Registerkarte bietet eine detaillierte Aufschlüsselung der Leistung Ihrer Marke in allen Reddit-Inhalten. Sie enthält die folgenden Abschnitte.
 
 ### Marktsituation
 
@@ -89,7 +111,7 @@ Marktsituation: Vergleicht Markenerwähnung mit anderen Marken auf dem Markt
 
 Folgendes wird angezeigt:
 
-- **Markenerwähnungen in Threads** – Ihr Share of Voice im Vergleich zu zugehörigen Marken und anderen Marken am Markt.
+- **Markenerwähnung in Threads** - Ihre Markenerwähnung im Vergleich zu zugehörigen Marken und anderen Marken auf dem Markt.
 - **Markt-Tracking** – Ein filterbares Diagramm, in dem Sie bis zu fünf Marken der Konkurrenz auswählen können, um Share of Voice über Threads hinweg zu vergleichen.
 
 ### Sentiment-Analyse
@@ -102,13 +124,15 @@ Verfolgt die Markenwahrnehmung in allen analysierten Threads mit einem Diagramm 
 
 Eine detaillierte Tabelle der analysierten Reddit-Threads mit den folgenden Spalten:
 
+- **Vorschläge** - Die Anzahl der verknüpften Vorschläge. Wählen Sie zum Öffnen eine Anzahl ungleich null aus **Recommendations**.
 - **Thread**: Titel des Reddit-Threads und Link dorthin.
 - **Subreddit**: Der Subreddit, in dem der Thread veröffentlicht wurde.
-- **Markenerwähnungen**: Anzahl der Erwähnungen Ihrer Marke im Vergleich zur Gesamtanzahl der Erwähnungen im Thread.
-- **Share of Voice**: Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken.
+- **Share of Voice** - Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle genannten Marken, angezeigt mit der Anzahl der Markenerwähnung und der Gesamtzahl der Erwähnungen.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Thread.
 - **Sentiment**: Gesamt-Sentiment zu Ihrer Marke im Thread.
 - **KI-Zitierungen**: Anzahl der KI-Antworten, die diesen Thread zitierten.
+
+![Threads-Tabelle](/help/dashboards/opportunities/assets/reddit-sentiment-threads.png)
 
 ### Themen
 
@@ -123,17 +147,45 @@ Durch Klicken auf **Details** bei einem beliebigen Thema wird ein Panel mit eine
 - **Analyse**: Eine Zusammenfassung der Art und Weise, wie Ihre Marke in mit diesem Thema zusammenhängenden Threads dargestellt wird.
 - **Quellen**: Die konkreten Reddit-Threads, die zum Sentiment-Signal des Themas beitragen.
 
+## Frühere Erfahrungen
+
+Die frühere Ansicht **Recommendations** zeigt Vorschläge gruppiert in **Aktuelle**, **Feste Vorschläge** und **Ignorierte Vorschläge**. Die Tabelle listet den Vorschlag, die Priorität, die Aktionselemente und die Nachweise auf, sofern verfügbar. Erweitern Sie den Vorschlag und überprüfen Sie, warum er verbessert werden muss und wie Sie das erwartete Ergebnis verbessern können. Die obigen Kurzsteuerelemente gelten für die neueren Recommendations- und Briefing-Erlebnisse.
+
 ## Ausprobieren in der Demo
 
 Probieren Sie die zitierte Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ in der Frescopa-Demoumgebung aus.
 
-[Sehen Sie sich die zitierte „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ in der Frescopa Demo an](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/b7e4d9a0-3c1f-4e2b-9d5a-8f2c1e0a7b4d?siteId=frescopa-demo)
+[Sehen Sie sich die zitierte „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ in der Frescopa Demo an](https://play.bv.now/org/demo-org/opportunities/reddit-analysis/2a6a266b-52b2-566f-a15d-ccc2a97058ad?siteId=9ae8877a-bbf3-407d-9adb-d6a72ce3c5e3)
 
 ## Häufig gestellte Fragen
 
+**Was sind Empfehlungsabsichtsfamilien und -absichten?**
+
+Eine Absichtsfamilie beschreibt die Art des Ziels, das eine Empfehlung anspricht. Ein Intent beschreibt ein spezifischeres Ziel innerhalb dieser Familie. Beispiele dafür sind:
+
+- **Sichtbarkeit** - Erstellen, erweitern oder schützen Sie Markenpräsenz in zitierten Quellen mit Intents wie Sichtbarkeit herstellen, Sichtbarkeit verstärken und Sichtbarkeit verteidigen.
+- **Reputation** - Erweitern Sie die günstige Abdeckung oder adressieren Sie ungünstige Framing, mit Intents wie Amplify Reputation und Defend Reputation.
+- **Autorität** - Korrigieren Sie falsche Informationen oder stärken Sie die Präsenz Ihrer Marke auf maßgeblichen Quellen mit Intents wie Correct Authority und Amplify Authority.
+
+Eine Empfehlung kann mehrere Absichten oder Familien haben. Wenn eine Klassifizierung nicht verfügbar ist, kann sie als **Nicht klassifiziert“ angezeigt**.
+
+**Was ist ein Brief?**
+
+Eine Kurzbeschreibung ist ein vorgeschlagenes Arbeitselement, das mit einer Empfehlung verknüpft ist. Sie beschreibt eine bestimmte Leistung und kann einen vorgeschlagenen Eigentümer, Typ, Priorität, Begründung, Spezifikation und Links zu unterstützenden Quellen enthalten. Eine Empfehlung kann mehrere Briefs haben.
+
+**Wie gehe ich vor und teile eine Kurzbeschreibung?**
+
+Öffnen Sie die Zusammenfassung, um die Spezifikation und den vorgeschlagenen Eigentümer zu überprüfen, und überprüfen Sie die verknüpften Quellen, falls verfügbar. Wählen Sie **Kurzbeschreibung herunterladen**, um die Spezifikation als Markdown-Datei (.md) zu speichern, oder verwenden Sie **Kurzbeschreibung kopieren**, um den Text zu kopieren und für Ihr Team freizugeben. Wenn Statussteuerelemente verfügbar sind, verwenden Sie diese, um den Fortschritt zu verfolgen. Ihr Team ist für die Durchführung der Arbeit verantwortlich.
+
+**Kann ich eine Kurzbeschreibung mit Adobe CX Enterprise Coworker verwenden?**
+
+Wenn Sie Zugriff auf Kollegen haben, können Sie die Zusammenfassung als Kontext in einem Chat angeben. Wählen Sie **+** und **Datei anhängen**, um die heruntergeladene Markdown-Datei hochzuladen, wenn dieses Format in Ihrer Umgebung unterstützt wird. Andernfalls fügen Sie den kopierten kurzen Text ein. Bitten Sie den Mitarbeiter, ihm bei einem Ergebnis zu helfen, z. B.: „Nutzen Sie diesen Überblick, um eine hilfreiche Antwort auf die Diskussion zu entwerfen.“ Überprüfen Sie die Ausgabe und die relevanten Plattformregeln, bevor Sie Maßnahmen ergreifen.
+
+Die verfügbaren Funktionen und Dateiformate hängen vom Zugriff und der Konfiguration Ihres Unternehmens ab. Dies ist eine manuelle Übergabe: Das Hochladen eines Briefs führt die Arbeit nicht von selbst aus oder aktualisiert seinen Status nicht auf Markensichtbarkeit. Siehe [Erste Schritte mit dem Coworker Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide).
+
 **Warum ist Reddit für die KI-Suche wichtig?**
 
-Reddit ist eine der am stärksten gewichteten Quellen für LLM-Trainings-Daten und Echtzeitabruf. Wenn KI-Systeme Antworten zu Marken, Produkten und Themen generieren, liefern Reddit-Diskussionen häufig Informationen zu Ton, Kontext und Tatsachenbehauptungen für diese Antworten. Eine Marke, die auf Reddit ungünstig oder falsch dargestellt wird, wird wahrscheinlich auch in KI-generierten Antworten so präsentiert.
+Reddit-Diskussionen können als Quellen verwendet werden, wenn KI-Systeme Informationen abrufen. Wenn KI-Systeme Antworten zu Marken, Produkten und Themen generieren, liefern Reddit-Diskussionen häufig Informationen zu Ton, Kontext und Tatsachenbehauptungen für diese Antworten. Ungünstige oder ungenaue Diskussionen können die Antworten beeinflussen, die sie zitieren.
 
 **Warum wird diese Möglichkeit nicht in meinem Dashboard angezeigt?**
 
@@ -149,7 +201,7 @@ Der prozentuale Anteil Ihrer Marke an den gesamten Markenerwähnung innerhalb ei
 
 **Was sind KI-Zitierungen?**
 
-KI-Zitierungen zeigen, wie viele KI-Antworten einen bestimmten Thread zitierten. Höhere KI-Zitierungszahlen zeigen an, dass der Thread von KI-Systemen aktiv verwendet wird, wenn Antworten zu verwandten Themen generiert werden. Das bedeutet, dass das Sentiment in diesen Threads für die KI-Darstellung Ihrer Marke besonders wichtig ist.
+KI-Zitierungen zeigen, wie viele KI-Antworten einen bestimmten Thread zitierten. Höhere Zahlen spiegeln die Zitate in den analysierten Antworten wider, keine Garantie für zukünftige Zitate.
 
 **Wie werden andere Marken im Markt identifiziert?**
 
