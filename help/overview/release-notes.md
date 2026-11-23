@@ -26,15 +26,38 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa5546de3f373966eb0ec4086c2abaa2637b4974
+source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
 workflow-type: tm+mt
-source-wordcount: '3779'
-ht-degree: 93%
+source-wordcount: '4062'
+ht-degree: 87%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
+
+## 2026-11-20
+
+**Neue Funktionen:**
+
+* **Möglichkeiten**
+  * **Ausführungsberichte für Offsite-Opportunities** - Offsite-Empfehlungen für Reddit, YouTube und zitierte Drittanbieterquellen enthalten jetzt Ausführungsberichte, die beschreiben, was zu tun ist und warum es wichtig ist, zusammen mit unterstützenden Informationen für Community- und PR-Team. Briefs können kopiert oder heruntergeladen werden, um sie für die Teams, die die Arbeit durchführen, freizugeben.
+  * **Opportunity für die** von Inhalten: Aktualisieren Sie veraltete Inhalte mit Ziel-Keywords und Links zu relevanten Produktseiten und stellen Sie Updates mit „Optimieren“ auf Source bereit.
+  * **H1- und MetaTags-Opportunity** - Optimieren Sie H1s, Meta-Titel und Meta-Beschreibungen um Target-Schlüsselwörter für eine klarere Inhaltssuche und stellen Sie Updates mit Optimize bei Source bereit.
+* **Agent-basierter Traffic**
+  * **Tracking persönlicher Agenten** - Kundinnen und Kunden, die das von Adobe verwaltete CDN (Fastly) verwenden, erhalten jetzt Einblicke in den Traffic durch persönliche Agenten, einschließlich ChatGPT-Agent und Meta Muse, sodass sie sehen können, auf welche Website-Seiten diese Agenten zugreifen, wie viel Traffic sie verzeichnen und welche Erfolgsraten sie anfordern, damit Marken die Agentenaktivität besser verstehen können.
+* **Integrationen**
+  * **Einfachere Analytics-Verbindungen** - Die Google-Suchkonsole und die GA4-Verbindung öffnen Anmelde-Registerkarten zuverlässig und liefern klarere Verbindungsfehler.
+* **Prompt-Bibliothek und Prompt-Strategie**
+  * **Marktspezifische Empfehlungen** - Die Prompt-Strategie gruppiert und filtert jetzt Vorschläge nach Generierungsmarkt, behält marktspezifische Entscheidungen bei, sofern sie unterstützt werden, bei oder lehnt sie ab und ordnet die Prompt-Bibliotheksgesundheitskacheln dem ausgewählten Markt zu.
+  * **Standardmärkte** - Benutzer mit Berechtigungen zur Markenkonfiguration können einen Standardmarkt starten, der automatisch geöffnet wird, es sei denn, es wurde ausdrücklich ein anderer Markt ausgewählt.
+* **KI-Sichtbarkeit**
+  * **Nur-Site-Sichtbarkeit** - Berechtigte Domains können Subdomains aus unterstützten KI-Sichtbarkeitsanalysen und -Exporten ausschließen, wobei Metriken, die nur auf Stamm-Domains basieren, klar gekennzeichnet und nicht unterstützte Bereiche erläutert werden.
+  * **Selektive Themenexporte** - Mit KI-Sichtbarkeit, Marktvergleich und Promptforschung können Sie jetzt Themen über Seiten hinweg erfassen und nur die ausgewählten Themen exportieren.
+
+## Fehlerbehebungen
+
+* Mehrere Lokalisierungskorrekturen.
 
 ## 2026-10-30
 
