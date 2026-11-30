@@ -3,10 +3,10 @@ user-guide-title: Adobe Brand Visibility
 breadcrumb-title: Adobe Brand Visibility
 user-guide-description: Steigern Sie die Leistung Ihrer Marke mit Adobe Brand Visibility. Verfolgen Sie Erwähnungen nach, gewinnen Sie Erkenntnisse und dominieren Sie bei der KI-gestützten Suche. Übernehmen Sie die Kontrolle über Ihre Sichtbarkeit. Beginnen Sie jetzt mit der Optimierung.
 color: red
-source-git-commit: a168d72c35c25af95c72262e861d7b9fbca7b31e
+source-git-commit: 2ca46fa9167d0a39c25f4f73915f33578efa831b
 workflow-type: tm+mt
-source-wordcount: '248'
-ht-degree: 95%
+source-wordcount: '250'
+ht-degree: 94%
 ---
 
 # Adobe Brand Visibility {#using}
@@ -23,6 +23,7 @@ ht-degree: 95%
   + [Dashboards – Überblick](/help/dashboards/dashboards-overview.md)
   + [KI-Sichtbarkeit](/help/dashboards/ai-visibility.md)
   + [Prompt-Verwaltung](/help/dashboards/prompt-management.md)
+  + [Übersichts-Dashboard](/help/dashboards/overview-dashboard.md)
   + ABV MCP{#mcp}
     + [ABV MCP](/help/dashboards/abv-mcp.md)
     + [ABV in Aktion fragen](/help/dashboards/abv-mcp/ask-abv-in-action.md)
