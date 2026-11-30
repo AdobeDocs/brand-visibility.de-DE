@@ -371,7 +371,7 @@ Nein. **Nicht verifiziert** bedeutet, dass die abgerufenen Beweise die Behauptun
 
 Diese Beschriftungen stellen dasselbe Ergebnis dar.
 
-**Nicht verifiziert** wird im Filter **Zusammenfassung des Faktenchecks** und **** angezeigt. **Es wurden keine Beweise gefunden** wird für einzelne Behauptungen angezeigt.
+**Nicht verifiziert** wird im Filter **Zusammenfassung des Faktenchecks** und **&#x200B;**&#x200B;angezeigt. **Es wurden keine Beweise gefunden** wird für einzelne Behauptungen angezeigt.
 
 ### Warum wird ein Antrag nicht geprüft? {#faq-not-checked}
 
