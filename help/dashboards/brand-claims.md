@@ -1,7 +1,7 @@
 ---
 title: Markenaussagen
 description: Erfahren Sie, wie Markenbehauptungen in Adobe Brand Visibility aufdecken, was KI-Systeme über Ihre Marke sagen, und wie Fakten Behauptungen mit Beweisen vergleichen, damit Sie Wahrnehmungen identifizieren, Behauptungen priorisieren und handeln können.
-source-git-commit: 32edaa22039f2ef284f9ca010d3dc890f3c12231
+source-git-commit: 986d237443f7c1abc785db0c71624825d7277a18
 workflow-type: tm+mt
 source-wordcount: '3092'
 ht-degree: 11%
@@ -54,7 +54,7 @@ Ansprüche können anhand der folgenden Signale analysiert werden:
 
 Diese Signale helfen dabei, individuelle Aussagen von wiederkehrenden Wahrnehmungen zu unterscheiden, die Aufmerksamkeit erfordern können.
 
-### So funktioniert die Faktenüberprüfung {#how-fact-checking-works}
+## So funktioniert die Faktenüberprüfung {#how-fact-checking-works}
 
 Die Faktenüberprüfung hilft zu verstehen, ob die Behauptungen, die KI-Systeme über Ihre Marke stellen, durch Beweise gestützt werden.
 
@@ -371,7 +371,7 @@ Nein. **Nicht verifiziert** bedeutet, dass die abgerufenen Beweise die Behauptun
 
 Diese Beschriftungen stellen dasselbe Ergebnis dar.
 
-**Nicht verifiziert** wird im Filter **Zusammenfassung des Faktenchecks** und **&#x200B;**&#x200B;angezeigt. **Es wurden keine Beweise gefunden** wird für einzelne Behauptungen angezeigt.
+**Nicht verifiziert** wird im Filter **Zusammenfassung des Faktenchecks** und **** angezeigt. **Es wurden keine Beweise gefunden** wird für einzelne Behauptungen angezeigt.
 
 ### Warum wird ein Antrag nicht geprüft? {#faq-not-checked}
 
