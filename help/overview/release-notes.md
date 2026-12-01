@@ -26,15 +26,28 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: d0cf4452d13533465966189fc4593c63e7279357
+source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
 workflow-type: tm+mt
-source-wordcount: '4062'
-ht-degree: 87%
+source-wordcount: '4344'
+ht-degree: 81%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
+
+## 2026-11-30
+
+**Neue Funktionen:**
+* **MCP &amp; ASK ABV**
+  * **ABV-MCP-Server für zahlende Kunden** - Verbinden Sie Adobe Brand Visibility mit externen KI-Assistenten wie ChatGPT, Claude und Microsoft Copilot, um auf Markensichtbarkeit-Einblicke zuzugreifen, die Leistung über KI-Plattformen hinweg zu analysieren, Optimierungsmöglichkeiten zu identifizieren und direkt in Ihrem bevorzugten KI-Assistenten Maßnahmen zu ergreifen.
+  * **Bitten Sie ABV um kostenpflichtige Kunden** - Einführung eines produktinternen KI-Assistenten für Gespräche, mit dem Anwender Markensichtbarkeit-Daten untersuchen, Erkenntnisse gewinnen, Leistungstreiber verstehen und umsetzbare Empfehlungen in natürlicher Sprache identifizieren können. Benutzer können auch Dokumente, PDFs und Bilder hochladen, um zusätzlichen Kontext für ihre Analyse bereitzustellen. Speichern Sie häufig verwendete Analysen als private, wiederverwendbare Rezepte, indem Sie den Assistenten bitten, sie zu speichern, und führen Sie sie nach Namen erneut aus, um wiederkehrende Analyse-Workflows zu optimieren.
+* **Verbesserte Übersichtsseite**
+  * Ein neu gestaltetes Übersichts-Dashboard hilft Kundinnen und Kunden zu verstehen, wie ihre Marke über KI-Plattformen hinweg funktioniert, was die Leistungsänderungen antreibt und worauf sie sich als Nächstes konzentrieren sollten. Kunden können Referral Traffic-Trends zusammen mit Optimierungsbereitstellungen und externen KI-Ereignissen untersuchen, Leistungsänderungen mithilfe von ASK ABV untersuchen und empfohlene Maßnahmen auf der Grundlage ihrer neuesten Prompt-Strategie, Markenansprüche und Optimierungsmöglichkeiten entdecken.
+* **Benutzerdefinierte Dashboards**
+  * Zahlende Kundinnen und Kunden können personalisierte Dashboards erstellen, in denen Metriken zu Markenpräsenz, Sentiment, Wettbewerbsleistung, Agentenverkehr, Referral Traffic und Optimierungsmöglichkeiten zusammengeführt werden. Kunden können vorkonfigurierte Dashboards nutzen oder eigene mit anpassbaren Visualisierungen, Dimensionen, Filtern und Ereignisanmerkungen erstellen, um ihre individuellen Analyse- und Reporting-Anforderungen zu erfüllen.
+* **Faktenüberprüfung der Markenansprüche**
+  * Identifizieren Sie falsche oder irreführende Behauptungen von ChatGPT über Ihre Marke. Die Faktenüberprüfung validiert automatisch Behauptungen hinsichtlich markeneigener Inhalte und autorisierender Drittanbieterquellen, liefert unterstützende Nachweise und zeigt Optimierungsempfehlungen vor Ort und an Standorten an, um Ungenauigkeiten zu beheben. Verfügbar für zahlende Kunden.
 
 ## 2026-11-20
 
@@ -42,18 +55,18 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 * **Möglichkeiten**
   * **Ausführungsberichte für Offsite-Opportunities** - Offsite-Empfehlungen für Reddit, YouTube und zitierte Drittanbieterquellen enthalten jetzt Ausführungsberichte, die beschreiben, was zu tun ist und warum es wichtig ist, zusammen mit unterstützenden Informationen für Community- und PR-Team. Briefs können kopiert oder heruntergeladen werden, um sie für die Teams, die die Arbeit durchführen, freizugeben.
-  * **Opportunity für die** von Inhalten: Aktualisieren Sie veraltete Inhalte mit Ziel-Keywords und Links zu relevanten Produktseiten und stellen Sie Updates mit „Optimieren“ auf Source bereit.
-  * **H1- und MetaTags-Opportunity** - Optimieren Sie H1s, Meta-Titel und Meta-Beschreibungen um Target-Schlüsselwörter für eine klarere Inhaltssuche und stellen Sie Updates mit Optimize bei Source bereit.
+  * **Opportunity für die Neugestaltung von Inhalten** - Veraltete Inhalte mit Ziel-Keywords und Links zu relevanten Produktseiten aktualisieren und Updates mit Optimize bei Source bereitstellen.
+  * **H1- und Meta-Tags-Opportunity** - Optimieren Sie H1s, Meta-Titel und Meta-Beschreibungen um Target-Schlüsselwörter für eine klarere Inhaltssuche und stellen Sie Updates mit „Optimieren bei Source&quot; bereit.
 * **Agent-basierter Traffic**
-  * **Tracking persönlicher Agenten** - Kundinnen und Kunden, die das von Adobe verwaltete CDN (Fastly) verwenden, erhalten jetzt Einblicke in den Traffic durch persönliche Agenten, einschließlich ChatGPT-Agent und Meta Muse, sodass sie sehen können, auf welche Website-Seiten diese Agenten zugreifen, wie viel Traffic sie verzeichnen und welche Erfolgsraten sie anfordern, damit Marken die Agentenaktivität besser verstehen können.
+  * **Tracking von Personal Agents** - Kunden, die das von Adobe verwaltete CDN (Fastly) verwenden, erhalten jetzt Einblicke in den Traffic durch Personal Agents, einschließlich ChatGPT-Agent und Meta Muse. So erhalten sie Einblicke in die Website-Seiten, auf die diese Agenten zugreifen, in das Traffic-Volumen und in die Erfolgsraten, die Marken dabei helfen, die Agentenaktivität zu verstehen.
 * **Integrationen**
   * **Einfachere Analytics-Verbindungen** - Die Google-Suchkonsole und die GA4-Verbindung öffnen Anmelde-Registerkarten zuverlässig und liefern klarere Verbindungsfehler.
-* **Prompt-Bibliothek und Prompt-Strategie**
-  * **Marktspezifische Empfehlungen** - Die Prompt-Strategie gruppiert und filtert jetzt Vorschläge nach Generierungsmarkt, behält marktspezifische Entscheidungen bei, sofern sie unterstützt werden, bei oder lehnt sie ab und ordnet die Prompt-Bibliotheksgesundheitskacheln dem ausgewählten Markt zu.
+* **Eingabeaufforderungsbibliothek und Eingabeaufforderungsstrategie**
+  * **Marktspezifische Empfehlungen** - Die Prompt-Strategie gruppiert und filtert jetzt Vorschläge nach Generierungsmarkt, behält marktspezifische Entscheidungen bei, sofern sie unterstützt werden, bei oder lehnt sie ab und ordnet die Prompt-Bibliothekskonsistenzkacheln dem ausgewählten Markt zu.
   * **Standardmärkte** - Benutzer mit Berechtigungen zur Markenkonfiguration können einen Standardmarkt starten, der automatisch geöffnet wird, es sei denn, es wurde ausdrücklich ein anderer Markt ausgewählt.
 * **KI-Sichtbarkeit**
-  * **Nur-Site-Sichtbarkeit** - Berechtigte Domains können Subdomains aus unterstützten KI-Sichtbarkeitsanalysen und -Exporten ausschließen, wobei Metriken, die nur auf Stamm-Domains basieren, klar gekennzeichnet und nicht unterstützte Bereiche erläutert werden.
-  * **Selektive Themenexporte** - Mit KI-Sichtbarkeit, Marktvergleich und Promptforschung können Sie jetzt Themen über Seiten hinweg erfassen und nur die ausgewählten Themen exportieren.
+  * **Nur-Site-Sichtbarkeit** - Berechtigte Domains können Subdomains von unterstützten KI-Sichtbarkeitsanalysen und -Exporten ausschließen, wobei Metriken, die nur auf Stamm-Domains basieren, klar gekennzeichnet und nicht unterstützte Bereiche erläutert werden.
+  * **Exporte selektiver Themen** - Mit KI-Sichtbarkeit, Marktvergleich und Promptforschung können Sie jetzt Themen über Seiten hinweg erfassen und nur die ausgewählten Themen exportieren.
 
 ## Fehlerbehebungen
 
@@ -66,19 +79,19 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **Übersicht**
   * Auf einer dedizierten Seite Erste Schritte werden jetzt der Einrichtungsfortschritt und die Tutorial-Bibliothek zusammengeführt. Dadurch wird das Setup-Banner in der Übersicht ersetzt, sodass Sie die Einrichtung verfolgen und Tutorials an einem Ort finden können.
 * **Prompt-Bibliothek**
-  * **Getrackte CSV-Importe** - CSV-Importe werden jetzt für jede Organisation als getrackter Hintergrundauftrag ausgeführt. Zuvor akzeptierte Importe können wiederhergestellt werden, sodass akzeptierte Importe nicht auf halbem Wege verloren gehen.
+  * **Getrackte CSV-Importe** - CSV-Importe mit Eingabeaufforderung werden jetzt für jede Organisation als getrackter Hintergrundauftrag ausgeführt. Zuvor akzeptierte Importe können wiederhergestellt werden, sodass akzeptierte Importe nicht auf halbem Wege verloren gehen.
   * **Optionale Kategorien** - Kategorien sind jetzt beim Hinzufügen, Bearbeiten und Importieren von Eingabeaufforderungen optional, sodass Sie Eingabeaufforderungen hinzufügen können, ohne zuerst eine zuzuweisen.
 * **Prompt-Strategie**
-  * **Neu gestaltete Karte zur Ausrichtung der Themenabsicht** - Die Karte zeigt jetzt minimale Datenanforderungen und besser umsetzbare Lückenbewertungen mit Aufschlüsselungen zu den Eingabeaufforderungen hinter jedem Ergebnis, sodass Sie sehen können, warum ein Thema so bewertet wie es tut und was hinzugefügt werden soll.
-* **Opportunity Workspace**
-  * **Erweiterte Experimentberichte** - Experimentberichte zeigen jetzt den Fortschritt für automatische Messerweiterungen mit auswählbaren Berichten, fensterspezifischen Ergebnissen und PDF-Export.
-  * **Verbesserte Eingabeaufforderungen - CSV** - Sie können jetzt alle verbesserten Eingabeaufforderungen als CSV aus Leistungsberichten herunterladen, damit Sie sie außerhalb der App überprüfen oder wiederverwenden können.
-  * **Wirkungsmessung für Inhaltsverzeichnisse und Zusammenfassungen** - In Opportunity Workspace misst die Wirkungsmessungs-Engine jetzt die Optimierung des Inhaltsverzeichnisses und der Zusammenfassungen sowie die Nachverfolgung der Zitationsratenänderungen nach der Bereitstellung, sodass Sie sehen können, ob diese Optimierungen Ihre KI-Sichtbarkeit verbessern.
+  * **Neu gestaltete Karte zur Ausrichtung der Themenabsicht** - Die Karte zeigt jetzt minimale Datenanforderungen und besser umsetzbare Lückenbewertungen mit Aufschlüsselungen zu den Eingabeaufforderungen hinter jedem Ergebnis, sodass Sie sehen können, warum ein Thema so bewertet wird wie es tut und was hinzugefügt werden soll.
+* **Opportunity-Workspace**
+  * **Erweiterte Experimentberichte** - Experimentberichte zeigen jetzt den Fortschritt für automatische Messerweiterungen mit auswählbaren Berichten, fensterspezifischen Ergebnissen und PDF-Export an.
+  * **Verbesserte Eingabeaufforderungen als CSV-Datei** - Sie können jetzt alle verbesserten Eingabeaufforderungen als CSV-Datei aus Leistungsberichten herunterladen, damit Sie sie außerhalb der App überprüfen oder wiederverwenden können.
+  * **Auswirkungsmessung für Inhaltsverzeichnisse und Zusammenfassungen** - In Opportunity Workspace misst die Auswirkungsmessungs-Engine jetzt die Optimierung des Inhaltsverzeichnisses und der Zusammenfassungen sowie die Nachverfolgung der Zitationsratenänderungen nach der Bereitstellung, damit Sie sehen können, ob diese Optimierungen Ihre KI-Sichtbarkeit verbessern.
 
 ## Fehlerbehebungen
 
 * Die KI-Sichtbarkeit wurde korrigiert und als Prozentsatz oder Anteil der Scores anderer Modelle angezeigt. Jetzt wird sie mit Änderungen in den Punkten als Score 0-100 angezeigt.
-* Fehlerkorrektur - Beim Erstellen eines Tags in der Bibliothek Eingabeaufforderungen hinzufügen tritt jetzt kein Absturz mehr auf.
+* Fehlerkorrektur - Beim Erstellen eines Tags in der Bibliothek Eingabeaufforderungen in der Eingabeaufforderung tritt jetzt kein Fehler mehr auf.
 * Mehrere Lokalisierungskorrekturen.
 
 ## 23.10.2026
@@ -421,7 +434,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 
 **Neue Funktionen:**
 
-* **[Seite &#x200B;](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
+* **[Seite ](/help/dashboards/dashboards-overview.md)„Überblick“**: Eine allgemeine Ansicht für Erkenntnisse mit Direktnavigation, die als PDF freigegeben und exportiert werden kann.
 * **[Verbesserte](/help/dashboards/customer-configuration.md) Kundenkonfiguration**: Zeigt alle Prompts (von Benutzenden hinzugefügt und automatisch generiert) als zentralisiertes Tracking für Themen und Prompts an.
 * **Aggregierte Prompt-Ausführungen**: Werden auf Themenebene angezeigt, um einen klareren Überblick über häufig ausgeführte Themen zu erhalten. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
 * **Verbesserte Barrierefreiheit**: Mehrere Verbesserungen zur Optimierung der Barrierefreiheit.
@@ -433,7 +446,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 * **Verbesserte Anmelde-Oberfläche**: Eine In-App-Organisationsauswahl für einfaches Wechseln.
 * **Automatische Aktualisierung der [Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Zeigt während des Onboardings generierte Kategorien an.
 * **Themen und Anzahl der Prompts**: Themenfilter und Anzahl der Prompts für jedes Thema in der Tabelle „Datenerkenntnisse“ hinzugefügt. Siehe [Prompt-Verwaltung](/help/dashboards/prompt-management.md).
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Im Diagramm „Trends bei Agent-basiertem Traffic“ wurde die Ansicht „Globaler Trend“ für Vergleiche mit globalen Trends hinzugefügt.
 * **Benutzer-Agent-Filter**: Neu zu [Agent-basierter Traffic](/help/dashboards/agentic-traffic.md) hinzugefügt, um eine detailliertere Analyse der Traffic-Quelle zu ermöglichen.
 * **Eindeutige Agents in exportierten Ergebnissen**: Genauere Erkenntnisse zu eindeutigen Agents mit Treffern für jede URL im [Agent-basierten Traffic](/help/dashboards/agentic-traffic.md).
 
@@ -447,7 +460,7 @@ Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen un
 **Neue Funktionen:**
 
 * **[Markenpräsenz](/help/dashboards/brand-visibility-overview.md)**: KI-generierte Prompts sind jetzt beim Onboarding von Sites verfügbar und werden beim nächsten Ausführungszyklus für vorhandene Sites automatisch generiert.
-* **[Erkenntnisse zu &#x200B;](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
+* **[Erkenntnisse zu ](/help/dashboards/agentic-traffic.md) Agent-basiertem Traffic**: Eine Ansicht „Globaler Trend“ im Diagramm „Trends bei Agent-basiertem Traffic“ ermöglicht Markenvergleiche mit globalen Trends.
 * **[Kundenkonfiguration](/help/dashboards/customer-configuration.md)**: Ordnen Sie beim Erstellen von Kategorien exakte URLs oder URL-Präfixe zu.
 
 **Fehlerbehebungen:**
