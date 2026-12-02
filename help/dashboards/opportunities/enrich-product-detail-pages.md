@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 2d7e602237eaca26edfca66190c0afac2302bcbe
 workflow-type: tm+mt
-source-wordcount: '1216'
-ht-degree: 100%
+source-wordcount: '1234'
+ht-degree: 98%
 ---
 
 # Anreichern von Produktdetailseiten
@@ -78,7 +78,7 @@ Die Optimierung wird ausschließlich über die CDN-Edge-Ebene für KI-Benutzer-A
 >
 >Das Bereitstellen von Optimierungen erfordert (1) das Verbinden von Adobe Brand Visibility mit Adobe Commerce und (2) das Abschließen des Onboarding-Prozesses für „Optimize at Edge“.
 
-Wenn Ihre Commerce-Instanz noch nicht mit Adobe Brand Visibility verbunden ist, werden Sie zur Einrichtung der Verbindung weitergeleitet, bevor Anreicherungen angewendet werden können.
+Wenn Ihre Commerce-Instanz noch nicht mit Adobe Brand Visibility verbunden ist, werden Sie zur Einrichtung der Verbindung weitergeleitet, bevor Anreicherungen angewendet werden können. [Erfahren Sie mehr](../adobe-commerce-integration.md) darüber, wie Sie Adobe Commerce in Cloud oder Adobe Commerce Optimizer mit Adobe Brand Visibility verbinden.
 
 Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klicken auf **Optimierungen bereitstellen** zum Onboarding-Prozess. Ausführliche Informationen zur Funktionsweise von „Optimize at Edge“, zu den unterstützten CDN-Anbietern und zum Onboarding-Prozess finden Sie auf der Seite [Optimize at Edge](https://experienceleague.adobe.com/de/docs/llm-optimizer/using/resources/optimize-at-edge/overview#what-is-optimize-at-edge).
 

@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 4919b6b556b3357a054ae01a3f7c15cfa6821afc
 workflow-type: tm+mt
-source-wordcount: '1270'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Anreichern von Produktkatalogen
@@ -39,10 +39,6 @@ Es werden auf einen Blick zwei Schlüsselmetriken angezeigt:
 - **Agent-basierter Traffic** – Die Gesamtzahl der Besuche und Interaktionen auf einer Site, die von autonomen AI Agents (wie LLM-gestützten Assistenten oder Bots) im Auftrag der Kundschaft initiiert und gesteuert werden, um Inhalte zu entdecken, abzurufen oder mit ihnen zu interagieren.
 
 ![Produktkatalog-Dashboard anreichern](/help/dashboards/opportunities/assets/enrich-product-catalog-overview.png)
-
->[!NOTE]
->
->Diese Möglichkeit ist aktuell als Beta-Version verfügbar und kann von Kundinnen und Kunden von Adobe Commerce aktiviert werden. Wenden Sie sich an Ihre Kundenbetreuung, um Zugang zur Beta-Version zu erhalten.
 
 ## Funktionsweise
 
@@ -77,11 +73,11 @@ Die Vorschläge sind in drei Ansichten unterteilt: **Aktuelle Vorschläge**, **K
 
 Sobald Sie die Vorschläge für Ihre ausgewählten Produkte überprüft und gegebenenfalls bearbeitet haben, klicken Sie auf **Optimierungen bereitstellen**, um den aktualisierten Produktnamen und die aktualisierte Beschreibung in Ihrem Adobe Commerce-Katalog zu veröffentlichen. Ein Bestätigungsdialogfeld zeigt die ausgewählten Produkte und die vorgenommenen Änderungen an. Nach der Bestätigung wird auf einem Ergebnisbildschirm angezeigt, welche Produkte erfolgreich aktualisiert wurden.
 
-Da Anreicherungen direkt auf den Adobe Commerce-Katalog angewendet werden, stehen die aktualisierten Produktnamen und -beschreibungen sofort über alle Kanäle zur Verfügung, die Ihren Katalog nutzen – einschließlich Ihrer Storefronts, Werbe-Feeds und aller direkten LLM-Produktintegrationen. Dadurch wird sichergestellt, dass jede Oberfläche, auf der Ihr Produkt erscheint, konsistente und hochwertige Informationen vermittelt.
+Da Anreicherungen direkt auf den Adobe Commerce-Katalog angewendet werden, stehen die aktualisierten Produktnamen und -beschreibungen sofort über alle Kanäle zur Verfügung, die Ihren Katalog nutzen – einschließlich Ihrer Storefronts, Werbe-Feeds und aller direkten LLM-Produktintegrationen. Dadurch wird sichergestellt, dass jede Oberfläche, auf der Ihr Produkt erscheint, konsistente und hochwertige Informationen vermittelt. Weitere Informationen zur Kataloganreicherung in Commerce Admin finden Sie in der [Adobe Commerce-Dokumentation](https://experienceleague.adobe.com/de/docs/commerce/abv-integration/enrich-products/enrich-product-catalog).
 
 >[!NOTE]
 >
->Für die Kataloganreicherung muss Adobe Brand Visibility mit Adobe Commerce verbunden sein. Wenn Ihre Commerce-Instanz noch nicht mit Adobe Brand Visibility verbunden ist, werden Sie zur Einrichtung der Verbindung weitergeleitet, bevor Anreicherungen angewendet werden können.
+>Für die Kataloganreicherung muss Adobe Brand Visibility mit Adobe Commerce verbunden sein. Wenn Ihre Commerce-Instanz noch nicht mit Adobe Brand Visibility verbunden ist, werden Sie zur Einrichtung der Verbindung weitergeleitet, bevor Anreicherungen angewendet werden können. [Erfahren Sie mehr](../adobe-commerce-integration.md) darüber, wie Sie Adobe Commerce in Cloud oder Adobe Commerce Optimizer mit Adobe Brand Visibility verbinden.
 
 ![Dialogfeld „Anreicherungen anwenden“](/help/dashboards/opportunities/assets/enrich-product-catalog-deploy.png)
 
