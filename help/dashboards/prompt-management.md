@@ -1,10 +1,10 @@
 ---
 title: Prompt-Verwaltung
 description: Erfahren Sie in Adobe Brand Visibility (früher LLM Optimizer), wie Sie mit der Prompt-Verwaltung die Prompts definieren, organisieren und verwalten können, mit denen die Sichtbarkeit Ihrer Marke über KI-Plattformen hinweg gemessen wird.
-source-git-commit: 63b6d18ba7584e9a822aabeabe6f3f21c2c7a4fe
+source-git-commit: c89be284f69762d1c0c5b394bb5a87427c74c85e
 workflow-type: tm+mt
-source-wordcount: '1249'
-ht-degree: 100%
+source-wordcount: '1288'
+ht-degree: 96%
 ---
 
 # Prompt-Verwaltung {#prompt-management}
@@ -22,6 +22,12 @@ Verwenden Sie die Prompt-Verwaltung für Folgendes: {#use-prompt-management-to}
 * Entwickeln und verfeinern Sie Ihre Prompt-Strategie.
 * Verwalten Sie die Prompts zur Messung der Sichtbarkeit.
 * Überwachen Sie die Prompt-Abdeckung über Kategorien, Absichten und getrackte URLs hinweg.
+
+## Prompt-Strategie - Rätselraten überspringen
+
+In diesem Video wird gezeigt, was eine Eingabeaufforderungsstrategie ist, wie man sich auf eine Eingabeaufforderungsstrategie von Markensichtbarkeit stützt, anstatt einen synthetischen Eingabeaufforderungssatz von Grund auf neu zu erstellen, und wie man eine Eingabeaufforderungsstrategie in Adobe Brand Visibility verwendet.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
 
 ## Funktionen in der Prompt-Verwaltung {#capabilities}
 
