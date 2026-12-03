@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
 workflow-type: tm+mt
-source-wordcount: '1253'
-ht-degree: 100%
+source-wordcount: '1298'
+ht-degree: 96%
 ---
 
 # Agent-basierter Traffic {#agentic-traffic}
@@ -41,6 +41,12 @@ Diese Seite beschreibt Folgendes:
 * [Trends bei Agent-basiertem Traffic](#agentic-trends)
 * [Elemente mit Zunahme und Abnahme](#top-bottom-movers)
 * [Benutzer-Agent- und URL-Leistungsanalyse](#user-url-performance)
+
+## Warum die CDN-Protokollweiterleitung für Marketing-Fachleute wichtig ist
+
+In diesem Video erfahren Sie, warum Bots und KI-Agenten eine Seite nicht auf dieselbe Weise lesen können wie Menschen, warum die CDN-Protokollweiterleitung die Sichtbarkeit von Agent-/KI-Traffic ermöglicht und wie diese Sichtbarkeit bei Edge Optimieren ermöglicht.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3507118/?captions=ger&learn=on){transcript=true}
 
 ## CDN-Protokollweiterleitung {#cdn-setup}
 
