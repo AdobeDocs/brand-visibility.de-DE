@@ -37,7 +37,7 @@ ht-degree: 100%
 ---
 # Adobe Brand Visibility
 
->[!VIDEO](https://video.tv.adobe.com/v/3507100/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507109/?captions=ger&learn=on){transcript=true}
 
 Adobe Brand Visibility ist eine auf generativer KI basierende Anwendung für Generative Engine Optimization, mit der Marken ihre Sichtbarkeit, Genauigkeit und ihren Einfluss in KI-gestützten Suchumgebungen verbessern können. Das Programm stellt Erkenntnisse zur Markenpräsenz in KI-generierten Antworten bereit, bietet präskriptive Inhaltsempfehlungen und automatisiert Optimierungskorrekturen.
 

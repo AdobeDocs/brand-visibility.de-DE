@@ -27,7 +27,7 @@ Verwenden Sie die Prompt-Verwaltung für Folgendes: {#use-prompt-management-to}
 
 In diesem Video wird gezeigt, was eine Eingabeaufforderungsstrategie ist, wie man sich auf eine Eingabeaufforderungsstrategie von Markensichtbarkeit stützt, anstatt einen synthetischen Eingabeaufforderungssatz von Grund auf neu zu erstellen, und wie man eine Eingabeaufforderungsstrategie in Adobe Brand Visibility verwendet.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507102/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507138/?captions=ger&learn=on){transcript=true}
 
 ## Funktionen in der Prompt-Verwaltung {#capabilities}
 

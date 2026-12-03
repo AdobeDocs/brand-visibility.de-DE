@@ -46,7 +46,7 @@ Diese Seite beschreibt Folgendes:
 
 In diesem Video erfahren Sie, warum Bots und KI-Agenten eine Seite nicht auf dieselbe Weise lesen können wie Menschen, warum die CDN-Protokollweiterleitung die Sichtbarkeit von Agent-/KI-Traffic ermöglicht und wie diese Sichtbarkeit bei Edge Optimieren ermöglicht.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507101/?learn=on){transcript=true}
+>[!VIDEO](https://video.tv.adobe.com/v/3507118/?captions=ger&learn=on){transcript=true}
 
 ## CDN-Protokollweiterleitung {#cdn-setup}
 
