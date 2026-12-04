@@ -2,6 +2,7 @@
 title: Inhaltssichtbarkeit wiederherstellen
 description: Erfahren Sie, wie Adobe Brand Visibility Seiten identifiziert, auf denen kritische Inhalte vor AI Agents verborgen bleiben, und wie Sie mithilfe der Edge-basierten Optimierung die Sichtbarkeit wiederherstellen können.
 feature: Opportunities
+nudge: edit
 autotag-review: '2026-07-15T18:06:12.342Z'
 TQID: 'https://experienceleague.adobe.com/ILtulZHGNjX0Qes77aNZMe-Fs66BLryK3kHcORZ58A8'
 product_v2:
@@ -25,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 48f036b083651e9e05d7f931106306a7e50a42e0
 workflow-type: tm+mt
-source-wordcount: '933'
-ht-degree: 100%
+source-wordcount: '971'
+ht-degree: 95%
 ---
 
 # Inhaltssichtbarkeit wiederherstellen
@@ -45,7 +46,7 @@ Es werden vier Schlüsselmetriken auf einen Blick angezeigt:
 
 ![Dashboard „Content-Sichtbarkeit wiederherstellen“](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Unter [Wiederherstellen der Content-Sichtbarkeit](https://www.youtube.com/watch?v=BigPyJssFCw) können Sie ein Überblickvideo zu dieser Möglichkeit ansehen.
+Unter [Wiederherstellen der Content-Sichtbarkeit](https://experienceleague.adobe.com/de/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge) können Sie ein Überblickvideo zu dieser Möglichkeit ansehen.
 
 Diese Möglichkeit kann mithilfe von [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) optimiert werden. Optimierungen werden ausschließlich an AI Agents bereitgestellt, ohne dass dies Auswirkungen auf menschliche Besuchende hat (Bot-only-Bereitstellung). Optimierungen werden dann auf der CDN-Ebene angewendet, ohne dass CMS-Änderungen erforderlich sind, und können innerhalb von Minuten ohne Entwicklerinteraktion wirksam werden, was eine schnelle Bereitstellung mit geringem Risiko ermöglicht.
 
@@ -86,6 +87,12 @@ Nachdem Sie die Vorschläge überprüft und die zu optimierenden URLs ausgewähl
 >Das Bereitstellen von Optimierungen erfordert den Abschluss des Onboarding-Prozesses „Optimize at Edge“. Falls Sie das Onboarding noch nicht abgeschlossen haben, gelangen Sie durch Klicken auf **Optimierungen bereitstellen** zum Onboarding-Prozess. Ausführliche Informationen zur Funktionsweise von „Optimize at Edge“, zu den unterstützten CDN-Anbietern und zum Onboarding-Prozess finden Sie auf der Seite [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md).
 
 ![Dialogfeld „In Edge bereitstellen“](/help/dashboards/opportunities/assets/recover-content-visibility-deploy.png)
+
+## Wiederherstellen der Content-Sichtbarkeit - Auswahl der richtigen Seiten
+
+In diesem Video erfahren Sie, warum Recover Visibility Volumen (20 oder mehr URLs) benötigt, um zu funktionieren, und wie Sie es richtig einrichten.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3509019/?captions=ger&learn=on){transcript=true}
 
 ## Ausprobieren in der Demo
 
