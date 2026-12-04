@@ -45,7 +45,7 @@ Es werden vier Schlüsselmetriken auf einen Blick angezeigt:
 
 ![Dashboard „Content-Sichtbarkeit wiederherstellen“](/help/dashboards/opportunities/assets/recover-content-visibility-overview.png)
 
-Unter [Wiederherstellen der Content-Sichtbarkeit](https://experienceleague.adobe.com/en/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge) können Sie ein Überblickvideo zu dieser Möglichkeit ansehen.
+Unter [Wiederherstellen der Content-Sichtbarkeit](https://experienceleague.adobe.com/de/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge) können Sie ein Überblickvideo zu dieser Möglichkeit ansehen.
 
 Diese Möglichkeit kann mithilfe von [Optimize at Edge](/help/dashboards/optimize-at-edge/overview.md) optimiert werden. Optimierungen werden ausschließlich an AI Agents bereitgestellt, ohne dass dies Auswirkungen auf menschliche Besuchende hat (Bot-only-Bereitstellung). Optimierungen werden dann auf der CDN-Ebene angewendet, ohne dass CMS-Änderungen erforderlich sind, und können innerhalb von Minuten ohne Entwicklerinteraktion wirksam werden, was eine schnelle Bereitstellung mit geringem Risiko ermöglicht.
 
