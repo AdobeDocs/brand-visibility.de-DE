@@ -23,10 +23,10 @@ topic_v2:
     internal-label: Insights
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 3877e274f257e284b62a9623202f0d5b3d5cf059
+source-git-commit: 4a47e88d009cd24d87cd9940ca4278ec10cf7026
 workflow-type: tm+mt
-source-wordcount: '741'
-ht-degree: 100%
+source-wordcount: '743'
+ht-degree: 97%
 ---
 
 # Referral Traffic
@@ -90,7 +90,7 @@ Nachdem Sie den gewünschten Filter ausgewählt haben, klicken Sie auf **Filter 
 
 Das Dashboard zeigt die Gesamtleistung der Referenzen anhand von Schlüsselmetriken an, darunter die folgenden:
 
-* **Referral Traffic von LLM&#39;s** – Der gesamte Traffic von menschlichen Benutzenden, die auf Zitierungs-Links in KI-generierten Antworten geklickt haben.
+* **Referral Traffic von LLMs** - Der gesamte Traffic von menschlichen Nutzern, die auf Zitat-Links oder Anzeigen in KI-generierten Antworten geklickt haben.
 * **Einverständnisrate** – Der Prozentsatz der Besuchenden, die eine Einverständnisaufforderung akzeptieren.
 * **Absprungrate** – Der Prozentsatz der Sitzungen aus Referenzquellen, die kein Interaktionsereignis hatten.
 
