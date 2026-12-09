@@ -26,15 +26,22 @@ topic_v2:
     internal-label: Insights
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 5395b0268b9387be29f2f5e0c047b1f448dcdcf3
+source-git-commit: a5c9d0734c65763c16d1d1db1e67323d6925e86e
 workflow-type: tm+mt
-source-wordcount: '4344'
-ht-degree: 81%
+source-wordcount: '4435'
+ht-degree: 80%
 ---
 
 # Versionshinweise
 
 Adobe Brand Visibility wird regelmäßig mit neuen Funktionen, Verbesserungen und Fehlerbehebungen aktualisiert. Lesen Sie die untenstehenden Versionshinweise, um zu erfahren, was in den einzelnen Versionen geändert wird.
+
+## 2026-12-02
+
+**Neue Funktionen:**
+
+* **Limits für Eingabeaufforderungen**
+  * Adobe Brand Visibility setzt jetzt zeitnahe Limits durch, die auf der vertraglich vereinbarten zeitnahen Zuteilung durch den Kunden basieren und für alle Marken und Märkte innerhalb seines Unternehmens gelten. Kunden können die Aufschlüsselung der Prompt-Nutzung, der verbleibenden Kapazität und der Zuordnung nach Marke und Markt direkt in der Prompt-Bibliothek einsehen. Produktinterne Banner in der Eingabeaufforderungsbibliothek informieren Kunden, wenn sie sich nähern oder ihr Eingabeaufforderungslimit erreicht haben. Sobald das Limit erreicht ist, müssen Kunden vorhandene Eingabeaufforderungen löschen oder zusätzliche Eingabeaufforderungskapazität erwerben, bevor sie neue Eingabeaufforderungen hinzufügen oder importieren können.
 
 ## 2026-11-30
 
