@@ -181,7 +181,7 @@ Eine Kurzbeschreibung ist ein vorgeschlagenes Arbeitselement, das mit einer Empf
 
 Wenn Sie Zugriff auf Kollegen haben, können Sie die Zusammenfassung als Kontext in einem Chat angeben. Select **+** und **Hängen Sie die Datei** an, um die heruntergeladene Markdown-Datei hochzuladen, wenn dieses Format in Ihrer Umgebung unterstützt wird. Andernfalls fügen Sie den kopierten kurzen Text ein. Bitten Sie den Mitarbeiter, ihm bei einem Ergebnis zu helfen, z. B.: „Nutzen Sie diesen Überblick, um eine hilfreiche Antwort auf die Diskussion zu entwerfen.“ Überprüfen Sie die Ausgabe und die relevanten Plattformregeln, bevor Sie Maßnahmen ergreifen.
 
-Die verfügbaren Funktionen und Dateiformate hängen vom Zugriff und der Konfiguration Ihres Unternehmens ab. Dies ist eine manuelle Übergabe: Das Hochladen eines Briefs führt die Arbeit nicht von selbst aus oder aktualisiert seinen Status auf Markensichtbarkeit. Siehe [Erste Schritte mit dem Kollegen-Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide).
+Die verfügbaren Funktionen und Dateiformate hängen vom Zugriff und der Konfiguration Ihres Unternehmens ab. Dies ist eine manuelle Übergabe: Das Hochladen eines Briefs führt die Arbeit nicht von selbst aus oder aktualisiert seinen Status auf Markensichtbarkeit. Siehe [Erste Schritte mit dem Kollegen-Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide).
 
 **Warum ist Reddit für die KI-Suche wichtig?**
 
