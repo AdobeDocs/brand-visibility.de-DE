@@ -23,10 +23,10 @@ Verwenden Sie das Übersichts-Dashboard für Folgendes:
 
 ## Erlebnisse im Überblick {#experiences}
 
-Adobe Brand Visibility bietet zwei auf Ihrer Edition basierende Übersichts-Dashboard-Erlebnisse:
+Adobe Brand Visibility bietet zwei Übersicht-Dashboard-Erlebnisse basierend auf Ihrer Edition:
 
-* **[Überblick (Erweitert)](#enhanced)** - für zahlende Kunden verfügbar. Bietet Traffic-Trends neben Optimierungsbereitstellungen und externen KI-Ereignissen, kontextuelle Einblicke in die Markenleistung und empfohlene Schwerpunktbereiche. Es lässt sich auch mit Ask ABV integrieren, um festgestellte Leistungsänderungen zu untersuchen.
-* **[Übersicht (Testversion)](#trial)** - Verfügbar für Testkunden. Bietet eine Zusammenfassung von Content-Sichtbarkeit, Markensichtbarkeit, Erwähnungen, Zitaten, Sentiment, Wettbewerbsleistung, Traffic-Trends und kürzlich identifizierten Optimierungsmöglichkeiten.
+* **[Überblick (erweitert)](#enhanced)** — für zahlende Kunden verfügbar. Bietet Traffic-Trends neben Optimierungsbereitstellungen und externen KI-Ereignissen, kontextuelle Einblicke in die Markenleistung und empfohlene Schwerpunktbereiche. Es lässt sich auch mit Ask ABV integrieren, um festgestellte Leistungsänderungen zu untersuchen.
+* **[Übersicht (Testversion)](#trial)** — Verfügbar für Testkunden. Bietet eine Zusammenfassung von Content-Sichtbarkeit, Markensichtbarkeit, Erwähnungen, Zitaten, Sentiment, Wettbewerbsleistung, Traffic-Trends und kürzlich identifizierten Optimierungsmöglichkeiten.
 
 ## Überblick (Erweitert) {#enhanced}
 
@@ -52,7 +52,7 @@ Verwenden Sie das Übersichts-Dashboard für Folgendes:
 
 1. Melden Sie sich bei Adobe Brand Visibility an.
 1. Navigieren Sie zu **Übersicht**.
-1. Wählen Sie die Marke, die Sie analysieren möchten, mithilfe **Auswahl „Marke** oben auf der Seite aus.
+1. Select : Die Marke, die Sie mithilfe der Auswahl **Marke** oben auf der Seite analysieren möchten.
 
 Das Übersichts-Dashboard umfasst drei Abschnitte:
 
@@ -66,17 +66,17 @@ Das Übersichts-Dashboard umfasst drei Abschnitte:
 
 Im Abschnitt **Traffic-Trends und Schlüsselereignisse** erfahren Sie, wie sich das LLM-Referral Traffic bei Optimierungsbereitstellungen und externen KI-Ereignissen ändert.
 
-Das Traffic-Trenddiagramm zeigt die LLM-Referral Traffic im Zeitverlauf zusammen mit Markierungen für Optimierungsbereitstellungen und externe KI-Ereignisse an. Sie können diese Markierungen auswählen, um die Details zu überprüfen, und auch **ABV**, um diese Änderungen detaillierter zu untersuchen.
+Das Traffic-Trenddiagramm zeigt die LLM-Referral Traffic im Zeitverlauf zusammen mit Markierungen für Optimierungsbereitstellungen und externe KI-Ereignisse an. Sie können diese Markierungen auswählen, um Details zu überprüfen, und auch **ABV auffordern** verwenden, diese Änderungen detaillierter zu untersuchen.
 
-![Abschnitt Traffic-Trends und Schlüsselereignisse mit einem aktuellen Impact-Highlight, dem LLM-Referral Traffic-Diagramm und externen KI-Ereignismarkern](/help/dashboards/assets/overview-enhanced-traffic-trends.png)
+![Abschnitt „Traffic-Trends und Schlüsselereignisse“ mit einer Hervorhebung der jüngsten Auswirkungen, dem LLM-Referral Traffic-Diagramm und externen KI-Ereignismarkierungen](/help/dashboards/assets/overview-enhanced-traffic-trends.png)
 
 Die jüngsten Impact-Highlights bieten Zusammenfassungen der beobachteten Leistungsänderungen bei Optimierungsbereitstellungen und externen KI-Ereignissen.
 
 Zu den Highlights gehören:
 
-* **Neue Optimierungen** Kürzlich bereitgestellte Optimierungen, für die die Auswirkungsmessung aussteht.
-* **Leistungsänderungen im Zusammenhang mit der Optimierung:** beobachtete Leistungsänderungen nach Optimierungsbereitstellungen, z. B. Änderungen bei der KI-Crawler-Aktivität.
-* **Externe KI-Ereignisse:** beobachtete Leistungsänderungen im Zusammenhang mit externen Ereignissen, wie Änderungen an KI-Plattformen oder -Modellen.
+* **Neue Optimierungen:** Kürzlich bereitgestellte Optimierungen, für die die Wirkungsmessung aussteht.
+* **Leistungsänderungen im Zusammenhang mit der Optimierung:** Es wurden Leistungsänderungen nach Optimierungsbereitstellungen beobachtet, z. B. Änderungen bei der KI-Crawler-Aktivität.
+* **Externe KI-Ereignisse:** Es wurden Leistungsänderungen im Zusammenhang mit externen Ereignissen beobachtet, z. B. Änderungen an KI-Plattformen oder -Modellen.
 
 Jede Hervorhebung liefert Kontext zum Ereignis oder zur Optimierung, zum Datum und zu relevanten Leistungsänderungen, sofern verfügbar.
 
@@ -84,7 +84,7 @@ Bei kürzlich bereitgestellten Optimierungen kann die Hervorhebung anzeigen, das
 
 Bei externen KI-Ereignissen kann die Hervorhebung auch einen Kontext dazu bieten, ob genügend Daten verfügbar sind, um die potenziellen Auswirkungen des Ereignisses zu bewerten.
 
-Falls verfügbar, wählen Sie **ABV fragen**, um zu untersuchen, was möglicherweise zu den beobachteten Änderungen beigetragen hat.
+Sofern verfügbar, wählen Sie **ABV bitten**, zu untersuchen, was möglicherweise zu den beobachteten Änderungen beigetragen hat.
 
 ### Wie schneidet meine Marke bei der KI ab? {#brand-performance}
 
@@ -94,15 +94,15 @@ Jede Leistungskarte enthält eine Schlüsselmetrik, kontextuelle Informationen z
 
 Wenn Vergleichsdaten verfügbar sind, zeigen die Karten auch Änderungen gegenüber den letzten 30 Tagen an.
 
-![Wie schneidet meine Marke in der gesamten KI ab? Abschnitt mit Karten für Markenstandhaltung, schnelle Präsenz, Website-Zitate und KI-gesteuerte Besucher](/help/dashboards/assets/overview-enhanced-brand-performance.png)
+![Wie entwickelt sich meine Marke in der gesamten KI? Abschnitt mit Karten für Markenstatus, schnelle Präsenz, Website-Zitate und KI-gesteuerte Besucher](/help/dashboards/assets/overview-enhanced-brand-performance.png)
 
 ### Worauf sollte ich mich als Nächstes konzentrieren? {#focus-next}
 
-Die **Wo soll ich mich als Nächstes konzentrieren?** In diesem Abschnitt werden die Prioritäten aus Ihrer neuesten Prompt-Strategie, den Markenansprüchen und Optimierungsmöglichkeiten dargestellt.
+Die **Worauf soll ich mich als Nächstes konzentrieren?** In diesem Abschnitt werden die Prioritäten aus Ihrer neuesten Prompt-Strategie, den Markenansprüchen und Optimierungsmöglichkeiten dargestellt.
 
 Jede Empfehlung liefert den Kontext zur identifizierten Priorität, unterstützende Informationen und einen empfohlenen nächsten Schritt.
 
-![Wo sollte ich mich als Nächstes konzentrieren? Abschnitt mit Empfehlungskarten, empfohlenen Aktionen und Verwerfen-Steuerelementen](/help/dashboards/assets/overview-enhanced-focus-next.png)
+![Wo soll ich mich als Nächstes konzentrieren? Abschnitt mit Empfehlungskarten, empfohlenen Aktionen und Verwerfen-Steuerelementen](/help/dashboards/assets/overview-enhanced-focus-next.png)
 
 ## Übersicht (Testversion) {#trial}
 
@@ -125,9 +125,9 @@ Verwenden Sie das Übersichts-Dashboard für Folgendes:
 
 1. Melden Sie sich bei Adobe Brand Visibility an.
 1. Navigieren Sie zu **Übersicht**.
-1. Wählen Sie die Marke, die Sie mit dem Selektor **Marke** analysieren möchten.
+1. Select : Die Marke, die Sie mit dem **Marken**-Selektor analysieren möchten.
 
-![Dashboard „Übersicht (Testversion)“ mit Content-Sichtbarkeit, wichtigen Leistungsmetriken, Sentiment-Verteilung, Marktvergleich, Traffic-Trends und neuesten Opportunities](/help/dashboards/assets/overview-trial-dashboard.png)
+![Dashboard für die Übersicht (Testversion) mit Content-Sichtbarkeit, wichtigen Leistungsmetriken, Sentiment-Verteilung, Marktvergleich, Traffic-Trends und neuesten Chancen](/help/dashboards/assets/overview-trial-dashboard.png)
 
 ### Dashboard filtern {#trial-filters}
 
@@ -135,11 +135,11 @@ Verwenden Sie die verfügbaren Filter oben im Dashboard, um Ihre Analyse zu verf
 
 | Filter | Beschreibung |
 |---|---|
-| Datumsbereich | Auswählen des Berichtszeitraums. |
-| Site | Wählen Sie die Website aus, die Sie analysieren möchten. |
-| Plattform | Wählen Sie die KI-Plattform. |
-| Kategorie | Wählen Sie die Kategorie Eingabeaufforderung . |
-| Markt | Wählen Sie den Markt aus, den Sie analysieren möchten. |
+| Datumsbereich | Select - Der Berichtszeitraum. |
+| Site | Select : Die Website, die Sie analysieren möchten. |
+| Plattform | Select - die KI-Plattform. |
+| Kategorie | Select ist die Kategorie der Eingabeaufforderung. |
+| Markt | Select Der Markt, den Sie analysieren möchten. |
 
 ### Content-Sichtbarkeit {#content-visibility}
 
@@ -147,7 +147,7 @@ Der Abschnitt Content-Sichtbarkeit zeigt, wie viel Ihres Website-Inhalts für KI
 
 Die Bewertung der Content-Sichtbarkeit wird als Prozentsatz zusammen mit einer Bewertung der Content-Sichtbarkeit Ihrer Website angezeigt.
 
-Wählen Sie **Anzeigen, was KI nicht lesen kann** aus, um Probleme mit der Content-Sichtbarkeit zu untersuchen.
+Select **Erfahren Sie, was KI nicht lesen kann**, um Probleme mit der Content-Sichtbarkeit zu untersuchen.
 
 ### Ihre Prompt-Strategie verbessern {#prompting-strategy}
 
@@ -155,7 +155,7 @@ Dieser Abschnitt enthält Anleitungen zu empfohlenen nächsten Schritten und zei
 
 Abhängig vom empfohlenen Schritt können Sie auf relevante Aktionen zugreifen, z. B. Ihr CDN verbinden, um die Analyse von KI-Traffic zu aktivieren.
 
-Wählen Sie **Alle Quellen anzeigen** aus, um verfügbare Datenquellen zu erkunden.
+Select **Alle Quellen anzeigen**, um verfügbare Datenquellen zu untersuchen.
 
 ### Wichtige Leistungsmetriken {#key-metrics}
 
@@ -164,16 +164,16 @@ Wählen Sie **Alle Quellen anzeigen** aus, um verfügbare Datenquellen zu erkund
 | **Sichtbarkeitsbewertung** | Ein gewichtetes Maß für Markenpräsenz, das Erwähnungen, Zitate, Position und Sentiment kombiniert. Höhere Werte weisen auf eine bessere Sichtbarkeit und eine konsistentere Markenwirkung hin. |
 | **Markenerwähnungen** | Die Anzahl der eindeutigen Eingabeaufforderungen, in denen Ihre Marke über den gesamten ausgewählten Zeitraum erwähnt wird. Der Trend zeigt die Anzahl der eindeutigen Eingabeaufforderungen, die Ihre Marke in jeder Woche erwähnen. |
 | **Zitierungen** | Die Anzahl der eindeutigen Eingabeaufforderungen, die Ihre Marke über den gesamten ausgewählten Zeitraum hinweg zitieren. Der Trend zeigt die Anzahl der eindeutigen Eingabeaufforderungen an, die Ihre Marke in jeder Woche zitieren. |
-| **Agentische Interaktionen** | Die Gesamtzahl der Anfragen, die von KI-Agenten an Ihre Website gesendet wurden. Dazu gehört auch der Traffic von KI-Chatbots und anderen nicht-menschlichen Agenten. |
-| **Gesamt-Referral Traffic von LLMs** | Traffic von menschlichen Benutzenden, die auf Zitierungs-Links in KI-generierten Antworten geklickt haben. |
+| **Agenteninteraktionen** | Die Gesamtzahl der Anfragen, die von KI-Agenten an Ihre Website gesendet wurden. Dazu gehört auch der Traffic von KI-Chatbots und anderen nicht-menschlichen Agenten. |
+| **Referral Traffic von LLMs insgesamt** | Traffic von menschlichen Benutzenden, die auf Zitierungs-Links in KI-generierten Antworten geklickt haben. |
 
 ### Sentiment-Verteilung {#sentiment-distribution}
 
 Das Sentiment-Verteilungsdiagramm zeigt die prozentuale Aufschlüsselung der mit Ihrer Marke verknüpften positiven, neutralen und negativen Sentiment im Zeitverlauf an.
 
-Wählen Sie **Details** aus, um weitere Einblicke zu erhalten.
+Select **Details**, um weitere Einblicke zu erhalten.
 
-Wählen Sie **Exportieren**, um die Diagrammdaten zu exportieren.
+Select **Exportieren**, um die Diagrammdaten zu exportieren.
 
 ### Marktvergleich {#market-comparison}
 
@@ -181,9 +181,9 @@ Der Marktvergleich ermöglicht es Ihnen, die Erwähnungen und Zitate Ihrer Marke
 
 Das Diagramm zeigt aggregierte eindeutige wöchentliche Erwähnungen und Zitate für den Berichtszeitraum.
 
-Wählen Sie **Details** aus, um weitere Einblicke in Mitbewerber zu erhalten.
+Select **Details**, um zusätzliche Einblicke in Mitbewerber zu erhalten.
 
-Wählen Sie **Exportieren**, um die Diagrammdaten zu exportieren.
+Select **Exportieren**, um die Diagrammdaten zu exportieren.
 
 ### Traffic-Trends {#trial-traffic-trends}
 
@@ -191,12 +191,12 @@ Das Diagramm Traffic-Trends zeigt, wie sich die Agent- und Referral Traffic-Must
 
 Das Diagramm enthält:
 
-* **Agentenverkehr:** Traffic von KI-Agenten zu Ihrer Website.
+* **Agent-Traffic:** Traffic von KI-Agenten auf Ihre Website.
 * **Referral Traffic:** Traffic von KI-Plattformen auf Ihre Website.
 
-Wählen Sie **Details** aus, um weitere Traffic-Einblicke zu erhalten.
+Select **Details**, um zusätzliche Traffic-Erkenntnisse zu erkunden.
 
-Wählen Sie **Exportieren**, um die Diagrammdaten zu exportieren.
+Select **Exportieren**, um die Diagrammdaten zu exportieren.
 
 ### Neueste Möglichkeiten {#latest-opportunities}
 
@@ -204,6 +204,6 @@ Im Abschnitt Letzte Opportunitys werden die drei zuletzt hinzugefügten Optimier
 
 Jede Opportunity umfasst ihren Namen, ihre Kategorie und eine kurze Beschreibung.
 
-Wählen Sie eine individuelle Gelegenheit aus, um sie weiter zu erkunden.
+Select bietet eine individuelle Möglichkeit, sie weiter zu erforschen.
 
-Wählen Sie **Details** aus, um weitere Möglichkeiten zu erkunden.
+Select **Details**, um zusätzliche Opportunities zu erkunden.

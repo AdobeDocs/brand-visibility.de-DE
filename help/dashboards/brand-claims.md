@@ -13,7 +13,7 @@ Markenansprüche helfen Ihnen dabei zu verstehen, wie KI-Systeme Ihre Marke, Pro
 
 KI-generierte Antworten können Tatsachenaussagen, Vergleiche, Meinungen und andere Behauptungen über Ihre Marke enthalten. Markenansprüche kennzeichnen und organisieren diese Aussagen, damit Sie Markenwahrnehmungen verdeutlichen, Werbeaussagen identifizieren können, die Aufmerksamkeit erfordern, und geeignete Maßnahmen bestimmen können.
 
-Markenansprüche bewerten ausgewählte Ansprüche auch anhand von Beweisen aus eigenen Inhalten und externen Quellen durch **Faktenüberprüfung**. Auf diese Weise können Sie ermitteln, ob die abgerufenen Beweismittel die Behauptungen, die KI-Systeme über Ihre Marke stellen, unterstützen oder ihnen widersprechen.
+Markenansprüche werten außerdem ausgewählte Ansprüche anhand von Beweisen aus eigenen Inhalten und externen Quellen durch **Faktenüberprüfung** aus. Auf diese Weise können Sie ermitteln, ob die abgerufenen Beweismittel die Behauptungen, die KI-Systeme über Ihre Marke stellen, unterstützen oder ihnen widersprechen.
 
 Markenaussagen ergänzen die **Markenpräsenz**. Markenpräsenz konzentriert sich darauf, wie Ihre Marke in KI-generierten Antworten erscheint, während sich Brand Claims auf das konzentriert, was KI-Systeme über Ihre Marke sagen.
 
@@ -34,7 +34,7 @@ Verwenden Sie Markenaussagen für folgende Zwecke:
 
 ## Funktionsweise von Markenaussagen {#how-it-works}
 
-Markenansprüche analysieren KI-generierte Antworten, die über die von Ihnen in **Markenpräsenz** nachverfolgten Eingabeaufforderungen erfasst wurden, und identifizieren individuelle Behauptungen zu Ihrer Marke.
+Markenansprüche analysieren KI-generierte Antworten, die über die Eingabeaufforderungen in **Markenpräsenz** erfasst wurden, und identifizieren einzelne Behauptungen über Ihre Marke.
 
 KI-generierte Antworten können Informationen enthalten, die über den Betreff der ursprünglichen Eingabeaufforderung hinausgehen. Beispielsweise kann eine Antwort auf eine produktbezogene Eingabeaufforderung auch Preise, Nachhaltigkeit, Garantie oder andere Produktattribute ansprechen. Markenbehauptungen kennzeichnen diese Aussagen, wenn sie in den analysierten Antworten erscheinen.
 
@@ -78,9 +78,9 @@ Für jeden Anspruch, der zur Faktenüberprüfung ausgewählt wurde, gilt Folgend
 * Behält Beweise bei, die durch direkte Anführungszeichen von der Quellseite unterstützt werden können. Bei widersprüchlichen Behauptungen wird mit der Faktenüberprüfung auch versucht zu bestätigen, ob die Quellseite den Anspruch angibt.
 * Verbindet Beweise aus Unternehmen und externen Quellen, um ein Urteil zu fällen.
 
-Einige KI-Suchen werden als **-Datenzusammenfassung und** Direktangebot dargestellt. Diese Elemente sind mit **Quellenzusammenfassung beschriftet** identifizieren die genannte KI-Suche. Öffnen Sie die zitierte Quelle, um den ursprünglichen Inhalt zu überprüfen.
+Einige KI-Suchen werden als **Datenzusammenfassung** und nicht als Direktangebot dargestellt. Diese Elemente sind mit **Quellenzusammenfassung** beschriftet und identifizieren die zitierte KI-Suche. Öffnen Sie die zitierte Quelle, um den ursprünglichen Inhalt zu überprüfen.
 
-Wenn eine Faktenprüfung nicht abgeschlossen werden kann, wird der Anspruch **Nicht geprüft** angezeigt.
+Wenn eine Faktenprüfung nicht abgeschlossen werden kann, zeigt der Anspruch **Nicht geprüft** an.
 
 Die Faktenüberprüfung deckt Ansprüche ab, für die Markenansprüche ebenfalls Empfehlungen geben.
 
@@ -95,11 +95,11 @@ Die Faktenüberprüfung liefert die folgenden Ergebnisse:
 | Nicht verifiziert | Die abgerufenen Beweismittel bestätigen oder widerlegen die Behauptung nicht. Dies bedeutet nicht, dass die Behauptung falsch ist. | Wenn die Behauptung korrekt und für Ihre Marke wichtig ist, sollten Sie autorisierte Inhalte veröffentlichen, in denen dies klar angegeben ist. |
 | Nicht geprüft | Für den Antrag steht keine schlüssige Faktenprüfung zur Verfügung. | Überprüfen Sie die Behauptung manuell, wenn sie für Ihre Marke wichtig ist. |
 
-Das **Nicht verifiziert** Ergebnis wird beim Anzeigen **einzelnen Anspruchs als Keine Beweise gefunden** angezeigt. Beide Bezeichnungen stellen dasselbe Ergebnis dar.
+Das Ergebnis **Nicht verifiziert** wird als **Keine Beweise gefunden** angezeigt, wenn ein einzelner Anspruch angezeigt wird. Beide Bezeichnungen stellen dasselbe Ergebnis dar.
 
 ## Überblick über Markenaussagen {#overview}
 
-Die **Übersicht** bietet eine Zusammenfassung, wie KI-Systeme die ausgewählte Marke darstellen.
+Die Registerkarte **Übersicht** bietet eine Zusammenfassung, wie KI-Systeme die ausgewählte Marke darstellen.
 
 ![Registerkarte „Überblick über Markenaussagen“ mit allen ermittelten Aussagen, empfohlenen nächsten Schritten, Top-Aussagen, Sentiment-Verteilung und Primärquellen](/help/dashboards/assets/brand-claims-overview.png)
 
@@ -107,22 +107,22 @@ Oben auf der Seite können Sie die Anzahl der faktengeprüften Anträge überpr�
 
 ### Empfohlene nächste Schritte {#recommended-next-steps}
 
-**Empfohlene nächste Schritte** hebt Ansprüche und zugehörige Aktionen, die Aufmerksamkeit erfordern, hervor.
+**Empfohlene nächste Schritte** markieren Ansprüche und zugehörige Aktionen, die Aufmerksamkeit erfordern.
 
 Sie haben folgende Möglichkeiten:
 
-* **Lesen Sie** für priorisierte Ansprüche, um zu verstehen, warum sie wichtig sind und welche Maßnahmen Sie ergreifen können.
-* **Ansprüche anzeigen** in Verbindung mit Offsite-Möglichkeiten, um zu untersuchen, wie externe Quellen die Darstellung Ihrer Marke beeinflussen können.
+* **Prüfen Sie die Empfehlungen** auf priorisierte Ansprüche, um zu verstehen, warum sie wichtig sind und welche Maßnahmen Sie ergreifen können.
+* **Mit Offsite-Opportunities verknüpfte Ansprüche anzeigen**, um zu untersuchen, wie externe Quellen die Darstellung Ihrer Marke beeinflussen können.
 
 ### Wichtigste Aussagen {#top-claims}
 
-**Top-**: Zeigt vorrangige Werbeaussagen zu Ihrer Marke. Jede Forderung kann kontextuelle Informationen wie Kategorie, Sentiment und, sofern verfügbar, das Ergebnis eines Faktenchecks enthalten.
+**Die wichtigsten Werbeaussagen** zeigen die priorisierten Werbeaussagen zu Ihrer Marke. Jede Forderung kann kontextuelle Informationen wie Kategorie, Sentiment und, sofern verfügbar, das Ergebnis eines Faktenchecks enthalten.
 
 Wählen Sie **Details** aus, um eine einzelne Aussage zu untersuchen.
 
 ### Sentiment-Verteilung {#sentiment-distribution}
 
-**Sentiment-Verteilung** Zeigt die Aufschlüsselung der positiven, neutralen und ungünstigen Behauptungen, die aus KI-generierten Antworten erkannt wurden.
+Die **Sentiment-Verteilung** zeigt die Aufschlüsselung der positiven, neutralen und ungünstigen Behauptungen, die aus KI-generierten Antworten erkannt wurden.
 
 Verwenden Sie diese Informationen, um die allgemeine Markenwahrnehmung zu verstehen, die in den analysierten Antworten zum Ausdruck kommt.
 
@@ -130,19 +130,19 @@ Verwenden Sie diese Informationen, um die allgemeine Markenwahrnehmung zu verste
 
 Die Karte **Zusammenfassung des Faktencheck** bietet eine konsolidierte Ansicht der Ergebnisse des Faktenchecks für bewertete Ansprüche.
 
-![Zusammenfassungskarte zum Faktencheck, auf der die Anzahl und der Prozentsatz der unterstützten, widersprüchlichen und nicht verifizierten Ansprüche, die insgesamt bewertete und die Schaltfläche „Widersprüchliche Ansprüche anzeigen“ angezeigt werden](/help/dashboards/assets/brand-claims-fact-check-summary.png)
+![Zusammenfassungskarte mit Faktencheck, auf der die Anzahl und der Prozentsatz der unterstützten, widersprüchlichen und nicht verifizierten Ansprüche, die insgesamt bewertete und die Schaltfläche „Widersprüchliche Ansprüche anzeigen“ angezeigt werden](/help/dashboards/assets/brand-claims-fact-check-summary.png)
 
 Die Karte zeigt:
 
-* **Unterstützt**: Die Anzahl und der Prozentsatz der bewerteten Ansprüche, die durch abgerufene Nachweise unterstützt werden.
+* **Unterstützt**: Die Anzahl und der Prozentsatz der ausgewerteten Ansprüche, die von abgerufenen Beweisen unterstützt werden.
 * **Widersprüchlich**: Die Anzahl und der Prozentsatz der bewerteten Ansprüche, die durch abgerufene Beweise widerlegt wurden.
-* **Nicht verifiziert**: Anzahl und Prozentsatz der evaluierten Anträge, die nicht verifiziert werden konnten.
+* **Nicht verifiziert**: Die Anzahl und der Prozentsatz der ausgewerteten Ansprüche, die nicht verifiziert werden konnten.
 * **Insgesamt ausgewertet**: Die Gesamtzahl der ausgewerteten Ansprüche.
-* **Nicht geprüft**: Die Anzahl der identifizierten Anträge, für die keine schlüssige Faktenprüfung verfügbar ist.
+* **Nicht geprüft**: Die Anzahl der identifizierten Ansprüche, für die keine schlüssige Faktenprüfung verfügbar ist.
 
 Die Prozentsätze basieren auf bewerteten Ansprüchen und nicht auf allen für Ihre Marke identifizierten Ansprüchen.
 
-Wählen Sie **Widersprüchliche Ansprüche anzeigen** aus, um die Registerkarte **Markenansprüche** mit dem entsprechenden angewendeten Filter zu öffnen. Diese Option wird angezeigt, wenn mindestens ein Anspruch ein **Widersprüchliches** Urteil aufweist.
+Select **Widersprüchliche Ansprüche anzeigen**, um die Registerkarte **Markenansprüche** mit angewendetem Filter zu öffnen. Diese Option wird angezeigt, wenn mindestens ein Anspruch ein **widersprüchliches**-Urteil aufweist.
 
 Elemente der Faktenüberprüfung werden angezeigt, wenn mindestens ein Anspruch für die ausgewählte Marke ein Ergebnis der Faktenüberprüfung aufweist.
 
@@ -158,9 +158,9 @@ Verwenden Sie diese Informationen, um zu verstehen, ob KI-Systeme bei der Behaup
 
 ## Erkunden von Markenaussagen {#explore}
 
-Wählen Sie die Registerkarte **Markenansprüche**, um die für Ihre Marke identifizierten Werbeaussagen zu prüfen.
+Select die Registerkarte **Markenansprüche**, um die für Ihre Marke identifizierten Werbeaussagen zu überprüfen.
 
-Die Tabelle **Alle Ansprüche** gruppiert ähnliche Assertionen in Anspruchs-Clustern, die den ausgewählten Filtern entsprechen. Auf diese Weise können Sie wiederkehrende Markenwahrnehmungen untersuchen, ohne jede einzelne Behauptung zu überprüfen.
+In der Tabelle **Alle Ansprüche** werden ähnliche Assertionen in Anspruchshaufen gruppiert, die mit den ausgewählten Filtern übereinstimmen. Auf diese Weise können Sie wiederkehrende Markenwahrnehmungen untersuchen, ohne jede einzelne Behauptung zu überprüfen.
 
 ![Registerkarte „Markenaussagen“ mit der Tabelle „Alle Aussagen“, in der ähnliche Aussagen in Clustern mit Spalten für Aussage, Nachweise, Top-Quellen und Aktionen gruppiert sind](/help/dashboards/assets/brand-claims-all-claims.png)
 
@@ -177,7 +177,7 @@ Verwenden Sie die Filter oben auf der Seite, um Ansprüche zu untersuchen, die b
 
 ### Filtern von Ansprüchen nach dem Ergebnis der Faktenüberprüfung {#filter-fact-check}
 
-Verwenden Sie den Filter **Faktenprüfung: Alle**, um Ansprüche anhand ihres Ergebnisses der Faktenprüfung zu identifizieren.
+Verwenden Sie den Filter **Faktenprüfung: Alle**, um Ansprüche basierend auf ihrem Ergebnis der Faktenprüfung zu identifizieren.
 
 ![Filter für die Faktenprüfung auf der Registerkarte „Markenansprüche“ mit den Optionen „Alle“, „Unterstützt“, „Widersprüchlich“, „Nicht verifiziert“ und „Nicht aktiviert“](/help/dashboards/assets/brand-claims-fact-check-filter.png)
 
@@ -185,21 +185,21 @@ Zu den verfügbaren Filteroptionen gehören:
 
 * **Alle**
 * **Unterstützt**
-* **widersprochen**
+* **Widerspruch**
 * **Nicht verifiziert**
 * **Nicht aktiviert**
 
 Nur Ergebnisse, die mindestens einem Anspruch entsprechen, werden im Filter angezeigt.
 
-Sie können auch den voreingestellten Filter **Widersprüchliche Ansprüche“**, um schnell Ansprüche zu identifizieren, die durch abgerufene Beweise widerlegt werden.
+Sie können auch den Vorgabenfilter **Widersprüchliche Ansprüche** auswählen, um schnell Ansprüche zu identifizieren, die durch abgerufene Beweise widerlegt werden.
 
 Der Filter **Faktenprüfung** kann mit anderen Filtern kombiniert werden, die auf der Registerkarte **Markenansprüche** verfügbar sind.
 
-Wählen Sie **Details** aus, um einen individuellen Anspruch zu untersuchen und dessen Faktencheck-Beweise zu überprüfen.
+Select **Details**, um eine einzelne Behauptung zu untersuchen und ihre Faktencheck-Beweise zu überprüfen.
 
 ## Anzeigen einer Aussage {#view-a-claim}
 
-Wählen Sie **Details** für einen Anspruch aus, um ihn weiter zu untersuchen.
+Select **Details** für einen Anspruch, um ihn weiter zu untersuchen.
 
 ![Detailansicht für einzelne Aussagen mit den Registerkarten „Überblick“, „Empfehlungen“ und „Antworten“](/help/dashboards/assets/brand-claims-claim-detail.png)
 
@@ -211,15 +211,15 @@ Die Ansicht „Schadendetails“ enthält die folgenden Registerkarten:
 
 ### Übersicht {#claim-overview}
 
-Die Registerkarte **Übersicht** fasst die mit dem Anspruch verknüpfte Situation zusammen und enthält eine Positionierungsanweisung, die die Richtung für die Adressierung beschreibt.
+Die Registerkarte **Übersicht** fasst die mit dem Anspruch verknüpfte Situation zusammen und enthält eine Positionierungsanweisung, die die Richtung beschreibt, in der er behandelt werden soll.
 
-Sie können auch **Quellen, die diese Antwort gestalten** überprüfen, um zu verstehen, welche eigenen oder externen Quellen zur KI-generierten Wahrnehmung beitragen.
+Sie können auch **Quellen, die diese Antwort formen**, überprüfen, um zu verstehen, welche eigenen oder externen Quellen zur KI-generierten Wahrnehmung beitragen.
 
 #### Faktenprüfung {#claim-fact-check}
 
-Im **Faktencheck** werden das Faktencheck-Urteil und die mit dem Ergebnis verbundenen Beweise angezeigt.
+Im Abschnitt **Faktenprüfung** werden das Faktencheck-Urteil und die mit dem Ergebnis verbundenen Beweise angezeigt.
 
-![Registerkarte „Schadendetails - Übersicht“ mit dem Abschnitt „Faktenprüfung“ mit einem unterstützten Urteil und den zugehörigen Belegen](/help/dashboards/assets/brand-claims-fact-check-claim-detail.png)
+![Registerkarte „Schadendetails - Übersicht“, auf der der Abschnitt „Faktenprüfung“ mit einem unterstützten Urteil und den zugehörigen Beweismitteln angezeigt wird](/help/dashboards/assets/brand-claims-fact-check-claim-detail.png)
 
 Der Abschnitt enthält:
 
@@ -229,7 +229,7 @@ Der Abschnitt enthält:
 | Basierend auf | Gibt an, ob das Ergebnis auf Ihrer Website und externen Quellen basiert, nur auf Ihrer Website oder nur auf externen Quellen. |
 | Nachweis | Beweismittel in Verbindung mit dem Ergebnis der Faktenprüfung, einschließlich der Beziehung zur Forderung, Quellentyp, Quell-Link und zitierter Inhalte oder KI-Suchen-Zusammenfassung. |
 
-Wenn für einen Anspruch keine Faktenprüfung verfügbar ist, wird im Abschnitt **Nicht Faktengeprüft** angezeigt.
+Wenn für einen Anspruch keine Faktenprüfung verfügbar ist, wird im Abschnitt **Nicht faktengeprüft** angezeigt.
 
 #### Verstehen von Faktencheck-Beweisen {#understand-evidence}
 
@@ -243,9 +243,9 @@ Jedes Beweiselement identifiziert seine Beziehung zur Forderung.
 
 Beweismittel identifizieren auch, ob die Informationen von Ihrer Website oder einer externen Quelle stammen, und stellen einen Link zur Quellseite bereit.
 
-Es werden zunächst Beweise angezeigt, die der Behauptung widersprechen. Die ersten beiden Beweiselemente werden standardmäßig angezeigt. Wählen Sie **Weitere anzeigen** aus, um weitere Beweise zu überprüfen, sofern verfügbar.
+Es werden zunächst Beweise angezeigt, die der Behauptung widersprechen. Die ersten beiden Beweiselemente werden standardmäßig angezeigt. Select **Mehr anzeigen**, um weitere Nachweise zu überprüfen, falls verfügbar.
 
-Wenn ein Beweiselement mit der Beschriftung **Zusammenfassung der KI-Suchen** versehen ist, öffnen Sie die angegebene Quelle, um den Originalinhalt zu überprüfen.
+Wenn ein Beweiselement mit **Zusammenfassung der KI-Suchen** beschriftet ist, öffnen Sie die angegebene Quelle, um den Originalinhalt zu überprüfen.
 
 #### Zusätzliche Informationen zum Faktencheck {#additional-fact-check-info}
 
@@ -273,8 +273,8 @@ Die Registerkarte **Empfehlungen** enthält empfohlene Aktionen für die Aussage
 
 Empfehlungen können Folgendes umfassen:
 
-* **Eigene Aktionen**: Aktionen mit Inhalten oder Erlebnissen, die Ihre Organisation kontrolliert, z. B. das Aktualisieren von Nachrichten oder das Verbessern von Website-Inhalten.
-* **Verdiente Aktionen**: Aktionen mit externen Quellen, die die Darstellung Ihrer Marke in KI-generierten Antworten beeinflussen.
+* **Eigene Aktionen**: Aktionen, die Inhalte oder Erlebnisse betreffen, die Ihr Unternehmen kontrolliert, z. B. das Aktualisieren von Nachrichten oder das Verbessern von Website-Inhalten.
+* **Earned Actions**: Aktionen mit externen Quellen, die die Darstellung Ihrer Marke in KI-generierten Antworten beeinflussen.
 
 Empfehlungen werden auf der Grundlage identifizierter Markenwahrnehmungen generiert und können die Umgestaltung eigener Inhalte, die Adressierung einer vorhandenen Erzählung, die Korrektur von Quellen, die Verstärkung positiver Wahrnehmungen oder die Überwachung von Behauptungen umfassen.
 
@@ -292,7 +292,7 @@ Bei Behauptungen, die auf Fakten geprüft wurden, sind die Empfehlungen auf das 
 
 ### Antworten {#claim-responses}
 
-Auf **Registerkarte** Antworten“ werden die mit dem Anspruch verknüpften KI-generierten Antworten angezeigt.
+Auf der Registerkarte **Antworten** werden die mit dem Anspruch verknüpften KI-generierten Antworten angezeigt.
 
 Überprüfen Sie diese Antworten, um zu verstehen, wo die Behauptung auftauchte und in welchem Kontext sie vorgebracht wurde.
 
@@ -302,7 +302,7 @@ Wenn für eine Aussage eine Aktion erforderlich ist, wählen Sie **Diese Strateg
 
 ![Registerkarte „Empfehlungen“ für eine Aussage, auf der eigene und verdiente Aktionen angezeigt werden, und die Schaltfläche „Diese Strategie erstellen“](/help/dashboards/assets/brand-claims-create-strategy.png)
 
-Die Strategie wird zum **Opportunity-Workspace** hinzugefügt, in dem Sie empfohlene Aktionen in Opportunitys organisieren und deren Fortschritt verwalten können.
+Die Strategie wird zur Workspace **Opportunity** hinzugefügt, in der Sie empfohlene Aktionen in Opportunitys organisieren und deren Fortschritt verwalten können.
 
 ![Arbeitsbereich „Möglichkeiten“ mit einer in Möglichkeiten organisierten Strategie](/help/dashboards/assets/brand-claims-opportunity-workspace.png)
 
@@ -312,12 +312,12 @@ Beispielsweise kann eine ungünstige Wahrnehmung von Preisen zu Empfehlungen fü
 
 Verwenden Sie die Zusammenfassung des Faktenchecks, die zugehörigen Belege und Empfehlungen, um zu bestimmen, welche Behauptungen Aufmerksamkeit erfordern.
 
-1. Überprüfen Sie auf **Registerkarte** die Karte **Zusammenfassung des Faktenchecks**.
+1. Überprüfen Sie auf der Registerkarte **Übersicht** die Karte **Zusammenfassung des Faktenchecks**.
 1. Identifizieren Sie widersprüchliche Behauptungen anhand einer der folgenden Möglichkeiten:
-   * **Widersprüchliche Angaben anzeigen**.
-   * Der **Widersprüchliche Ansprüche** voreingestellte Filter.
-   * Der Filter **Faktenprüfung** ist auf &quot;**&quot;**.
-1. Wählen Sie **Details** für einen Anspruch aus und überprüfen Sie die Beweise und die zugehörigen Quellseiten.
+   * **Widersprüchliche Ansprüche anzeigen**.
+   * Der **widersprüchliche Ansprüche**-Vorgabenfilter.
+   * Der auf **gesetzte Filter** Faktenprüfung **widersprach**.
+1. Select **Details** für einen Anspruch und Überprüfung der Beweise und der zugehörigen Quellseiten.
 1. Bestätigen Sie, ob die Beweise der Behauptung widersprechen. Wenn eine Quelle ungenaue oder veraltete Informationen enthält, stellen Sie fest, ob sie korrigiert werden muss.
 1. Öffnen Sie die Registerkarte **Recommendations**, um empfohlene Aktionen anzuzeigen.
 1. Erstellen Sie gegebenenfalls eine Strategie.
@@ -334,20 +334,20 @@ Nutzen Sie diese Möglichkeiten, um zu untersuchen, wie sich externe Inhalte auf
 
 ![Liste der Markenaussagen, gefiltert nach der Vorgabe „Mit Möglichkeiten“, die eine durch zitierte YouTube-Videos beeinflusste Aussage anzeigt](/help/dashboards/assets/brand-claims-offsite-opportunities.png)
 
-Beispielsweise kann eine durch YouTube-Inhalte beeinflusste Angabe mit einer **zitierten YouTube-Sichtbarkeits- und Reputationsanalyse“ verknüpft**. Sie können die priorisierten Vorschläge, unterstützenden Nachweise und empfohlenen Aktionen im Zusammenhang mit der Opportunity überprüfen.
+Beispielsweise kann eine durch YouTube-Inhalte beeinflusste Angabe einer **zitierten YouTube-Sichtbarkeits- und Reputationsanalyse** zugeordnet werden. Sie können die priorisierten Vorschläge, unterstützenden Nachweise und empfohlenen Aktionen im Zusammenhang mit der Opportunity überprüfen.
 
 ## Faktenprüfung — Grenzwerte und bewährte Verfahren {#fact-checking-limits}
 
 Beachten Sie beim Überprüfen und Bearbeiten von Ergebnissen der Faktenüberprüfung die folgenden Überlegungen.
 
-* **Urteile spiegeln abgerufene Beweise wider.** Ein **Unterstützt**-Urteil beweist nicht, dass eine Behauptung wahr ist, und ein **Widersprüchlich**-Urteil beweist nicht, dass eine Behauptung falsch ist.
-* **Nicht verifiziert bedeutet nicht falsch.** Eine Behauptung kann auch dann richtig sein, wenn keine Belege eingeholt werden können.
-* **Die Ergebnisse erheben keinen Anspruch auf Vollständigkeit.** Unrichtige Behauptungen, für die keine Beweise abgerufen werden können, dürfen nicht gekennzeichnet werden.
-* **Die Abdeckung ist begrenzt.** Die Faktenüberprüfung bewertet Ansprüche, für die Markenansprüche ebenfalls Empfehlungen liefern. Andere Ansprüche können angezeigt werden **Nicht aktiviert**.
-* **Externe Quellen müssen zugänglich sein.** Seiten, die Authentifizierung erfordern, den Zugriff blockieren oder nicht abgerufen werden können, werden möglicherweise nicht ausgewertet. Dies kann zu einem Ergebnis **Nicht aktiviert** oder einer **Web-Suche unvollständig** führen.
-* **Unternehmensinhalte müssen verfügbar sein.** Wenn Ihre Website-Inhalte für Adobe Brand Visibility nicht verfügbar sind, kann die Faktenüberprüfung nur externe Quellen verwenden. Einige Ansprüche werden möglicherweise angezeigt **Nicht aktiviert**.
+* **Urteile spiegeln abgerufene Beweise wider.** Ein **unterstütztes**-Urteil beweist nicht, dass ein Anspruch wahr ist, und ein **widersprüchliches**-Urteil beweist nicht, dass ein Anspruch falsch ist.
+* **Nicht verifiziert bedeutet nicht „falsch“.** Eine Behauptung kann auch dann richtig sein, wenn keine Belege eingeholt werden können.
+* **Die Ergebnisse sind nicht vollständig.** Unrichtige Behauptungen, für die keine Beweise abgerufen werden können, dürfen nicht gekennzeichnet werden.
+* **Die Abdeckung ist begrenzt.** Die Faktenüberprüfung bewertet Ansprüche, für die Markenansprüche ebenfalls Empfehlungen liefern. Andere Ansprüche zeigen möglicherweise **Nicht aktiviert**.
+* Auf **externe Quellen muss zugegriffen werden können.** Seiten, die Authentifizierung erfordern, den Zugriff blockieren oder nicht abgerufen werden können, werden möglicherweise nicht ausgewertet. Dies kann zu einem **Nicht geprüften** Ergebnis oder einer **Meldung über unvollständige Websuche** führen.
+* **Unternehmensinhalte müssen verfügbar sein.** Wenn Ihre Website-Inhalte für Adobe Brand Visibility nicht verfügbar sind, kann die Faktenüberprüfung nur externe Quellen verwenden. Einige Ansprüche zeigen möglicherweise **Nicht aktiviert** an.
 * **Ergebnisse können sich ändern.** Die Beweissuche wird wiederholt, wenn die Ansprüche aktualisiert werden. Änderungen an verfügbaren Web-Inhalten können zu unterschiedlichen Faktencheck-Urteilen führen.
-* **Beweise überprüfen, bevor sie handeln.** Überprüfen Sie immer die Beweismittel und die zugehörigen Quellseiten, bevor Sie Inhalte ändern oder externe Quellen kontaktieren.
+* **Beweise vor der Aktion überprüfen.** Überprüfen Sie immer die Beweismittel und die zugehörigen Quellseiten, bevor Sie Inhalte ändern oder externe Quellen kontaktieren.
 
 >[!NOTE]
 >
@@ -371,15 +371,15 @@ Nein. **Nicht verifiziert** bedeutet, dass die abgerufenen Beweise die Behauptun
 
 Diese Beschriftungen stellen dasselbe Ergebnis dar.
 
-**Nicht verifiziert** wird im Filter **Zusammenfassung des Faktenchecks** und **&#x200B;**&#x200B;angezeigt. **Es wurden keine Beweise gefunden** wird für einzelne Behauptungen angezeigt.
+**Nicht verifiziert** wird in der **Zusammenfassung der Faktenprüfung** und dem **Filter der Faktenprüfung** angezeigt. **Für einzelne Ansprüche wurden keine Beweise gefunden**.
 
 ### Warum wird ein Antrag nicht geprüft? {#faq-not-checked}
 
-**Nicht aktiviert** gibt an, dass für den Antrag keine schlüssige Faktenprüfung verfügbar ist. Der Anspruch kann außerhalb des Satzes von Ansprüchen liegen, die für die Faktenprüfung ausgewählt wurden, oder die Prüfung wurde möglicherweise nicht abgeschlossen. Der spezifische Grund wird nicht angezeigt.
+**Nicht aktiviert** zeigt an, dass für den Anspruch keine schlüssige Faktenprüfung verfügbar ist. Der Anspruch kann außerhalb des Satzes von Ansprüchen liegen, die für die Faktenprüfung ausgewählt wurden, oder die Prüfung wurde möglicherweise nicht abgeschlossen. Der spezifische Grund wird nicht angezeigt.
 
 ### Was bedeutet Widersprüchlich und was soll ich tun? {#faq-contradicted}
 
-**Widersprüchlich** bedeutet, dass die abgerufenen Beweise die Behauptung widerlegen. Wählen Sie **Details** aus, um die Nachweise und die zugehörigen Quellseiten zu überprüfen. Auf der Registerkarte **Recommendations** können Sie die empfohlenen Aktionen zur Bearbeitung des Anspruchs überprüfen.
+**Widersprüchlich** bedeutet, dass die abgerufenen Beweise den Anspruch widerlegen. Select **Details**, um die Nachweise und die zugehörigen Quellseiten zu überprüfen. Verwenden Sie die Registerkarte **Recommendations**, um die empfohlenen Aktionen zur Bearbeitung des Anspruchs zu überprüfen.
 
 ### Welche Quellen werden für die Faktenüberprüfung verwendet? {#faq-sources}
 
@@ -387,7 +387,7 @@ Die Faktenüberprüfung nutzt Inhalte von Ihrer eigenen Website, die für Adobe 
 
 ### Gewährleistet ein unterstütztes Urteil, dass eine Behauptung korrekt ist? {#faq-supported}
 
-Nein. Ein **Unterstützt**-Urteil spiegelt nur die für den Anspruch abgerufenen Beweise wider. Überprüfen Sie die zugehörigen Beweise und ursprünglichen Quellen, wenn Sie den Anspruch bewerten.
+Nein. Ein **unterstütztes**-Urteil spiegelt nur die für den Anspruch abgerufenen Beweise wider. Überprüfen Sie die zugehörigen Beweise und ursprünglichen Quellen, wenn Sie den Anspruch bewerten.
 
 ### Warum können sich die Ergebnisse des Faktenchecks ändern? {#faq-results-change}
 

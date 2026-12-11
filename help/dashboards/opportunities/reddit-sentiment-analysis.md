@@ -31,7 +31,7 @@ Reddit kann eine Informationsquelle für KI-Systeme sein. Wenn Benutzer KI-Assis
 
 Die zitierte Möglichkeit „Analyse der Sichtbarkeit und Reputation zitierter Reddit-Inhalte“ ist verfügbar, wenn Reddit-Threads als Zitierquelle für die Prompts in Ihrem Prompt-Set im Dashboard „Markenpräsenz“ ermittelt wurden. Diese zitierten Threads und ihre Kommentare werden hinsichtlich Sentiment, Share of Voice und wiederkehrenden Themen analysiert. Die Gelegenheit zeigt dann priorisierte Empfehlungen, die dazu beitragen, die Sichtbarkeit, Reputation und Autorität Ihrer Marke in diesen Diskussionen zu verbessern.
 
-Die **Analytics** analysiert Ihre Marke in vier Dimensionen:
+Die Registerkarte **Analysen** analysiert Ihre Marke in vier Dimensionen:
 
 - **Analysierte Beiträge**: Anzahl der Reddit-Beiträge, die auf Markenerwähnungen und Sentiment untersucht wurden.
 - **Analysierte Kommentare**: Anzahl der untersuchten Kommentare der analysierten Beiträge.
@@ -48,40 +48,40 @@ Adobe Brand Visibility überwacht Reddit-Threads, die von KI-Systemen für Promp
 
 Wenn für die Prompts in Ihrem Prompt-Set keine Reddit-Threads zitiert werden, wird diese Möglichkeit nicht auf Ihrem Dashboard angezeigt.
 
-Die Ergebnisse werden auf zwei Registerkarten angezeigt: &quot;**&quot;** &quot;**&quot;**.
+Die Ergebnisse werden auf zwei Registerkarten angezeigt: **Recommendations** und **Analytics**.
 
 >[!NOTE]
 >
->Wenn Sie die früheren Vorschläge sehen, heißt die Registerkarte Analyse **Leistung**.
+>Wenn Sie frühere Vorschläge sehen, erhält die Registerkarte Analyse die Bezeichnung **Leistung**.
 
 ## Empfehlungen
 
 Auf dieser Registerkarte finden Sie Empfehlungen, wie Sie die Sichtbarkeit, Reputation und Autorität Ihrer Marke auf Reddit verbessern können. Sie greifen auf die Signale der zitierten Threads und ihre Kommentare wie Markenerwähnung, Sentiment, Share of Voice, wiederkehrende Themen und Zitate zurück. Jede Empfehlung enthält eine Zusammenfassung, eine Priorität und die Anzahl der damit verbundenen Briefs.
 
-Recommendations-Intent-Familien gruppieren Recommendations nach **:**, **Reputation** oder **Authority**. Eine Karte kann bestimmte Absichten anzeigen, z **B. „Sichtbarkeit**&quot; oder **Reputation**&quot;, und kann zu mehr als einer Familie gehören. Eine nicht verfügbare Klassifizierung kann als „Nicht **&quot; angezeigt**.
+Recommendations-Intent-Familien gruppieren Recommendations nach Ziel: **Sichtbarkeit**, **Reputation** oder **Autorität**. Eine Karte kann bestimmte Absichten anzeigen, z. B. **Sichtbarkeit herstellen** oder **Reputation verteidigen**, und kann zu mehr als einer Familie gehören. Eine nicht verfügbare Klassifizierung kann als **Nicht klassifiziert** angezeigt werden.
 
 ![Registerkarte „Recommendations“](/help/dashboards/opportunities/assets/reddit-sentiment-recommendations.png)
 
-Verwenden Sie **Absichtsfamilie** zum Filtern von Empfehlungen und **Kurztyp**, um sich auf übereinstimmende Slips zu konzentrieren. Wählen Sie **Kurzberichte anzeigen** auf einer Empfehlung aus, um die Kurzberichte zu überprüfen. Verwenden Sie die Empfehlung für rationale Kontrolle, falls verfügbar, um zu sehen, warum sie wichtig ist.
+Verwenden Sie die **Absichtsfamilie**, um Empfehlungen zu filtern, und den **Kurztyp**, um sich auf übereinstimmende Slips zu konzentrieren. Select **Kurzberichte anzeigen** bezüglich einer Empfehlung zur Überprüfung seiner Kurzberichte. Verwenden Sie die Empfehlung für rationale Kontrolle, falls verfügbar, um zu sehen, warum sie wichtig ist.
 
 ### Überprüfungsberichte
 
 Eine Kurzfassung wandelt eine Empfehlung in eine vorgeschlagene Leistung um, z. B. in eine vorgeschlagene Antwort der Community. Die Briefs jeder Empfehlung sind nach Status gruppiert. Die Kurztabelle enthält:
 
-- **Brief** - Die vorgeschlagene Leistung.
-- **Rationale** - Wie der Brief die Empfehlung unterstützt.
+- **Kurz** - Die vorgeschlagene Leistung.
+- **Begründung** - Wie die Zusammenfassung die Empfehlung unterstützt.
 - **Typ** - Die Art der Leistung oder Aktivität, z. B. Inhalt oder Reichweite.
-- **Inhaber** - Der vorgeschlagene Besitzer für die Zusammenfassung.
+- **Verantwortlicher** - Der vorgeschlagene Verantwortliche für die Zusammenfassung.
 - **Priorität** - Die vorgeschlagene Dringlichkeit: Hoch, Medium oder Niedrig.
-- **Quellen** - Öffnet den mit der Zusammenfassung verknüpften Beweis, sofern verfügbar.
+- **Quellen** - Öffnet den mit der Zusammenfassung verknüpften Beweis, falls verfügbar.
 
-![Briefs-Tabelle](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
+![Tabelle mit Kurzinformation](/help/dashboards/opportunities/assets/reddit-sentiment-briefs.png)
 
-Wählen Sie das **Quellen**-Symbol (**Quellen für diesen Brief anzeigen**) aus, um die Reddit-Threads hinter dem Brief anzuzeigen. Die Tabelle enthält:
+Select das Symbol **Quellen** (**Quellen für diese Zusammenfassung anzeigen**), um die Reddit-Threads hinter der Zusammenfassung anzuzeigen. Die Tabelle enthält:
 
 - **Thread**: Titel des Reddit-Threads und Link dorthin.
 - **Subreddit**: Der Subreddit, in dem der Thread veröffentlicht wurde.
-- **Share of Voice** - Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle genannten Marken, angezeigt mit der Anzahl der Markenerwähnung und der Gesamtzahl der Erwähnungen.
+- **Share of Voice** - Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken, angezeigt mit der Anzahl der Markenerwähnung und der Gesamtzahl der Erwähnungen.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Thread.
 - **Sentiment**: Gesamt-Sentiment zu Ihrer Marke im Thread.
 - **KI-Zitierungen**: Anzahl der KI-Antworten, die diesen Thread zitierten.
@@ -90,10 +90,10 @@ Wählen Sie das **Quellen**-Symbol (**Quellen für diesen Brief anzeigen**) aus,
 
 ### Arbeiten mit Briefs
 
-- Wählen Sie **Kurzbeschreibung öffnen**, um den Eigentümer, die zu erbringenden Leistungen, die Begründung und die detaillierten Spezifikationen zu überprüfen.
+- Select **Kurzbeschreibung öffnen**, um den Eigentümer, die Ergebnisse, die Begründung und die detaillierten Spezifikationen zu überprüfen.
 - Scrollen Sie in der Zusammenfassung nach unten zu **Brief kopieren** oder **Brief herunterladen**. Diese Aktionen sind auch in der Kurztabelle verfügbar.
-- Wenn Statussteuerelemente verfügbar sind, wählen Sie einen oder mehrere Briefs aus und verwenden Sie **Status ändern**, um sie zwischen **Ausstehend**, **In Bearbeitung**, **Fertig** und **Verworfen** zu verschieben.
-- Geben Sie bei Aufforderung Feedback für eine Abweisung. Um einen verworfenen Brief an &quot;**&quot;**, wählen Sie ihn in **Verworfen** aus und verwenden Sie **Wiederherstellen**.
+- Wenn Statussteuerelemente verfügbar sind, wählen Sie einen oder mehrere Briefs aus und verwenden Sie **Status ändern**, um sie zwischen **Ausstehend**, **In Bearbeitung**, **Fertig** und **Abgelehnt** zu verschieben.
+- Geben Sie bei Aufforderung Feedback für eine Abweisung. Um einen verworfenen Brief an **Ausstehend** zurückzugeben, wählen Sie ihn in **Verworfen** aus und verwenden Sie **Wiederherstellen**.
 
 ![Kurze Details](/help/dashboards/opportunities/assets/reddit-sentiment-brief-detail.png)
 
@@ -101,7 +101,7 @@ Statusänderungen verfolgen die Zusammenfassung im Markensichtbarkeit nach; sie 
 
 ## Analytics
 
-Die **Analytics**-Registerkarte bietet eine detaillierte Aufschlüsselung der Leistung Ihrer Marke in allen Reddit-Inhalten. Sie enthält die folgenden Abschnitte.
+Die Registerkarte **Analytics** bietet eine detaillierte Aufschlüsselung der Leistung Ihrer Marke in allen Reddit-Inhalten. Sie enthält die folgenden Abschnitte.
 
 ### Marktsituation
 
@@ -124,10 +124,10 @@ Verfolgt die Markenwahrnehmung in allen analysierten Threads mit einem Diagramm 
 
 Eine detaillierte Tabelle der analysierten Reddit-Threads mit den folgenden Spalten:
 
-- **Vorschläge** - Die Anzahl der verknüpften Vorschläge. Wählen Sie zum Öffnen eine Anzahl ungleich null aus **Recommendations**.
+- **Vorschläge** - Die Anzahl der verknüpften Vorschläge. Anzahl ungleich null in Select, um **Recommendations** zu öffnen.
 - **Thread**: Titel des Reddit-Threads und Link dorthin.
 - **Subreddit**: Der Subreddit, in dem der Thread veröffentlicht wurde.
-- **Share of Voice** - Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle genannten Marken, angezeigt mit der Anzahl der Markenerwähnung und der Gesamtzahl der Erwähnungen.
+- **Share of Voice** - Der Anteil der Erwähnungen Ihrer Marke in Bezug auf alle erwähnten Marken, angezeigt mit der Anzahl der Markenerwähnung und der Gesamtzahl der Erwähnungen.
 - **Die fünf besten Marken**: Die am häufigsten erwähnten Marken im Thread.
 - **Sentiment**: Gesamt-Sentiment zu Ihrer Marke im Thread.
 - **KI-Zitierungen**: Anzahl der KI-Antworten, die diesen Thread zitierten.
@@ -149,7 +149,7 @@ Durch Klicken auf **Details** bei einem beliebigen Thema wird ein Panel mit eine
 
 ## Frühere Erfahrungen
 
-Die frühere Ansicht **Recommendations** zeigt Vorschläge gruppiert in **Aktuelle**, **Feste Vorschläge** und **Ignorierte Vorschläge**. Die Tabelle listet den Vorschlag, die Priorität, die Aktionselemente und die Nachweise auf, sofern verfügbar. Erweitern Sie den Vorschlag und überprüfen Sie, warum er verbessert werden muss und wie Sie das erwartete Ergebnis verbessern können. Die obigen Kurzsteuerelemente gelten für die neueren Recommendations- und Briefing-Erlebnisse.
+Die frühere Ansicht **Recommendations** zeigt Vorschläge gruppiert in **Aktuelle Vorschläge**, **Behobene Vorschläge** und **Ignorierte Vorschläge**. Die Tabelle listet den Vorschlag, die Priorität, die Aktionselemente und die Nachweise auf, sofern verfügbar. Erweitern Sie den Vorschlag und überprüfen Sie, warum er verbessert werden muss und wie Sie das erwartete Ergebnis verbessern können. Die obigen Kurzsteuerelemente gelten für die neueren Recommendations- und Briefing-Erlebnisse.
 
 ## Ausprobieren in der Demo
 
@@ -163,25 +163,25 @@ Probieren Sie die zitierte Möglichkeit „Analyse der Sichtbarkeit und Reputati
 
 Eine Absichtsfamilie beschreibt die Art des Ziels, das eine Empfehlung anspricht. Ein Intent beschreibt ein spezifischeres Ziel innerhalb dieser Familie. Beispiele dafür sind:
 
-- **Sichtbarkeit** - Erstellen, erweitern oder schützen Sie Markenpräsenz in zitierten Quellen mit Intents wie Sichtbarkeit herstellen, Sichtbarkeit verstärken und Sichtbarkeit verteidigen.
-- **Reputation** - Erweitern Sie die günstige Abdeckung oder adressieren Sie ungünstige Framing, mit Intents wie Amplify Reputation und Defend Reputation.
-- **Autorität** - Korrigieren Sie falsche Informationen oder stärken Sie die Präsenz Ihrer Marke auf maßgeblichen Quellen mit Intents wie Correct Authority und Amplify Authority.
+- **Sichtbarkeit** - Markenpräsenz in zitierten Quellen erstellen, erweitern oder schützen, mit Absichten wie Sichtbarkeit herstellen, Sichtbarkeit verstärken und Sichtbarkeit verteidigen.
+- **Reputation** - Erweitern Sie die positive Abdeckung oder adressieren Sie ungünstige Framing-Effekte mit Intents wie „Reputation verstärken“ und „Reputation verteidigen“.
+- **Autorität** - Korrigieren Sie falsche Informationen oder verstärken Sie die Präsenz Ihrer Marke auf maßgeblichen Quellen mit Intents wie „Correct Authority“ und „Amplify Authority“.
 
-Eine Empfehlung kann mehrere Absichten oder Familien haben. Wenn eine Klassifizierung nicht verfügbar ist, kann sie als **Nicht klassifiziert“ angezeigt**.
+Eine Empfehlung kann mehrere Absichten oder Familien haben. Wenn eine Klassifizierung nicht verfügbar ist, kann sie als **Nicht klassifiziert** angezeigt werden.
 
 **Was ist ein Brief?**
 
 Eine Kurzbeschreibung ist ein vorgeschlagenes Arbeitselement, das mit einer Empfehlung verknüpft ist. Sie beschreibt eine bestimmte Leistung und kann einen vorgeschlagenen Eigentümer, Typ, Priorität, Begründung, Spezifikation und Links zu unterstützenden Quellen enthalten. Eine Empfehlung kann mehrere Briefs haben.
 
-**Wie gehe ich vor und teile eine Kurzbeschreibung?**
+**Wie gehe ich vor und teile eine Zusammenfassung?**
 
-Öffnen Sie die Zusammenfassung, um die Spezifikation und den vorgeschlagenen Eigentümer zu überprüfen, und überprüfen Sie die verknüpften Quellen, falls verfügbar. Wählen Sie **Kurzbeschreibung herunterladen**, um die Spezifikation als Markdown-Datei (.md) zu speichern, oder verwenden Sie **Kurzbeschreibung kopieren**, um den Text zu kopieren und für Ihr Team freizugeben. Wenn Statussteuerelemente verfügbar sind, verwenden Sie diese, um den Fortschritt zu verfolgen. Ihr Team ist für die Durchführung der Arbeit verantwortlich.
+Öffnen Sie die Zusammenfassung, um die Spezifikation und den vorgeschlagenen Eigentümer zu überprüfen, und überprüfen Sie die verknüpften Quellen, falls verfügbar. Select **Beschreibung herunterladen**, um die Beschreibung als Markdown-Datei (.md) zu speichern, oder **Beschreibung kopieren**, um den Text zu kopieren und für Ihr Team freizugeben. Wenn Statussteuerelemente verfügbar sind, verwenden Sie diese, um den Fortschritt zu verfolgen. Ihr Team ist für die Durchführung der Arbeit verantwortlich.
 
 **Kann ich eine Kurzbeschreibung mit Adobe CX Enterprise Coworker verwenden?**
 
-Wenn Sie Zugriff auf Kollegen haben, können Sie die Zusammenfassung als Kontext in einem Chat angeben. Wählen Sie **+** und **Datei anhängen**, um die heruntergeladene Markdown-Datei hochzuladen, wenn dieses Format in Ihrer Umgebung unterstützt wird. Andernfalls fügen Sie den kopierten kurzen Text ein. Bitten Sie den Mitarbeiter, ihm bei einem Ergebnis zu helfen, z. B.: „Nutzen Sie diesen Überblick, um eine hilfreiche Antwort auf die Diskussion zu entwerfen.“ Überprüfen Sie die Ausgabe und die relevanten Plattformregeln, bevor Sie Maßnahmen ergreifen.
+Wenn Sie Zugriff auf Kollegen haben, können Sie die Zusammenfassung als Kontext in einem Chat angeben. Select **+** und **Hängen Sie die Datei** an, um die heruntergeladene Markdown-Datei hochzuladen, wenn dieses Format in Ihrer Umgebung unterstützt wird. Andernfalls fügen Sie den kopierten kurzen Text ein. Bitten Sie den Mitarbeiter, ihm bei einem Ergebnis zu helfen, z. B.: „Nutzen Sie diesen Überblick, um eine hilfreiche Antwort auf die Diskussion zu entwerfen.“ Überprüfen Sie die Ausgabe und die relevanten Plattformregeln, bevor Sie Maßnahmen ergreifen.
 
-Die verfügbaren Funktionen und Dateiformate hängen vom Zugriff und der Konfiguration Ihres Unternehmens ab. Dies ist eine manuelle Übergabe: Das Hochladen eines Briefs führt die Arbeit nicht von selbst aus oder aktualisiert seinen Status nicht auf Markensichtbarkeit. Siehe [Erste Schritte mit dem Coworker Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide).
+Die verfügbaren Funktionen und Dateiformate hängen vom Zugriff und der Konfiguration Ihres Unternehmens ab. Dies ist eine manuelle Übergabe: Das Hochladen eines Briefs führt die Arbeit nicht von selbst aus oder aktualisiert seinen Status auf Markensichtbarkeit. Siehe [Erste Schritte mit dem Kollegen-Chat](https://experienceleague.adobe.com/de/docs/coworker/content/chat/ui-guide).
 
 **Warum ist Reddit für die KI-Suche wichtig?**
 

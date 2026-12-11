@@ -58,7 +58,7 @@ Der Content AI-Service analysiert öffentlich verfügbare Inhalte und erstellt e
 
 #### Konfigurationsanforderungen
 
-* Fügen Sie den `Spacecat/1.0` Benutzeragenten zur Datei &quot;&quot; in der Datei „robots.txt“ Ihrer Site hinzu oder verwalten Sie Bot-Traffic-Regeln.
+* Fügen Sie den Benutzeragenten `Spacecat/1.0` der Zulassungsliste in der Datei robots.txt Ihrer Site oder den Traffic-Verwaltungsregeln für Bots hinzu.
 * Ändern Sie die IP-Adressen und CIDR-Bereiche, die unten in Ihrer CDN-, Firewall- oder Bot-Traffic-Management-Konfiguration aufgeführt sind, um Adobe Brand Visibility-Services den Zugriff auf Ihre öffentlichen Seiten zu ermöglichen.
 * Stellen Sie sicher, dass öffentlich zugängliche Seiten nicht auf Domain- oder CDN-Ebene blockiert werden. Durch eingeschränkten Zugriff kann Adobe Brand Visibility daran gehindert werden, Inhalte zu analysieren und Einblicke sowie Optimierungsempfehlungen zu generieren.
 
@@ -98,7 +98,7 @@ Um sicherzustellen, dass Adobe Brand Visibility auf Ihre öffentlich zugänglich
 
 Wenn die Content-Sichtbarkeit im Dashboard unten angezeigt wird oder die erwarteten Empfehlungen fehlen, überprüfen Sie, ob Adobe Brand Visibility Zugriff auf Ihre öffentlich zugänglichen Seiten hat.Eingeschränkter Zugriff ist eine häufige Ursache einer unvollständigen Indizierung und kann sich auf Funktionen wie FAQ-Gelegenheiten, die Prüfung von Markenansprüchen und Inhaltsempfehlungen auswirken.
 
-Stellen Sie außerdem sicher, dass der `Spacecat/1.0` Benutzeragent und die oben aufgeführten IP-Adressen gemäß den entsprechenden Zugriffssteuerungskonfigurationen Ihrer Site zulässig sind.
+Stellen Sie außerdem sicher, dass der `Spacecat/1.0`-Benutzeragent und die oben aufgeführten IP-Adressen gemäß den entsprechenden Zugriffssteuerungskonfigurationen Ihrer Website zulässig sind.
 
 ## Schritt 1: Durchführen des Onboardings für Ihren Markennamen und Ihre Domain {#step-1-onboard-your-domain}
 

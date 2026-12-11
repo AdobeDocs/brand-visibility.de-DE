@@ -22,7 +22,7 @@ topic_v2:
 source-git-commit: 88dec749b0c30e7f86b28209f865e5a327788033
 workflow-type: tm+mt
 source-wordcount: '1613'
-ht-degree: 0%
+ht-degree: 1%
 ---
 
 # H1- und Meta-Tags
@@ -31,7 +31,7 @@ Ihre H1-Überschrift, Ihr Seitentitel und Ihre Meta-Beschreibung gehören zu den
 
 ## Voraussetzungen für die Verwendung von H1- und Meta-Tags
 
-H1- und Meta-Tags sind derzeit für Kunden verfügbar **die (beide** der folgenden Anforderungen erfüllen:
+H1- und Meta-Tags sind derzeit für Kunden verfügbar, die **beide** der folgenden Anforderungen erfüllen:
 
 - **Website-Größe:** Ihre Website hat weniger als 10.000 Seiten.
 - **Geschäftstyp:** Ihr Unternehmen ist kein E-Commerce-Unternehmen.
@@ -42,10 +42,10 @@ Adobe Brand Visibility klassifiziert die Seiten Ihrer Site nach Suchabsicht: Kon
 
 ## Wie werden Seiten zur Optimierung ausgewählt?
 
-1. **Ordnen Sie jede Seite einem Schlüsselwort-Cluster zu.** Adobe Brand Visibility gruppiert Ihre Seiten basierend auf den von ihnen bereitgestellten Suchen mithilfe der Suchdaten aus Semrush in Themenclustern. Der Cluster liefert das Primärschlüsselwort der Seite. Markennamen (Ihre oder die Ihrer Konkurrenten) werden herausgefiltert. Eine Seite, die nicht zu einem relevanten Cluster gehört, wird übersprungen, anstatt ein erratenes Keyword zu erhalten.
+1. **Jede Seite einem Schlüsselwort-Cluster zuordnen.** Adobe Brand Visibility gruppiert Ihre Seiten basierend auf den von ihnen bereitgestellten Suchen mithilfe der Suchdaten aus Semrush in Themenclustern. Der Cluster liefert das Primärschlüsselwort der Seite. Markennamen (Ihre oder die Ihrer Konkurrenten) werden herausgefiltert. Eine Seite, die nicht zu einem relevanten Cluster gehört, wird übersprungen, anstatt ein erratenes Keyword zu erhalten.
 2. **Wählen Sie die beste Seite pro Keyword.** Wenn mehrere Ihrer Seiten auf denselben Cluster abzielen, wird nur der stärkste Kandidat optimiert, sodass Ihre eigenen Seiten nicht bei derselben Suche miteinander konkurrieren.
 3. **Überprüfen Sie die aktuelle Rangfolge.** Adobe Brand Visibility betrachtet Seiten, die für ihr Keyword zwischen den Positionen 4 und 100 rangieren, sowie Seiten, die dafür noch kein Ranking haben. Seiten an den Positionen 4 bis 20 werden priorisiert, da kleine Verbesserungen dort eine Seite auf die erste Ergebnisseite oder höher verschieben können. Seiten, die noch keine Rangfolge aufweisen, werden mit niedrigerer Priorität eingeschlossen. Seiten, die bereits zu den drei obersten gehören, bleiben unberührt.
-4. **Bestätigen Sie, dass die Seite indiziert werden kann.** Bevor ein Vorschlag generiert wird, bestätigt Adobe Brand Visibility das Laden der Seite. Sie ist nicht mit noindex gekennzeichnet, wird nicht von robots.txt blockiert und wird nicht zu einer anderen Site umgeleitet. Eine Neufassung kann nichts gegen eine Seite ändern, die Suchmaschinen und KI-Antwortmaschinen nicht sehen können.
+4. **Bestätigen, dass die Seite indiziert werden kann.** Bevor ein Vorschlag generiert wird, bestätigt Adobe Brand Visibility das Laden der Seite, sie ist nicht mit noindex gekennzeichnet, sie wird nicht von robots.txt blockiert und wird nicht zu einer anderen Site umgeleitet. Eine Neufassung kann nichts gegen eine Seite ändern, die Suchmaschinen und KI-Antwortmaschinen nicht sehen können.
 5. **Nach Opportunity priorisieren.** Die Seiten werden nach dem Suchvolumen multipliziert mit der Lücke zwischen der Klickrate, die die Seite an einer besseren Position verdienen könnte, und der Rate, die sie heute verdient, sortiert. Ihre größten Chancen stehen zuerst an.
 
 ## Was überprüft wird, wenn eine Seite zur Optimierung ausgewählt wird
@@ -60,38 +60,38 @@ Für jede ausgewählte Seite prüft Adobe Brand Visibility die H1-, Titel- und M
 
 Dabei werden die folgenden Probleme hervorgehoben:
 
-- **Fehlend:** Seite verfügt über keine H1-, Titel- oder Metabeschreibung.
-- **Zu lange oder über der idealen Länge:** Das Tag ist länger als das Maximum oder länger als der ideale Bereich.
-- **Zu kurz:** Der Titel ist unter 40 Zeichen lang oder die Meta-Beschreibung enthält weniger als 140 Zeichen.
+- **Fehlend:** Die Seite hat keine H1-, Titel- oder Metabeschreibung.
+- **Zu lange oder größer als die ideale Länge:** Das Tag ist länger als das Maximum oder länger als der ideale Bereich.
+- **Zu kurz:** Der Titel ist unter 40 Zeichen enthalten oder die Meta-Beschreibung enthält weniger als 140 Zeichen.
 - **Fehlendes primäres Keyword:** Das Tag enthält nicht das Keyword, für das die Seite eine Rangfolge erstellen soll.
-- **Mehrere H1s:** die Seite verfügt über mehr als eine H1-Überschrift.
+- **Mehrere H1s:** Die Seite hat mehr als eine H1-Überschrift.
 
 Wenn ein Tag kein Problem hat, die Neufassung jedoch immer noch eine deutliche Verbesserung darstellt, wird der Vorschlag als Inhaltsoptimierung bezeichnet.
 
 ## Was jeden Vorschlag formt
 
-- **Primäres Keyword:** Der H1-Titel und enthält das Primärschlüsselwort der Seite, das natürlich formuliert ist, anstatt erzwungen zu werden. Verwandte Schlüsselwörter aus demselben Cluster können in der Meta-Beschreibung angezeigt werden.
+- **Primäres Keyword:** Der H1-Wert und -Titel enthalten das Primärschlüsselwort der Seite, das natürlich ausgedrückt wird, anstatt erzwungen zu werden. Verwandte Schlüsselwörter aus demselben Cluster können in der Meta-Beschreibung angezeigt werden.
 - **Seiteninhalt:** Vorschläge basieren immer auf dem, was die Seite tatsächlich sagt. Ansprüche, Produkte oder Angebote, die sich nicht auf der Seite befinden, werden nicht hinzugefügt.
-- **Markenrichtlinien:** Wenn Markenrichtlinien bereitgestellt wurden, werden sie in die Neufassung einbezogen, sodass Vorschläge weiterhin in der Marke enthalten sind. Das vorhandene Titelformat (z. B. ein Markenname nach einem Trennzeichen) wird beibehalten.
-- **Suchabsicht:** Konversionsseiten erhalten eine kommerzielle Einrahmung, die zum Handeln ermutigt, während die Informationsseiten informativ bleiben.
-- **Seitentyp:** H1-Länge wird auf den Seitentyp abgestimmt (z. B. kürzer für eine Homepage). Vorschläge werden derzeit in englischer Sprache generiert.
+- **Markenrichtlinien:** Wenn Markenrichtlinien bereitgestellt wurden, werden diese in die Neufassung einbezogen, sodass Vorschläge weiterhin in der Marke enthalten sind. Das vorhandene Titelformat (z. B. ein Markenname nach einem Trennzeichen) wird beibehalten.
+- **Suchabsicht:** Konversionsseiten erhalten eine kommerzielle Einrahmung, die zum Handeln anregt, während die Informationsseiten informativ bleiben.
+- **Seitentyp:** H1-Länge ist auf den Seitentyp abgestimmt (z. B. kürzer für eine Homepage). Vorschläge werden derzeit in englischer Sprache generiert.
 
 ## Gelieferte Komponenten
 
 Eine vorgeschlagene H1-, Titel- und Meta-Beschreibung für jede Seite mit einer kurzen Begründung zur Erklärung der Änderung. Jeder Vorschlag wird automatisch vor der Anzeige überprüft: Die Längen müssen innerhalb der Zielgruppen liegen, das primäre Keyword muss dort vorhanden sein, wo die erwarteten Begriffe und Begriffe, die von der Seite nicht unterstützt werden, markiert sind. Ein Vorschlag, der die Längenziele verfehlt, wird noch einmal versucht. Wenn ein Tag nicht sicher verbessert werden kann, wird sein aktueller Wert beibehalten.
 
-Die Tabelle mit den Vorschlägen zeigt für jede Seite **Seite**, **Probleme** und den **Agent-Traffic (4 Wochen)**. Erweitern Sie für jedes Tag eine Zeile, um Folgendes anzuzeigen:
+Für jede Seite werden in der Tabelle Vorschläge die **Seite**, **Probleme** und der **Agent-Traffic (4 Wochen)** angezeigt. Erweitern Sie für jedes Tag eine Zeile, um Folgendes anzuzeigen:
 
-- Das **Primäre Keyword**, die **aktuelle Rangfolge** der Seite und das **Suchvolumen**.
-- Der **Aktuelle Wert** und der **Vorgeschlagene Wert**, gekennzeichnet **KI generiert**.
+- Das **Primäre Keyword**, die **aktuelle Rangfolge** der Seite dafür und das **Suchvolumen**.
+- Der **aktuelle Wert** und der **vorgeschlagene Wert**, gekennzeichnet durch **generierte KI**.
 
 ## Überprüfen und bereitstellen
 
 Für jeden Vorschlag haben Sie folgende Möglichkeiten:
 
-- **Bearbeiten vor der Bereitstellung:** Verwenden Sie **Vorschlag bearbeiten** um einen vorgeschlagenen Wert anzupassen. Sie können auch **Im AEM-Editor öffnen** verwenden, um die Seite in Ihrer Autoreninstanz anzuzeigen oder zu bearbeiten.
-- **Bereitstellung an der Quelle:** wählen Sie die gewünschten Vorschläge aus und wählen Sie **Optimierungen bereitstellen**. Adobe Brand Visibility schreibt die Änderung in Ihre Inhaltsquelle. Auf AEM as a Cloud Service können die H1-, Titel- und Metabeschreibung aktualisiert werden. In Edge Delivery Services können der Titel und die Metabeschreibung aktualisiert werden, die H1 jedoch nicht. Jede Änderung wird getestet, bevor sie auf Ihre Live-Site angewendet wird, und die bereitgestellten Vorschläge werden auf die Registerkarte Festgelegt verschoben. Wenn Ihre Site nicht mit einer AEM-Autoreninstanz oder Edge Delivery Services-Inhaltsquelle verbunden ist, können Sie Adobe kontaktieren, um sie einzurichten, indem Sie Optimierung bereitstellen wählen.
-- **Vorschläge verwalten:** Wählen **Als behoben markieren**, wenn Sie die Änderung selbst vorgenommen haben, oder **Vorschläge ignorieren**, um Vorschläge beiseite zu legen. Ignorierte Vorschläge werden auf der Registerkarte **Ignorierte Vorschläge** beibehalten.
+- **Bearbeiten vor der Bereitstellung:** Verwenden Sie **Vorschlag bearbeiten**, um einen vorgeschlagenen Wert anzupassen. Mit **Im AEM-Editor öffnen** können Sie die Seite in Ihrer Autoreninstanz anzeigen oder bearbeiten.
+- **Bereitstellung an der Quelle:** Wählen Sie die gewünschten Vorschläge aus und wählen Sie **Optimierungen bereitstellen**. Adobe Brand Visibility schreibt die Änderung in Ihre Inhaltsquelle. Auf AEM as a Cloud Service können die H1-, Titel- und Metabeschreibung aktualisiert werden. In Edge Delivery Services können der Titel und die Metabeschreibung aktualisiert werden, die H1 jedoch nicht. Jede Änderung wird getestet, bevor sie auf Ihre Live-Site angewendet wird, und die bereitgestellten Vorschläge werden auf die Registerkarte Festgelegt verschoben. Wenn Ihre Site nicht mit einer AEM-Autoreninstanz oder Edge Delivery Services-Inhaltsquelle verbunden ist, können Sie Adobe kontaktieren, um sie einzurichten, indem Sie Optimierung bereitstellen wählen.
+- **Vorschläge verwalten:** Wählen Sie **Als behoben markieren**, wenn Sie die Änderung selbst vorgenommen haben, oder **Vorschläge ignorieren**, um Vorschläge beiseite zu legen. Ignorierte Vorschläge werden auf der Registerkarte **Ignorierte Vorschläge** beibehalten.
 
 ## Bereitstellen der Optimierung
 
@@ -104,10 +104,10 @@ Die Bereitstellung ist nur für geeignete Vorschläge auf Sites mit einer verbun
 | Adobe Experience Manager as a Cloud Service | H1-Überschrift, Seitentitel und Meta-Beschreibung |
 | Edge Delivery Services mit einer unterstützten Google Docs-Quelle | Seitentitel und Metadatenbeschreibung im Metadatenblock der Seite. Die H1-Bereitstellung wird von diesem dokumentbasierten Workflow nicht unterstützt. |
 
-1. Wählen Sie die Vorschläge aus, die Sie anwenden möchten.
-2. Wählen **Optimierungen bereitstellen** aus.
+1. Select enthält die Vorschläge, die Sie anwenden möchten.
+2. Select **Optimierungen bereitstellen**.
 3. Überprüfen Sie die ausgewählten Aktualisierungen im Dialogfeld für die Bereitstellungsprüfung.
-4. Wählen Sie **Bereitstellung an der Quelle** aus, um die Aktualisierungen zu übermitteln.
+4. Select **Bereitstellung an der Quelle**, um die Aktualisierungen zu übermitteln.
 
 >[!NOTE]
 >
