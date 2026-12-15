@@ -1,9 +1,8 @@
 ---
-source-git-commit: c3a7d248d37a6ce4b2c7e4c5ae99dac8f557884e
+source-git-commit: c04b1deaea34b079c6e8ef058111d3b30116d2f4
 workflow-type: tm+mt
-source-wordcount: '300'
+source-wordcount: '293'
 ht-degree: 1%
-
 ---
 # Beiträge
 
@@ -13,13 +12,13 @@ Im Folgenden finden Sie eine Reihe von Richtlinien, die beim Mitwirken an diesem
 
 ## Verhaltenskodex
 
-Dieses Projekt unterliegt dem Adobe [Verhaltenskodex](code-of-conduct.md). Durch die Teilnahme
+Dieses Projekt entspricht dem Adobe-[Verhaltenskodex](code-of-conduct.md). Durch die Teilnahme
 Von Ihnen wird erwartet, dass Sie diesen Kodex einhalten. Bitte melden Sie inakzeptables Verhalten an
 [Grp-opensourceoffice@adobe.com](mailto:Grp-opensourceoffice@adobe.com).
 
 ## Dokumentation zum Contributor Guide
 
-Siehe das [Handbuch für Mitwirkende](https://experienceleague.adobe.com/docs/contributor/contributor-guide/introduction.html?lang=de).
+Siehe das [Handbuch für Mitwirkende](/guidelines.md).
 
 ## Haben Sie eine Frage?
 
@@ -31,14 +30,14 @@ Konsens über die Projektausrichtung und Problemlösungen in Problem-Threads
 
 Alle Drittanbieter-Beiträge zu diesem Projekt müssen von einem unterzeichneten Mitwirkenden begleitet werden
 Lizenzvereinbarung. Dadurch erhält Adobe die Berechtigung, Ihre Beiträge zu verteilen
-als Teil des Projekts. [Unterschreiben Sie unsere Lizenzvereinbarung für Mitwirkende](http://opensource.adobe.com/cla.html). Sie
+als Teil des Projekts. [CLA unterschreiben](http://opensource.adobe.com/cla.html). Sie
 Sie müssen nur einmal eine Adobe-Lizenzvereinbarung für Mitwirkende übermitteln. Wenn Sie also bereits eine gesendet haben,
 Du bist gut zu gehen!
 
 ## Code-Überprüfungen
 
 Alle Einreichungen sollten in Form von Pull-Anfragen erfolgen und müssen überprüft werden
-durch Projektverantwortliche. Lesen [&#x200B; Dokumentation zu Pull Requests von GitHub](https://help.github.com/articles/about-pull-requests/)
+durch Projektverantwortliche. Dokumentation zu Pull-Anforderungen von [GitHub lesen](https://help.github.com/articles/about-pull-requests/)
 Weitere Informationen zum Senden von Pull-Anforderungen finden Sie unter.
 
 <!--
@@ -57,4 +56,4 @@ Wenden Sie sich an bestehende Verantwortliche, um darüber zu sprechen.
 
 ## Sicherheitsprobleme
 
-Sicherheitsprobleme sollten nicht in dieser Problemverfolgung gemeldet werden. Stattdessen [ein Problem an unsere Sicherheitsfachleute gesendet](https://helpx.adobe.com/de/security/alertus.html)
+Sicherheitsprobleme sollten nicht in dieser Problemverfolgung gemeldet werden. Stattdessen sollten [Probleme an unsere Sicherheitsfachleute melden](https://helpx.adobe.com/de/security/alertus.html)
