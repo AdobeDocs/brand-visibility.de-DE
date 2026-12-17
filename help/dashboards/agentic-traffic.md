@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Reporting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 6564f05c06d147d2d0535c02899bc0cd673f8866
+source-git-commit: 751fa85eedd6c8c27caeb31a084e503e0bb39368
 workflow-type: tm+mt
-source-wordcount: '1298'
-ht-degree: 96%
+source-wordcount: '1347'
+ht-degree: 93%
 ---
 
 # Agent-basierter Traffic {#agentic-traffic}
@@ -47,6 +47,12 @@ Diese Seite beschreibt Folgendes:
 In diesem Video erfahren Sie, warum Bots und KI-Agenten eine Seite nicht auf dieselbe Weise lesen können wie Menschen, warum die CDN-Protokollweiterleitung die Sichtbarkeit von Agent-/KI-Traffic ermöglicht und wie diese Sichtbarkeit bei Edge Optimieren ermöglicht.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507118/?captions=ger&learn=on){transcript=true}
+
+## Warum CDN-Protokollweiterleitung für IT-Experten wichtig ist
+
+In diesem Video erfahren Sie, welche Daten Adobe Brand Visibility aus Ihren CDN-Protokollen erfasst (und welche nicht). Außerdem erfahren Sie, wie Sie die CDN-Protokollweiterleitung einrichten, damit Sie KI-Traffic-Einblicke aktivieren und gleichzeitig die Kontrolle über Ihre Daten behalten können.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3510623/?learn=on){transcript=true}
 
 ## CDN-Protokollweiterleitung {#cdn-setup}
 
