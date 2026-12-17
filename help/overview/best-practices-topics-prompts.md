@@ -43,18 +43,25 @@ topic_v2:
     internal-label: Administration
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: 606e5a712a4f501d5ff2491574b595b70fc0e177
+source-git-commit: 9945af6b609ca568011b6a959f583cd1ed3a6bf4
 workflow-type: tm+mt
-source-wordcount: '1488'
-ht-degree: 100%
+source-wordcount: '1642'
+ht-degree: 86%
 ---
 # Best Practices bei der Konfiguration nachzuverfolgender Kategorien, Themen, Prompts und anderer Marken
 
 In diesem Abschnitt finden Sie Best Practices für die Entscheidung, wie Sie Ihre Kategorien, Themen, Prompts und andere Marken zur Nachverfolgung einrichten. Darüber hinaus enthält er Informationen zur Brachen-Prompt-Bibliothek, die Adobe mit umfangreichen Recherchen gemeinsam mit Branchenfachleuten entwickelt hat.
 
-Diese Konfiguration ist ein entscheidender erster Schritt. Ihre Entscheidungen zu diesem Zeitpunkt bestimmen, wie Informationen für Ihren Unternehmenskontext zugeschnitten werden. Alle späteren Änderungen an Kategorien führen zum Zurücksetzen historischer Daten.
+Diese Konfiguration ist ein entscheidender erster Schritt. Ihre Entscheidungen zu diesem Zeitpunkt bestimmen, wie Informationen für Ihren Unternehmenskontext zugeschnitten werden. Wie sich Änderungen an Kategorien auf Ihre Verlaufsdaten auswirken, hängt von der verwendeten Adobe Brand Visibility-Version ab:
 
-Im Dashboard [[!UICONTROL Markenverwaltung]](/help/dashboards/customer-configuration.md) legen Sie fest, wie Ihre Marke innerhalb der LLM Optimizer-Plattform überwacht und analysiert wird.
+* **Testversion:** Das Ändern der Eingabeaufforderungskategorien kann zu historischen Datenverlusten führen.
+* **Bezahlt (unterstützt von Semrush):** Bei Kategorie- und Tag-Aktualisierungen werden die Eingabeaufforderungs-ID und historische Daten beibehalten, vorausgesetzt, Eingabeaufforderungen werden nicht gelöscht und erneut hinzugefügt.
+
+>[!NOTE]
+>
+>Benutzerdefinierte Tags sind jetzt allgemein für Paid-Kunden (unterstützt von Semrush) verfügbar. Benutzerdefinierte Tags sind der empfohlene Ansatz zum Organisieren und Gruppieren von Eingabeaufforderungen und ersetzen veraltete Kategorien und Unterkategorien. Weitere Informationen finden Sie unter [Verwalten benutzerdefinierter Tags](/help/dashboards/brands-management.md#manage-custom-tags).
+
+Im Dashboard [[!UICONTROL Markenverwaltung]](/help/dashboards/brands-management.md) legen Sie fest, wie Ihre Marke innerhalb der Adobe Brand Visibility-Plattform überwacht und analysiert wird.
 
 Hier können Sie Kategorien anpassen (z. B. Geschäftseinheiten oder Produktlinien), andere Marken verfolgen und Aliasse für Markenerwähnungen hinzufügen, um alle Varianten Ihrer Marke über alle Prompts hinweg zu erfassen. Durch dieses Setup wird sichergestellt, dass die Plattform die Erkenntnisse auf Ihren Unternehmenskontext zuschneidet, sodass Sichtbarkeit, Traffic und Möglichkeiten genau analysiert werden können.
 
@@ -118,7 +125,14 @@ Bei der Entscheidung, wie Sie die Kategorien einrichten, müssen Sie berücksich
 
 >[!IMPORTANT]
 >
-> Stellen Sie sicher, dass Kategorien von Anfang an korrekt eingerichtet sind, da Änderungen an Kategorien historische Daten zurücksetzen. Das bedeutet, dass Sie bei jeder Änderung einer Kategorie alle historischen Daten aus der Zeit vor der Änderung verlieren.
+> Stellen Sie sicher, dass Kategorien von Anfang an korrekt eingerichtet sind. Wie sich Änderungen an Kategorien auf Ihre Verlaufsdaten auswirken, hängt von der verwendeten Adobe Brand Visibility-Version ab:
+>
+> * **Testversion:** Das Ändern der Eingabeaufforderungskategorien kann zu historischen Datenverlusten führen.
+> * **Bezahlt (unterstützt von Semrush):** Bei Kategorie- und Tag-Aktualisierungen werden die Eingabeaufforderungs-ID und historische Daten beibehalten, vorausgesetzt, Eingabeaufforderungen werden nicht gelöscht und erneut hinzugefügt.
+
+>[!NOTE]
+>
+>Für Paid-Kunden (unterstützt von Semrush) sind benutzerdefinierte Tags allgemein verfügbar und stellen den empfohlenen Ansatz für die Organisation und Gruppierung von Eingabeaufforderungen dar, wobei veraltete Kategorien und Unterkategorien ersetzt werden. Weitere Informationen finden Sie unter [Verwalten benutzerdefinierter Tags](/help/dashboards/brands-management.md#manage-custom-tags).
 
 Im Folgenden finden Sie einen Überblick über die möglichen Ansätze und in welchen Fällen Sie einen bestimmten Ansatz wählen sollten:
 
@@ -225,7 +239,8 @@ Beim Tracking von anderen Marken können Sie sehen, wie oft andere Marken neben 
 
 ## Weitere Informationen
 
-* Unter [Markenverwaltung](/help/dashboards/customer-configuration.md) konfigurieren Sie Ihre Kategorien und andere Marken, die Sie verfolgen möchten.
-* In der [Prompt-Bibliothek](/help/dashboards/customer-configuration.md) konfigurieren Sie Ihre Themen und Prompts.
+* Unter [Markenverwaltung](/help/dashboards/brands-management.md) konfigurieren Sie Ihre Kategorien und andere Marken, die Sie verfolgen möchten.
+* [Benutzerdefinierte Tags verwalten](/help/dashboards/brands-management.md#manage-custom-tags) beschreibt, wie Paid-Kunden benutzerdefinierte Tags erstellen und zuweisen, um Eingabeaufforderungen zu organisieren und zu gruppieren.
+* In der [Eingabeaufforderungsverwaltung](/help/dashboards/prompt-management.md) konfigurieren Sie Ihre Themen und Eingabeaufforderungen.
 * In den [Best Practices für Adobe Brand Visibility](/help/tutorials/best-practices.md) werden die Best Practices rund um die LLM-Optimierung beschrieben
 
